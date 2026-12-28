@@ -1,0 +1,71 @@
+0 Elephant (LEGO Classic 10696)
+0 Name: elephant.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Слоник","en":"Elephant"},"emoji":"🐘","blurb":{"uk":"Великі вуха, бивні і хобот догори","en":"Big ears, tusks and a curled-up trunk"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Чотири міцні ноги","en":"Four strong legs"}
+1 321 10 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 10 -48 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -48 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 10 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 10 -48 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -48 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Тулуб","en":"The body"}
+1 321 20 -72 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 321 60 -72 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 322 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 322 40 -72 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Спинка; дві довгі цеглинки виступають уперед","en":"The back; two long bricks stick out in front"}
+1 322 30 -96 -100 0 0 -1 0 1 0 1 0 0 3009.dat
+1 322 50 -96 -100 0 0 -1 0 1 0 1 0 0 3009.dat
+1 322 10 -96 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 70 -96 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 321 10 -96 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -96 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 30 -96 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 50 -96 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Пластина для голови і червона попона","en":"A plate for the head and a red blanket"}
+1 1 40 -104 -120 1 0 0 0 1 0 0 0 1 3031.dat
+1 4 40 -104 -30 -1 0 0 0 1 0 0 0 -1 2431.dat
+1 4 40 -104 -50 -1 0 0 0 1 0 0 0 -1 2431.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Голова: товста цеглинка-хобот і очі","en":"The head: a thick trunk brick and the eyes"}
+1 1 40 -128 -160 0 0 -1 0 1 0 1 0 0 3001.dat
+1 321 10 -128 -150 1 0 0 0 1 0 0 0 1 87087.dat
+1 321 70 -128 -150 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 10 -118 -180 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+1 15 70 -118 -180 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чоло","en":"The forehead"}
+1 1 40 -152 -140 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хобот росте донизу: чіпляй цеглинки знизу","en":"The trunk grows down: click the bricks on from below"}
+1 321 40 -104 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 40 -80 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 1 40 -56 -190 1 0 0 0 1 0 0 0 1 3660a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Великі вуха","en":"The big ears"}
+1 1 -20 -128 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 100 -128 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 -20 -152 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 100 -152 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кінчики вух — чіпляй знизу","en":"Ear tips — click them on from below"}
+1 272 -40 -104 -110 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 272 120 -104 -110 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Округлюємо вуха і чоло","en":"Round off the ears and the forehead"}
+1 1 -20 -152 -110 0 0 -1 0 1 0 1 0 0 93273.dat
+1 1 100 -152 -110 0 0 -1 0 1 0 1 0 0 93273.dat
+1 1 40 -152 -140 1 0 0 0 1 0 0 0 1 88930.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білі бивні","en":"White tusks"}
+1 15 10 -96 -150 1 0 0 0 1 0 0 0 1 49668.dat
+1 15 70 -96 -150 1 0 0 0 1 0 0 0 1 49668.dat
+0 STEP

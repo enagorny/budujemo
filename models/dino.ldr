@@ -1,0 +1,62 @@
+0 Dinosaur (LEGO Classic 10696)
+0 Name: dino.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Динозавр","en":"Dinosaur"},"emoji":"🦖","blurb":{"uk":"Тиранозавр: велика паща і маленькі лапки","en":"A T. rex: a big mouth and tiny arms"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Дві великі лапи","en":"Two big feet"}
+1 2 10 -24 10 1 0 0 0 1 0 0 0 1 4286.dat
+1 288 10 -24 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 288 10 -48 20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 2 70 -24 10 1 0 0 0 1 0 0 0 1 4286.dat
+1 288 70 -24 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 288 70 -48 20 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Тулуб з’єднує лапи","en":"The body joins the legs"}
+1 288 20 -72 20 0 0 -1 0 1 0 1 0 0 3001.dat
+1 288 60 -72 20 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвіст і груди","en":"The tail and the chest"}
+1 2 40 -96 80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 40 -96 0 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Довга пластина тримає хвіст, з боків — скоси","en":"A long plate holds the tail; slopes go on the sides"}
+1 2 40 -104 40 0 0 -1 0 1 0 1 0 0 3034.dat
+1 2 10 -96 10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 2 10 -96 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 2 70 -96 10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 2 70 -96 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Нижня щелепа, шия і зуби","en":"The lower jaw, the neck and teeth"}
+1 27 40 -112 -40 0 0 -1 0 1 0 1 0 0 3795.dat
+1 2 40 -136 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 15 30 -120 -90 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 30 -120 -50 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 50 -120 -90 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 50 -120 -50 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Велика голова: спершу причепи два зуби знизу до цеглинки","en":"The big head: first click the two teeth under the brick"}
+1 15 30 -136 -70 1 0 0 0 1 0 0 0 1 49668.dat
+1 15 50 -136 -70 1 0 0 0 1 0 0 0 1 49668.dat
+1 27 40 -160 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Очі і ніс","en":"Eyes and nose"}
+1 2 30 -184 -30 0 0 1 0 1 0 -1 0 0 4070.dat
+1 2 50 -184 -30 0 0 -1 0 1 0 1 0 0 4070.dat
+1 15 0 -174 -30 0 2.5 0 0 0 0.4 1 0 0 98138p07.dat
+1 15 80 -174 -30 0 -2.5 0 0 0 0.4 -1 0 0 98138p07.dat
+1 27 30 -184 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 27 50 -184 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гребінці на голові, спині і хвості","en":"Spikes on the head, the back and the tail"}
+1 288 30 -160 -10 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 288 30 -104 50 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 25 30 -104 110 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 288 50 -160 -10 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 288 50 -104 50 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 25 50 -104 110 -1 0 0 0 1 0 0 0 -1 54200.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Маленькі лапки — чіпляй знизу","en":"Tiny arms — click them on from below"}
+1 14 30 -72 -30 1 0 0 0 1 0 0 0 1 61252.dat
+1 14 50 -72 -30 1 0 0 0 1 0 0 0 1 61252.dat
+0 STEP

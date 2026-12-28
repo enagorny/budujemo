@@ -1,0 +1,65 @@
+0 Submarine (LEGO Classic 10696)
+0 Name: submarine.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Підводний човен","en":"Submarine"},"emoji":"⚓","blurb":{"uk":"Ілюмінатори, перископ і гвинт, що крутиться","en":"Portholes, a periscope and a propeller that spins"},"level":2,"play":[{"g":"prop","spin":500}]}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"face","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
+
+0 !BUDUJEMO-STEP {"uk":"Темне дно, скошене спереду і ззаду","en":"The dark bottom, sloped at the front and the back"}
+1 72 20 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 72 60 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 72 10 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 0 10 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 72 30 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 0 30 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 72 50 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 0 50 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 72 70 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 0 70 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Жовтий корпус; бічні шипи дивляться назовні","en":"The yellow hull; the side studs point outwards"}
+1 191 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 191 40 -48 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 14 10 -48 -80 0 0 1 0 1 0 -1 0 0 30414.dat
+1 14 70 -48 -80 0 0 -1 0 1 0 1 0 0 30414.dat
+1 14 20 -48 -140 1 0 0 0 1 0 0 0 1 3003.dat
+1 14 60 -48 -140 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Жовта палуба і круглі ілюмінатори","en":"The yellow deck and round portholes"}
+1 14 40 -56 -80 0 0 -1 0 1 0 1 0 0 3035.dat
+1 15 -20 -38 -70 0 2.5 0 0 0 0.4 1 0 0 6141.dat
+1 15 100 -38 -70 0 -2.5 0 0 0 0.4 -1 0 0 6141.dat
+1 15 -20 -38 -110 0 2.5 0 0 0 0.4 1 0 0 6141.dat
+1 15 100 -38 -110 0 -2.5 0 0 0 0.4 -1 0 0 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Верх корпусу з круглими боками","en":"The top of the hull with rounded sides"}
+1 191 40 -80 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 1 10 -56 -80 1 0 0 0 1 0 0 0 1 93273.dat
+1 1 70 -56 -80 1 0 0 0 1 0 0 0 1 93273.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Велике скло спереду","en":"The big front window"}
+1 47 20 -80 -130 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -80 -130 1 0 0 0 1 0 0 0 1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Рубка і перископ","en":"The tower and the periscope"}
+1 14 40 -104 -80 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 40 -128 -80 1 0 0 0 1 0 0 0 1 6143.dat
+1 0 30 -152 -90 1 0 0 0 1 0 0 0 1 3062b.dat
+1 72 30 -176 -90 1 0 0 0 1 0 0 0 1 4070.dat
+1 47 30 -166 -120 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кутик ззаду: його шипи дивляться назад","en":"A bracket at the back: its studs point backwards"}
+1 71 20 -64 -30 -1 0 0 0 1 0 0 0 -1 2412b.dat
+1 71 60 -64 -30 -1 0 0 0 1 0 0 0 -1 2412b.dat
+1 14 40 -64 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 14 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
+0 !BUDUJEMO-P {"t":"brk","c":"orange","x":1,"y":9,"z":0,"r":2,"n":"bracket","lines":1}
+1 25 40 -80 -10 -1 0 0 0 1 0 0 0 -1 44728.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Пластинка з одним шипом і гвинт","en":"A plate with one stud, and the propeller"}
+0 !BUDUJEMO-P {"t":"j22","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"face","n":"jumper","lines":1}
+1 1 40 -60 16 -1 0 0 0 0 -1 0 -1 0 87580.dat
+0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
+1 0 40 -60 40 -0.94 0 0.342 -0.342 0 -0.94 0 -1 0 2479.dat
+0 STEP

@@ -1,0 +1,59 @@
+0 Monster Truck (LEGO Classic 10696)
+0 Name: monster.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Монстр-трак","en":"Monster Truck"},"emoji":"🚙","blurb":{"uk":"Величезні колеса, пружини і гучний мотор","en":"Huge wheels, springs and a roaring engine"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Осі, а на них червоні пружини","en":"Wheel holders with red springs on top"}
+1 72 40 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
+1 72 40 -24 -140 1 0 0 0 1 0 0 0 1 30000.dat
+1 4 40 -48 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 4 40 -48 -140 1 0 0 0 1 0 0 0 1 6143.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири величезні колеса","en":"Four huge wheels"}
+1 71 10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 10 -14 -20 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 70 -14 -20 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 70 -14 -20 0 0 -1 0 1 0 1 0 0 61254.dat
+1 71 10 -14 -140 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 10 -14 -140 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 70 -14 -140 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 70 -14 -140 0 0 -1 0 1 0 1 0 0 61254.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Жовта рама лежить на пружинах","en":"The yellow frame sits on the springs"}
+1 14 40 -56 -80 0 0 -1 0 1 0 1 0 0 3035.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Перед машини і чотири фари","en":"The front and four headlights"}
+1 27 40 -80 -120 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 14 40 -80 -150 1 0 0 0 1 0 0 0 1 30414.dat
+1 15 10 -70 -180 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 14 30 -70 -180 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 14 50 -70 -180 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 15 70 -70 -180 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кабіна і борти кузова","en":"The cab and the sides of the bed"}
+1 27 40 -80 -80 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 25 10 -80 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 70 -80 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 40 -80 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Скло і задня стінка кабіни","en":"The windscreen and the back of the cab"}
+1 27 40 -104 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 47 20 -104 -90 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -104 -90 1 0 0 0 1 0 0 0 1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Мотор стирчить із капота","en":"The engine sticks out of the bonnet"}
+1 0 40 -104 -140 1 0 0 0 1 0 0 0 1 92947.dat
+1 27 10 -104 -130 1 0 0 0 1 0 0 0 1 3040b.dat
+1 27 70 -104 -130 1 0 0 0 1 0 0 0 1 3040b.dat
+1 71 40 -112 -130 -1 0 0 0 1 0 0 0 -1 2412b.dat
+1 71 40 -112 -150 -1 0 0 0 1 0 0 0 -1 2412b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дах, мигалка і вихлопні труби","en":"The roof, a lamp and the exhaust pipes"}
+1 0 40 -112 -80 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 46 40 -136 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 0 10 -104 -50 1 0 0 0 1 0 0 0 1 3062b.dat
+1 72 10 -128 -50 1 0 0 0 1 0 0 0 1 4589.dat
+1 0 70 -104 -50 1 0 0 0 1 0 0 0 1 3062b.dat
+1 72 70 -128 -50 1 0 0 0 1 0 0 0 1 4589.dat
+0 STEP

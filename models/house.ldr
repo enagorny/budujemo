@@ -1,0 +1,81 @@
+0 House with Garden (LEGO Classic 10696)
+0 Name: house.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Будинок із садом","en":"House with Garden"},"emoji":"🏡","blurb":{"uk":"Будиночок з дверима, віконцем, деревом і ставком","en":"A house with a door, window, tree and pond"},"level":3}
+
+0 !BUDUJEMO-STEP {"uk":"Велика зелена пластина — це двір","en":"The big green plate is the yard"}
+1 10 160 -8 -80 -1 0 0 0 1 0 0 0 -1 92438.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Доріжка до дверей і ставок","en":"A path to the door and a pond"}
+1 14 50 -16 -120 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 14 70 -16 -120 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 14 60 -16 -150 -1 0 0 0 1 0 0 0 -1 3069b.dat
+1 272 220 -16 -120 -1 0 0 0 1 0 0 0 -1 87079.dat
+1 272 280 -16 -120 0 0 -1 0 1 0 1 0 0 87079.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Перший ряд стін","en":"First row of walls"}
+1 322 30 -32 -60 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 130 -32 -60 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 80 -32 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 321 100 -32 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Арочні двері стоять просто на землі, поруч зі стіною","en":"The arched doorway stands right on the ground, next to the wall"}
+1 19 60 -72 -90 1 0 0 0 1 0 0 0 1 30044.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Другий ряд і віконце","en":"Second row and a window"}
+1 322 80 -56 -30 -1 0 0 0 1 0 0 0 -1 3009.dat
+1 321 30 -56 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 130 -56 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 1 30 -56 -90 1 0 0 0 1 0 0 0 1 3005.dat
+1 1 130 -56 -90 1 0 0 0 1 0 0 0 1 3005.dat
+1 0 100 -80 -90 1 0 0 0 1 0 0 0 1 60032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Третій ряд стін","en":"Third row of walls"}
+1 322 30 -80 -60 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 130 -80 -60 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 80 -80 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Коричневі дверцята","en":"The brown door"}
+1 70 60 -44 -98 1 0 0 0 1 0 0 0 1 94161.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дах: білий спереду, червоний ззаду","en":"Roof: white at the front, red at the back"}
+1 15 40 -104 -70 1 0 0 0 1 0 0 0 1 3039.dat
+1 15 80 -104 -70 1 0 0 0 1 0 0 0 1 3039.dat
+1 15 120 -104 -70 1 0 0 0 1 0 0 0 1 3039.dat
+1 320 60 -104 -50 -1 0 0 0 1 0 0 0 -1 3037.dat
+1 15 120 -104 -50 -1 0 0 0 1 0 0 0 -1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гребінь даху і димар","en":"Roof ridge and chimney"}
+1 15 80 -112 -60 -1 0 0 0 1 0 0 0 -1 3795.dat
+1 320 110 -136 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 110 -144 -50 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Стовбур дерева і перший ряд крони","en":"Tree trunk and first layer of leaves"}
+1 70 260 -32 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 70 260 -56 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 2 240 -80 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 280 -80 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Другий ряд крони — поперек","en":"Second layer of leaves — the other way"}
+1 288 260 -104 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 288 260 -104 -80 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Верхівка дерева","en":"Top of the tree"}
+1 2 260 -128 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 2 230 -128 -70 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 250 -128 -90 1 0 0 0 1 0 0 0 1 3040b.dat
+1 2 290 -128 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 2 270 -128 -30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Яблучка і квіти","en":"Apples and flowers"}
+1 36 230 -112 -30 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 290 -112 -90 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 230 -112 -90 1 0 0 0 1 0 0 0 1 6141.dat
+1 26 170 -32 -130 1 0 0 0 1 0 0 0 1 4589.dat
+1 26 210 -32 -30 1 0 0 0 1 0 0 0 1 4589.dat
+1 14 170 -16 -30 1 0 0 0 1 0 0 0 1 6141.dat
+1 14 310 -16 -30 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 10 -16 -150 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 130 -16 -130 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP

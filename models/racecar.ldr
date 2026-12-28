@@ -1,0 +1,49 @@
+0 Race Car (LEGO Classic 10696)
+0 Name: racecar.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Гоночна машина","en":"Race Car"},"emoji":"🏎️","blurb":{"uk":"Низька, червона і дуже швидка","en":"Low, red and very fast"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Осі для коліс і біле переднє крило","en":"Plates with wheel pins and the white front wing"}
+1 0 20 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
+1 0 20 -8 -140 1 0 0 0 1 0 0 0 1 4600.dat
+1 15 20 -8 -200 -1 0 0 0 1 0 0 0 -1 3795.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Довгий червоний кузов з’єднує все","en":"The long red body joins it all"}
+1 4 20 -32 -120 0 0 -1 0 1 0 1 0 0 3007.dat
+1 320 20 -32 -20 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири широкі колеса","en":"Four wide wheels"}
+1 71 -20 -3 -40 0 0 -1 0 1 0 1 0 0 6014b.dat
+1 0 -20 -3 -40 0 0 -1 0 1 0 1 0 0 87697.dat
+1 71 60 -3 -40 0 0 1 0 1 0 -1 0 0 6014b.dat
+1 0 60 -3 -40 0 0 1 0 1 0 -1 0 0 87697.dat
+1 71 -20 -3 -140 0 0 -1 0 1 0 1 0 0 6014b.dat
+1 0 -20 -3 -140 0 0 -1 0 1 0 1 0 0 87697.dat
+1 71 60 -3 -140 0 0 1 0 1 0 -1 0 0 6014b.dat
+1 0 60 -3 -140 0 0 1 0 1 0 -1 0 0 87697.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гострий ніс","en":"The pointed nose"}
+1 4 20 -8 -210 1 0 0 0 1 0 0 0 1 85984.dat
+1 25 -30 -8 -210 1 0 0 0 1 0 0 0 1 54200.dat
+1 25 70 -8 -210 1 0 0 0 1 0 0 0 1 54200.dat
+1 4 20 -40 -150 -1 0 0 0 1 0 0 0 -1 2412b.dat
+1 4 10 -32 -180 1 0 0 0 1 0 0 0 1 11477.dat
+1 4 30 -32 -180 1 0 0 0 1 0 0 0 1 11477.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Мотор, водій і скло","en":"The engine, the driver and the windscreen"}
+1 4 20 -56 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 25 20 -56 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 47 20 -56 -110 1 0 0 0 1 0 0 0 1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Шолом водія і кришка мотора","en":"The driver’s helmet and the engine cover"}
+1 323 20 -56 -90 1 0 0 0 1 0 0 0 1 85984.dat
+1 4 10 -80 -70 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 4 30 -80 -70 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Заднє крило на двох стійках","en":"The rear wing on two posts"}
+1 0 10 -80 -10 1 0 0 0 1 0 0 0 1 3005.dat
+1 0 30 -80 -10 1 0 0 0 1 0 0 0 1 3005.dat
+1 0 20 -88 0 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 4 20 -96 10 -1 0 0 0 1 0 0 0 -1 2431.dat
+0 STEP

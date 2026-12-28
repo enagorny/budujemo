@@ -1,0 +1,70 @@
+0 Rescue Tower (LEGO Classic 10696)
+0 Name: tower.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Вежа рятувальників","en":"Rescue Tower"},"emoji":"🗼","blurb":{"uk":"Вікна на всі боки і швидка гірка донизу","en":"Windows all around and a fast slide down"},"level":3,"play":[{"g":"slide","to":15,"ms":1000},{"g":"slide","to":41,"ms":900}]}
+
+0 !BUDUJEMO-JOINTS [{"angle":41,"g":"slide","host":"slideclip","hc":"clip","child":"slidebar","cc":"bar","min":10,"max":41,"kind":"hinge"}]
+
+0 !BUDUJEMO-STEP {"uk":"Зелена галявина","en":"A green lawn"}
+1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 10 40 -8 -120 1 0 0 0 1 0 0 0 1 3031.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Перший поверх вежі","en":"The first floor of the tower"}
+1 1 20 -32 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 1 60 -32 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Другий поверх — цеглинки поклади поперек","en":"The second floor — lay the bricks the other way"}
+1 15 40 -56 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 40 -56 -80 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Третій і четвертий поверхи","en":"The third and fourth floors"}
+1 4 20 -80 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 4 60 -80 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 321 40 -104 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 321 40 -104 -80 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Двері","en":"The door"}
+1 19 40 -72 -110 1 0 0 0 1 0 0 0 1 30044.dat
+1 70 40 -44 -118 1 0 0 0 1 0 0 0 1 94161.dat
+1 14 30 -16 -140 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 14 50 -16 -140 0 0 -1 0 1 0 1 0 0 3069b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Широкий майданчик","en":"The wide platform"}
+1 72 40 -112 -60 0 0 -1 0 1 0 1 0 0 3036.dat
+0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":4,"y":14,"z":3,"r":1,"n":"slideclip","lines":1}
+1 14 90 -120 -70 0 0 -1 0 1 0 1 0 0 61252.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Вікна на всі боки","en":"Windows on every side"}
+1 0 20 -160 -90 1 0 0 0 1 0 0 0 1 60032.dat
+1 0 20 -160 -30 -1 0 0 0 1 0 0 0 -1 60032.dat
+1 0 60 -160 -90 1 0 0 0 1 0 0 0 1 60032.dat
+1 0 60 -160 -30 -1 0 0 0 1 0 0 0 -1 60032.dat
+1 0 10 -160 -60 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 70 -160 -60 0 0 -1 0 1 0 1 0 0 60032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дах","en":"The roof"}
+1 1 40 -168 -60 1 0 0 0 1 0 0 0 1 3031.dat
+1 15 20 -192 -70 1 0 0 0 1 0 0 0 1 3039.dat
+1 15 20 -192 -50 -1 0 0 0 1 0 0 0 -1 3039.dat
+1 15 60 -192 -70 1 0 0 0 1 0 0 0 1 3039.dat
+1 15 60 -192 -50 -1 0 0 0 1 0 0 0 -1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Маячок на даху","en":"The beacon on the roof"}
+1 4 40 -216 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 0 40 -240 -60 1 0 0 0 1 0 0 0 1 98100.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гірка: ручка клацає в затискач","en":"The slide: its handle clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":0,"y":0,"z":0,"r":2,"g":"slide","n":"slidebar","lines":1}
+1 15 133.953 -99.828 -70 -0.755 -0.656 0 -0.656 0.755 0 0 0 -1 60478.dat
+0 !BUDUJEMO-P {"t":"p2x8","c":"green","x":0,"y":1,"z":0,"r":0,"g":"slide","lines":1}
+1 2 184.484 -66.502 -60 -0.755 -0.656 0 -0.656 0.755 0 0 0 -1 3034.dat
+0 !BUDUJEMO-P {"t":"t2x4","c":"darkBlue","x":0,"y":2,"z":0,"r":0,"g":"slide","lines":1}
+1 272 159.545 -98.782 -60 -0.755 -0.656 0 -0.656 0.755 0 0 0 -1 87079.dat
+0 !BUDUJEMO-P {"t":"t2x4","c":"darkBlue","x":0,"y":2,"z":4,"r":0,"g":"slide","lines":1}
+1 272 219.921 -46.297 -60 -0.755 -0.656 0 -0.656 0.755 0 0 0 -1 87079.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Квіти","en":"Flowers"}
+1 26 10 -32 -150 1 0 0 0 1 0 0 0 1 4589.dat
+1 26 70 -32 -150 1 0 0 0 1 0 0 0 1 4589.dat
+0 STEP

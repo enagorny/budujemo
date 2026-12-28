@@ -1,0 +1,38 @@
+0 Mushroom (LEGO Classic 10696)
+0 Name: mushroom.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Грибочок","en":"Mushroom"},"emoji":"🍄","blurb":{"uk":"Червона шапочка у білу цятку, а поруч — малюк-грибочок","en":"A red spotted cap with a baby mushroom beside it"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Зелена травичка і перша частина ніжки","en":"Green grass and the first part of the stem"}
+1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 15 40 -32 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 40 -32 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ніжка росте: тепер цеглинки поклади поперек","en":"The stem grows: lay these bricks the other way"}
+1 15 30 -56 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 50 -56 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Малюк-грибочок","en":"The baby mushroom"}
+1 484 70 -32 -70 1 0 0 0 1 0 0 0 1 3062b.dat
+1 36 70 -40 -70 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Широка червона шапочка","en":"The wide red cap"}
+1 4 20 -80 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 4 60 -80 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири круглі цеглинки по колу — шапочка стає круглою","en":"Four round-top bricks in a circle make the cap round"}
+1 4 30 -112 -30 -1 0 0 0 1 0 0 0 -1 6091.dat
+1 4 50 -112 -30 0 0 -1 0 1 0 1 0 0 6091.dat
+1 4 50 -112 -50 1 0 0 0 1 0 0 0 1 6091.dat
+1 4 30 -112 -50 0 0 1 0 1 0 -1 0 0 6091.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Червона маківка і білі цятки","en":"The red top and white spots"}
+1 15 10 -88 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 70 -88 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 10 -88 -70 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 70 -88 -70 1 0 0 0 1 0 0 0 1 6141.dat
+1 4 40 -112 -40 1 0 0 0 1 0 0 0 1 3022.dat
+1 15 30 -120 -50 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 50 -120 -30 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP

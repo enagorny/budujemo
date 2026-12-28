@@ -1,0 +1,54 @@
+0 Dog House (LEGO Classic 10696)
+0 Name: kennel.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Собача будка","en":"Dog House"},"emoji":"🦴","blurb":{"uk":"Хто це визирає з будки? Гав!","en":"Who is peeking out? Woof!"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Сіра основа","en":"The grey floor"}
+1 72 40 -8 -80 0 0 -1 0 1 0 1 0 0 3036.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Перший ряд стін","en":"The first row of walls"}
+1 1 10 -32 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 70 -32 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 272 40 -32 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білий носик цуценяти визирає з дверей","en":"The puppy’s white muzzle peeks out of the door"}
+1 25 40 -32 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 40 -32 -80 0 0 1 0 1 0 -1 0 0 6215.dat
+1 0 30 -40 -90 1 0 0 0 1 0 0 0 1 6141.dat
+1 0 50 -40 -90 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Очі","en":"Eyes"}
+1 323 30 -56 -50 1 0 0 0 1 0 0 0 1 87087.dat
+1 323 50 -56 -50 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 30 -46 -80 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+1 15 50 -46 -80 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Другий ряд стін","en":"The second row of walls"}
+1 1 40 -56 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 321 10 -56 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -56 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 1 10 -56 -70 1 0 0 0 1 0 0 0 1 3005.dat
+1 1 70 -56 -70 1 0 0 0 1 0 0 0 1 3005.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Арка над входом і третій ряд","en":"The arch above the door and the third row"}
+1 308 40 -80 -70 1 0 0 0 1 0 0 0 1 3659.dat
+1 1 40 -80 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 321 10 -80 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -80 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Помаранчевий дах","en":"The orange roof"}
+1 25 30 -104 -20 0 0 1 0 1 0 -1 0 0 3039.dat
+1 25 50 -104 -20 0 0 -1 0 1 0 1 0 0 3039.dat
+1 484 30 -104 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 484 50 -104 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 484 30 -104 -70 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 484 50 -104 -70 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 484 30 -112 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+1 484 50 -112 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Миска і квіти","en":"A bowl and flowers"}
+1 14 80 -16 -120 1 0 0 0 1 0 0 0 1 4032a.dat
+1 26 -10 -32 -130 1 0 0 0 1 0 0 0 1 4589.dat
+1 26 -10 -32 -90 1 0 0 0 1 0 0 0 1 4589.dat
+0 STEP

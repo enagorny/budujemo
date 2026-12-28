@@ -1,0 +1,49 @@
+0 Rescue Boat (LEGO Classic 10696)
+0 Name: boat.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Рятувальний катер","en":"Rescue Boat"},"emoji":"🚤","blurb":{"uk":"Помаранчевий катер з рятувальним кругом","en":"An orange boat with a lifebuoy"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Дно катера","en":"The bottom of the boat"}
+1 14 40 -8 -80 0 0 -1 0 1 0 1 0 0 3035.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Помаранчеві борти","en":"The orange sides"}
+1 25 40 -32 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 10 -32 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 10 -32 -80 0 0 -1 0 1 0 1 0 0 3004.dat
+1 25 10 -32 -120 0 0 -1 0 1 0 1 0 0 3004.dat
+1 25 70 -32 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 70 -32 -80 0 0 -1 0 1 0 1 0 0 3004.dat
+1 25 70 -32 -120 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білий ніс катера","en":"The white bow"}
+1 15 20 -32 -150 1 0 0 0 1 0 0 0 1 3747b.dat
+1 15 60 -32 -150 1 0 0 0 1 0 0 0 1 3747b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Біла палуба","en":"The white deck"}
+1 15 40 -40 -40 0 0 -1 0 1 0 1 0 0 3020.dat
+1 15 40 -40 -140 0 0 -1 0 1 0 1 0 0 3795.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Краї палуби і скошений ніс","en":"The edges of the deck and the sloped bow"}
+1 484 10 -40 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+1 484 10 -40 -120 0 0 -1 0 1 0 1 0 0 3710.dat
+1 25 10 -56 -170 1 0 0 0 1 0 0 0 1 3040b.dat
+1 484 70 -40 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+1 484 70 -40 -120 0 0 -1 0 1 0 1 0 0 3710.dat
+1 25 70 -56 -170 1 0 0 0 1 0 0 0 1 3040b.dat
+1 4 40 -40 -190 1 0 0 0 1 0 0 0 1 85984.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Рубка і лобове скло","en":"The cabin and the windscreen"}
+1 15 40 -64 -100 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 47 20 -64 -130 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -64 -130 1 0 0 0 1 0 0 0 1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дах, радар і мигалки","en":"The roof, a radar and flashing lights"}
+1 25 40 -72 -120 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 0 40 -96 -120 1 0 0 0 1 0 0 0 1 98100.dat
+1 36 10 -80 -130 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 70 -80 -130 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Рятувальний круг","en":"The lifebuoy"}
+1 15 40 -48 -40 1 0 0 0 1 0 0 0 1 75937.dat
+0 STEP

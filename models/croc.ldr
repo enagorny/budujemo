@@ -1,0 +1,61 @@
+0 Crocodile (LEGO Classic 10696)
+0 Name: croc.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Крокодил","en":"Crocodile"},"emoji":"🐊","blurb":{"uk":"Паща відкривається і закривається — клац!","en":"The mouth opens and shuts — snap!"},"level":2,"play":[{"g":"jaw","to":-40,"ms":500},{"g":"jaw","to":0,"ms":250}]}
+
+0 !BUDUJEMO-JOINTS [{"angle":-15,"g":"jaw","host":"jawclip","hc":"clip","child":"jawbar","cc":"bar","min":-40,"max":0,"kind":"hinge"}]
+
+0 !BUDUJEMO-STEP {"uk":"Чотири лапи","en":"Four legs"}
+1 2 10 -24 30 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 30 -24 30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 2 10 -24 -90 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 30 -24 -90 0 0 -1 0 1 0 1 0 0 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Черевце і довга нижня щелепа","en":"The belly and the long lower jaw"}
+1 2 20 -32 0 0 0 -1 0 1 0 1 0 0 3034.dat
+1 27 20 -32 -140 0 0 -1 0 1 0 1 0 0 3795.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Спина і хвіст","en":"The back and the tail"}
+1 288 20 -56 20 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 20 -56 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 20 -56 -120 1 0 0 0 1 0 0 0 1 3003.dat
+1 2 10 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
+1 2 30 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гребінці на спині","en":"Spikes along the back"}
+1 288 10 -56 50 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 288 30 -56 30 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 288 10 -56 -10 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 288 30 -56 -30 -1 0 0 0 1 0 0 0 -1 54200.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Очі і затискач для пащі","en":"Eyes, and a clip for the jaw"}
+1 2 10 -80 -110 0 0 1 0 1 0 -1 0 0 4070.dat
+1 2 30 -80 -110 0 0 -1 0 1 0 1 0 0 4070.dat
+1 15 -20 -70 -110 0 2.5 0 0 0 0.4 1 0 0 98138p07.dat
+1 15 60 -70 -110 0 -2.5 0 0 0 0.4 -1 0 0 98138p07.dat
+0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":0,"y":7,"z":6,"r":0,"n":"jawclip","lines":1}
+1 14 10 -64 -130 1 0 0 0 1 0 0 0 1 61252.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білі зубки","en":"White teeth"}
+1 15 10 -40 -190 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 30 -40 -190 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 10 -40 -150 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 30 -40 -150 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Верхня щелепа: ручка клацає в затискач","en":"The upper jaw: its handle clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":0,"y":7,"z":8,"r":2,"g":"jaw","n":"jawbar","lines":1}
+1 15 10 -71.696 -178.46 0 0 -1 0.259 0.966 0 0.966 -0.259 0 60478.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":1,"y":7,"z":8,"r":0,"g":"jaw","lines":1}
+1 4 30 -71.696 -178.46 0 0 -1 0.259 0.966 0 0.966 -0.259 0 3023.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"lime","x":0,"y":8,"z":8,"r":1,"g":"jaw","lines":1}
+1 27 20 -92.29 -162.589 -1 0 0 0 0.966 -0.259 0 -0.259 -0.966 3004.dat
+0 !BUDUJEMO-P {"t":"s21","c":"lime","x":0,"y":8,"z":9,"r":0,"g":"jaw","lines":1}
+1 27 10 -97.467 -181.908 1 0 0 0 0.966 0.259 0 -0.259 0.966 3040b.dat
+0 !BUDUJEMO-P {"t":"s21","c":"lime","x":1,"y":8,"z":9,"r":0,"g":"jaw","lines":1}
+1 27 30 -97.467 -181.908 1 0 0 0 0.966 0.259 0 -0.259 0.966 3040b.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"black","x":0,"y":11,"z":9,"r":0,"g":"jaw","lines":1}
+1 0 10 -105.194 -179.837 1 0 0 0 0.966 0.259 0 -0.259 0.966 6141.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"black","x":1,"y":11,"z":9,"r":0,"g":"jaw","lines":1}
+1 0 30 -105.194 -179.837 1 0 0 0 0.966 0.259 0 -0.259 0.966 6141.dat
+0 STEP
