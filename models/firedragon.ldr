@@ -1,0 +1,148 @@
+0 Fire Dragon (LEGO Classic 10696)
+0 Name: firedragon.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Вогняний дракон","en":"Fire Dragon"},"emoji":"🐲","blurb":{"uk":"Махає крилами, а в горлі вже світиться вогонь","en":"It flaps its wings, and fire already glows in its throat"},"level":4,"play":[[{"g":"leftwing","to":-55,"ms":450},{"g":"rightwing","to":-55,"ms":450}],[{"g":"leftwing","to":0,"ms":450},{"g":"rightwing","to":0,"ms":450}],[{"g":"leftwing","to":-55,"ms":450},{"g":"rightwing","to":-55,"ms":450}],[{"g":"leftwing","to":0,"ms":450},{"g":"rightwing","to":0,"ms":450}]]}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"leftwing","host":"leftclip","hc":"clip","child":"leftbar","cc":"bar","min":-60,"max":0,"kind":"hinge"},{"angle":0,"g":"rightwing","host":"rightclip","hc":"clip","child":"rightbar","cc":"bar","min":-60,"max":0,"kind":"hinge"}]
+
+0 !BUDUJEMO-STEP {"uk":"Тулуб: знизу жовтогарячий, згори зелений","en":"The body: orange below, green on top"}
+1 191 40 -72 0 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 191 40 -72 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 2 20 -96 0 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 60 -96 0 0 0 -1 0 1 0 1 0 0 3001.dat
+1 288 40 -96 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Два затискачі для крил: зелені плитки тримають їх згори","en":"Two clips for the wings: green tiles hold them down"}
+0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":0,"y":12,"z":1,"r":3,"n":"leftclip","lines":1}
+1 14 20 -104 -30 -1 0 0 0 1 0 0 0 -1 63868.dat
+0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":2,"y":12,"z":0,"r":1,"n":"rightclip","lines":1}
+1 14 60 -104 -10 1 0 0 0 1 0 0 0 1 63868.dat
+1 4 60 -104 -30 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 4 20 -104 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 27 40 -112 -10 -1 0 0 0 1 0 0 0 -1 2431.dat
+1 27 40 -112 -30 -1 0 0 0 1 0 0 0 -1 2431.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Груди і початок хвоста — чіпляй знизу","en":"The chest and the start of the tail — from below"}
+1 25 40 -72 -70 1 0 0 0 1 0 0 0 1 3747b.dat
+1 27 40 -72 60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 25 40 -48 -40 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири лапи — теж знизу","en":"Four legs — from below too"}
+1 2 0 -48 0 1 0 0 0 1 0 0 0 1 3003.dat
+1 2 80 -48 0 1 0 0 0 1 0 0 0 1 3003.dat
+1 27 10 -48 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 27 70 -48 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чорні пазурі","en":"Black claws"}
+1 0 -10 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 10 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 70 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 90 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 10 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 70 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Довгий хвіст спускається до землі","en":"The long tail goes down to the ground"}
+1 27 30 -48 100 0 0 -1 0 1 0 1 0 0 3010.dat
+1 27 50 -48 100 0 0 -1 0 1 0 1 0 0 3010.dat
+1 27 40 -24 140 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Скоси роблять хвіст гладеньким, а стегна сильними","en":"Slopes make the tail smooth and the thighs strong"}
+1 2 30 -96 50 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 2 30 -72 110 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 27 30 -48 150 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 2 50 -96 50 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 2 50 -72 110 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 27 50 -48 150 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 2 -10 -72 10 1 0 0 0 1 0 0 0 1 4286.dat
+1 2 90 -72 10 1 0 0 0 1 0 0 0 1 4286.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гребінь на спині тримає хвіст міцно","en":"The crest on the back holds the tail firmly"}
+1 320 30 -104 40 0 0 -1 0 1 0 1 0 0 3023.dat
+1 25 30 -104 30 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 320 50 -104 40 0 0 -1 0 1 0 1 0 0 3023.dat
+1 25 50 -104 30 -1 0 0 0 1 0 0 0 -1 54200.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Перше крило: біла ручка клацає в затискач","en":"The first wing: the white handle clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":0,"y":0,"z":0,"r":3,"g":"leftwing","n":"leftbar","lines":1}
+1 15 -40 -104 -30 1 0 0 0 1 0 0 0 1 60478.dat
+0 !BUDUJEMO-P {"t":"p2x2","c":"red","x":0,"y":-1,"z":0,"r":0,"g":"leftwing","lines":1}
+1 4 -40 -96 -20 -1 0 0 0 1 0 0 0 -1 3022.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"purple","x":0,"y":0,"z":1,"r":1,"g":"leftwing","lines":1}
+1 85 -40 -104 -10 1 0 0 0 1 0 0 0 1 3023.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkBlue","x":0,"y":1,"z":0,"r":1,"g":"leftwing","lines":1}
+1 272 -60 -112 -30 1 0 0 0 1 0 0 0 1 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkBlue","x":0,"y":1,"z":1,"r":1,"g":"leftwing","lines":1}
+1 272 -60 -112 -10 1 0 0 0 1 0 0 0 1 3710.dat
+0 !BUDUJEMO-P {"t":"p4x4","c":"brightGreen","x":0,"y":2,"z":-1,"r":0,"g":"leftwing","lines":1}
+1 10 -60 -120 -20 -1 0 0 0 1 0 0 0 -1 3031.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кінець крила і його кістки","en":"The wing tip and its bones"}
+0 !BUDUJEMO-P {"t":"p2x3","c":"yellow","x":4,"y":2,"z":-1,"r":0,"g":"leftwing","lines":1}
+1 14 -120 -120 -30 0 0 1 0 1 0 -1 0 0 3021.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":1,"y":3,"z":0,"r":0,"g":"leftwing","lines":1}
+1 484 -50 -128 0 0 0 1 0 1 0 -1 0 0 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":2,"y":3,"z":-1,"r":1,"g":"leftwing","lines":1}
+1 484 -100 -128 -50 1 0 0 0 1 0 0 0 1 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":4,"y":3,"z":0,"r":1,"g":"leftwing","lines":1}
+1 14 -140 -128 -30 1 0 0 0 1 0 0 0 1 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Друге крило: чорна ручка клацає в затискач","en":"The second wing: the black handle clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barb","c":"black","x":0,"y":0,"z":0,"r":3,"g":"rightwing","n":"rightbar","lines":1}
+1 0 110 -112 -10 0 0 1 0 1 0 -1 0 0 30236.dat
+0 !BUDUJEMO-P {"t":"p2x2","c":"red","x":0,"y":-1,"z":0,"r":0,"g":"rightwing","lines":1}
+1 4 120 -88 -10 1 0 0 0 1 0 0 0 1 3022.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"darkOrange","x":1,"y":0,"z":0,"r":0,"g":"rightwing","lines":1}
+1 484 130 -112 -10 0 0 -1 0 1 0 1 0 0 3004.dat
+0 !BUDUJEMO-P {"t":"p4x4","c":"brightGreen","x":0,"y":3,"z":-1,"r":0,"g":"rightwing","lines":1}
+1 10 140 -120 -10 1 0 0 0 1 0 0 0 1 3031.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кінець другого крила","en":"The tip of the second wing"}
+0 !BUDUJEMO-P {"t":"p2x3","c":"yellow","x":4,"y":3,"z":0,"r":0,"g":"rightwing","lines":1}
+1 14 200 -120 -20 0 0 -1 0 1 0 1 0 0 3021.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":1,"y":4,"z":-2,"r":0,"g":"rightwing","lines":1}
+1 484 130 -128 10 0 0 -1 0 1 0 1 0 0 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":2,"y":4,"z":2,"r":1,"g":"rightwing","lines":1}
+1 484 180 -128 -40 -1 0 0 0 1 0 0 0 -1 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":4,"y":4,"z":1,"r":1,"g":"rightwing","lines":1}
+1 14 220 -128 -20 -1 0 0 0 1 0 0 0 -1 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Горда шия","en":"A proud neck"}
+1 288 30 -96 -70 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 288 50 -96 -70 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 2 40 -120 -100 1 0 0 0 1 0 0 0 1 6143.dat
+1 288 40 -144 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 288 40 -144 -110 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Нижня щелепа. Прозора жовта цеглинка — це вогонь","en":"The lower jaw. The clear yellow brick is fire"}
+1 27 40 -152 -140 0 0 -1 0 1 0 1 0 0 3795.dat
+1 320 40 -176 -100 1 0 0 0 1 0 0 0 1 3003.dat
+1 46 40 -176 -130 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 30 -160 -190 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 50 -160 -190 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Верхні ікла: спершу причепи їх до зеленої пластини","en":"The top fangs: click them onto the green plate first"}
+1 484 40 -184 -90 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 14 40 -184 -120 1 0 0 0 1 0 0 0 1 4032a.dat
+1 15 30 -176 -190 1 0 0 0 1 0 0 0 1 49668.dat
+1 15 50 -176 -190 1 0 0 0 1 0 0 0 1 49668.dat
+1 2 40 -184 -170 0 0 -1 0 1 0 1 0 0 3021.dat
+1 288 40 -208 -120 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Морда і грізні очі","en":"The snout and fierce eyes"}
+1 288 30 -208 -170 1 0 0 0 1 0 0 0 1 3040b.dat
+1 288 50 -208 -170 1 0 0 0 1 0 0 0 1 3040b.dat
+1 2 10 -208 -90 1 0 0 0 1 0 0 0 1 4070.dat
+1 2 70 -208 -90 1 0 0 0 1 0 0 0 1 4070.dat
+1 15 10 -198 -120 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+1 15 70 -198 -120 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Роги і ніздрі","en":"Horns and nostrils"}
+1 320 40 -216 -90 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 288 30 -208 -110 1 0 0 0 1 0 0 0 1 54200.dat
+1 0 30 -216 -150 1 0 0 0 1 0 0 0 1 6141.dat
+1 288 50 -208 -110 1 0 0 0 1 0 0 0 1 54200.dat
+1 0 50 -216 -150 1 0 0 0 1 0 0 0 1 6141.dat
+1 72 10 -240 -90 1 0 0 0 1 0 0 0 1 4589.dat
+1 72 70 -240 -90 1 0 0 0 1 0 0 0 1 4589.dat
+0 STEP

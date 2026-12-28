@@ -48,8 +48,8 @@
 1 14 10 -88 -120 0 0 -1 0 1 0 1 0 0 3710.dat
 1 27 70 -88 -40 0 0 -1 0 1 0 1 0 0 2431.dat
 1 14 70 -88 -120 0 0 -1 0 1 0 1 0 0 3710.dat
-0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":1,"y":11,"z":0,"r":2,"n":"hatchclip","lines":1}
-1 14 30 -96 -10 -1 0 0 0 1 0 0 0 -1 61252.dat
+0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":1,"y":11,"z":0,"r":2,"n":"hatchclip","lines":1}
+1 14 30 -96 -20 0 0 -1 0 1 0 1 0 0 63868.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Біла кабіна і фари","en":"The white cab and the headlights"}
 1 15 20 -56 -170 -1 0 0 0 1 0 0 0 -1 3004.dat

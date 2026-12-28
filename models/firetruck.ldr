@@ -68,10 +68,10 @@
 1 71 40 -72 -60 1 0 0 0 1 0 0 0 1 3679.dat
 0 !BUDUJEMO-P {"t":"b2x2","c":"darkRed","x":1,"y":9,"z":2,"r":0,"g":"turn","lines":1}
 1 320 40 -96 -60 1 0 0 0 1 0 0 0 1 3003.dat
-0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":1,"y":12,"z":3,"r":0,"g":"turn","n":"ladderclip","lines":1}
-1 14 30 -104 -70 1 0 0 0 1 0 0 0 1 61252.dat
-0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":1,"y":12,"z":2,"r":1,"g":"turn","lines":1}
-1 4 40 -104 -50 -1 0 0 0 1 0 0 0 -1 3023.dat
+0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":1,"y":12,"z":2,"r":0,"g":"turn","n":"ladderclip","lines":1}
+1 14 30 -104 -60 0 0 1 0 1 0 -1 0 0 63868.dat
+0 !BUDUJEMO-P {"t":"t1x2","c":"yellow","x":2,"y":12,"z":2,"r":0,"g":"turn","lines":1}
+1 14 50 -104 -60 0 0 -1 0 1 0 1 0 0 3069b.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Драбина: ручка клацає в затискач","en":"The ladder: its handle clicks into the clip"}
 0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":12,"z":5,"r":2,"g":"ladder","n":"ladderbar","lines":1}

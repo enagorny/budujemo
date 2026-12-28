@@ -1,0 +1,186 @@
+0 Fairy-tale Castle (LEGO Classic 10696)
+0 Name: castle.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Казковий замок","en":"Fairy-tale Castle"},"emoji":"🏰","blurb":{"uk":"Міст піднімається, у рові лежить крокодил, а у вікні живе привид","en":"The bridge lifts, a crocodile lies in the moat and a ghost lives at the window"},"level":4,"play":[{"g":"bridge","to":-88,"ms":1300}]}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"ghost","kind":"fixed","host":"ghostseat","hc":"stud","cc":{"cell":[0,0,0]}},{"angle":0,"g":"spire","kind":"fixed","host":"seat","hc":"stud","cc":{"cell":[0,0,0]}},{"angle":4,"g":"bridge","host":"gateclip","hc":"clip","child":"bridgebar","cc":"bar","min":-88,"max":4,"kind":"hinge"}]
+
+0 !BUDUJEMO-STEP {"uk":"Зелена земля і рів з водою","en":"Green ground and a moat full of water"}
+1 10 160 -8 -80 -1 0 0 0 1 0 0 0 -1 92438.dat
+1 1 160 -16 -120 1 0 0 0 1 0 0 0 1 3031.dat
+1 272 60 -16 -120 -1 0 0 0 1 0 0 0 -1 3032.dat
+1 272 260 -16 -120 -1 0 0 0 1 0 0 0 -1 3032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Поріг: чорний затискач потім триматиме міст","en":"The threshold: the black clip will hold the bridge"}
+1 71 160 -16 -40 0 0 -1 0 1 0 1 0 0 3020.dat
+1 71 160 -24 -40 0 0 -1 0 1 0 1 0 0 3020.dat
+0 !BUDUJEMO-P {"t":"clip2","c":"black","x":7,"y":3,"z":2,"r":0,"n":"gateclip","lines":1}
+1 0 150 -32 -60 0 0 1 0 1 0 -1 0 0 63868.dat
+1 4 170 -32 -60 0 0 -1 0 1 0 1 0 0 3023.dat
+1 4 160 -32 -20 1 0 0 0 1 0 0 0 1 3022.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Червона доріжка для короля","en":"A red carpet for the king"}
+1 4 150 -40 -40 0 0 -1 0 1 0 1 0 0 2431.dat
+1 4 170 -40 -40 0 0 -1 0 1 0 1 0 0 2431.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Стіни воріт","en":"The walls of the gate"}
+1 19 130 -32 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 19 130 -56 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 130 -80 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 19 190 -32 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 19 190 -56 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 190 -80 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві арки: одна спереду, друга ззаду","en":"Two arches: one at the front, one at the back"}
+1 15 130 -104 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 190 -104 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 308 160 -104 -70 1 0 0 0 1 0 0 0 1 3659.dat
+1 308 160 -104 -10 1 0 0 0 1 0 0 0 1 3659.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві вежі. Перший шар: цеглинки вздовж","en":"Two towers. The first layer: bricks lengthwise"}
+1 321 90 -32 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 110 -32 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 210 -32 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 230 -32 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Другий шар: цеглинки впоперек","en":"The second layer: bricks crosswise"}
+1 321 100 -56 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 100 -56 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 220 -56 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 220 -56 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Третій шар: знову вздовж","en":"The third layer: lengthwise again"}
+1 321 90 -80 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 110 -80 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 210 -80 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 230 -80 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"А який буде четвертий?","en":"And what comes in the fourth layer?"}
+1 321 100 -104 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 100 -104 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 220 -104 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 220 -104 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Велика жовта пластина тримає все разом","en":"A big yellow plate holds everything together"}
+1 14 160 -112 -40 -1 0 0 0 1 0 0 0 -1 3035.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хто живе в замку? Маленький привид!","en":"Who lives in the castle? A little ghost!"}
+0 !BUDUJEMO-P {"t":"j12","c":"orange","x":7,"y":14,"z":1,"r":0,"n":"ghostseat","lines":1}
+1 25 160 -120 -30 1 0 0 0 1 0 0 0 1 15573.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"white","x":0,"y":0,"z":0,"r":0,"g":"ghost","lines":1}
+1 15 160 -128 -30 1 0 0 0 1 0 0 0 1 6141.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"white","x":0,"y":1,"z":0,"r":0,"g":"ghost","lines":1}
+1 15 160 -136 -30 1 0 0 0 1 0 0 0 1 6141.dat
+0 !BUDUJEMO-P {"t":"b1x1s","c":"mint","x":0,"y":2,"z":0,"r":0,"g":"ghost","lines":1}
+1 323 160 -160 -30 1 0 0 0 1 0 0 0 1 87087.dat
+0 !BUDUJEMO-P {"t":"eyeL","c":"white","x":0,"y":2,"z":0,"side":"f","g":"ghost","lines":1}
+1 15 160 -150 -60 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"white","x":0,"y":5,"z":0,"r":0,"g":"ghost","lines":1}
+1 15 160 -168 -30 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Зала з круглим вікном","en":"The hall with a round window"}
+1 19 160 -176 -70 1 0 0 0 1 0 0 0 1 30044.dat
+1 322 130 -136 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 130 -160 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 130 -184 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 190 -136 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 190 -160 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 190 -184 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Синій дах і чотири зубці","en":"A blue roof with four turrets"}
+1 1 160 -192 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 321 130 -216 -70 -1 0 0 0 1 0 0 0 -1 87087.dat
+1 321 130 -216 -10 1 0 0 0 1 0 0 0 1 87087.dat
+1 321 190 -216 -70 -1 0 0 0 1 0 0 0 -1 87087.dat
+1 321 190 -216 -10 1 0 0 0 1 0 0 0 1 87087.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"У вікнах веж світиться","en":"Lights shine in the tower windows"}
+1 0 100 -160 -70 1 0 0 0 1 0 0 0 1 60032.dat
+1 46 100 -136 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 45 100 -160 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 0 220 -160 -70 1 0 0 0 1 0 0 0 1 60032.dat
+1 46 220 -136 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 45 220 -160 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Рожеві дахи","en":"Pink roofs"}
+1 29 90 -184 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 30 90 -184 -50 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 29 110 -184 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 30 110 -184 -50 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 29 210 -184 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 30 210 -184 -50 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 29 230 -184 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 30 230 -184 -50 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Фіолетові башточки з круглими шапками","en":"Purple turrets with round caps"}
+1 85 100 -208 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 5 90 -240 -50 0 0 -1 0 1 0 1 0 0 6091.dat
+1 5 110 -240 -70 0 0 1 0 1 0 -1 0 0 6091.dat
+1 85 220 -208 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 5 210 -240 -50 0 0 -1 0 1 0 1 0 0 6091.dat
+1 5 230 -240 -70 0 0 1 0 1 0 -1 0 0 6091.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Шпилі із золотими кульками","en":"Spires with golden balls"}
+1 26 130 -240 -70 1 0 0 0 1 0 0 0 1 4589.dat
+1 14 130 -248 -70 1 0 0 0 1 0 0 0 1 6141.dat
+1 26 190 -240 -70 1 0 0 0 1 0 0 0 1 4589.dat
+1 14 190 -248 -70 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Найвища вежа","en":"The tallest tower"}
+1 5 160 -216 -40 1 0 0 0 1 0 0 0 1 3003.dat
+1 5 160 -240 -40 1 0 0 0 1 0 0 0 1 3003.dat
+1 14 160 -264 -40 1 0 0 0 1 0 0 0 1 6143.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білий дах, а на самій верхівці — рубін","en":"A white roof with a ruby at the very top"}
+1 15 160 -288 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 15 160 -288 -30 -1 0 0 0 1 0 0 0 -1 3039.dat
+0 !BUDUJEMO-P {"t":"j22","c":"blue","x":7,"y":36,"z":1,"r":0,"n":"seat","lines":1}
+1 1 160 -296 -40 1 0 0 0 1 0 0 0 1 87580.dat
+0 !BUDUJEMO-P {"t":"cone","c":"darkGrey","x":0,"y":0,"z":0,"r":0,"g":"spire","lines":1}
+1 72 160 -320 -40 1 0 0 0 1 0 0 0 1 4589.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"transRed","x":0,"y":3,"z":0,"r":0,"g":"spire","lines":1}
+1 36 160 -328 -40 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Міст: біла ручка клацає в чорний затискач","en":"The bridge: the white handle clicks into the black clip"}
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":0,"y":0,"z":0,"r":2,"g":"bridge","n":"bridgebar","lines":1}
+1 15 150 -29.902 -120.066 0 0 -1 -0.07 0.998 0 0.998 0.07 0 60478.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"darkRed","x":0,"y":0,"z":2,"r":0,"g":"bridge","lines":1}
+1 320 150 -27.112 -159.969 0 0 -1 -0.07 0.998 0 0.998 0.07 0 3023.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkRed","x":1,"y":0,"z":0,"r":0,"g":"bridge","lines":1}
+1 320 170 -28.507 -140.018 0 0 -1 -0.07 0.998 0 0.998 0.07 0 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-1,"y":1,"z":0,"r":1,"g":"bridge","lines":1}
+1 484 160 -38.581 -110.649 -1 0 0 0 0.998 0.07 0 0.07 -0.998 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-1,"y":1,"z":1,"r":1,"g":"bridge","lines":1}
+1 484 160 -37.185 -130.6 -1 0 0 0 0.998 0.07 0 0.07 -0.998 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-1,"y":1,"z":2,"r":1,"g":"bridge","lines":1}
+1 484 160 -35.79 -150.551 -1 0 0 0 0.998 0.07 0 0.07 -0.998 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-1,"y":1,"z":3,"r":1,"g":"bridge","lines":1}
+1 484 160 -34.395 -170.503 -1 0 0 0 0.998 0.07 0 0.07 -0.998 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Обережно! У рові крокодил","en":"Careful! There is a crocodile in the moat"}
+1 2 260 -24 -110 0 0 -1 0 1 0 1 0 0 3021.dat
+1 2 250 -48 -90 1 0 0 0 1 0 0 0 1 4070.dat
+1 15 250 -38 -120 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+1 15 250 -32 -130 1 0 0 0 1 0 0 0 1 49668.dat
+1 2 270 -48 -90 1 0 0 0 1 0 0 0 1 4070.dat
+1 15 270 -38 -120 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+1 15 270 -32 -130 1 0 0 0 1 0 0 0 1 49668.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Він такий довгий, що лежить під мостом","en":"It is so long that it lies under the bridge"}
+1 2 220 -40 -120 1 0 0 0 1 0 0 0 1 3003.dat
+1 2 110 -40 -110 0 0 1 0 1 0 -1 0 0 4286.dat
+1 2 110 -40 -130 0 0 1 0 1 0 -1 0 0 4286.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві ялинки","en":"Two fir trees"}
+1 70 40 -32 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 2 30 -56 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 50 -56 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 288 30 -56 -50 0 0 1 0 1 0 -1 0 0 54200.dat
+1 288 50 -56 -50 0 0 -1 0 1 0 1 0 0 54200.dat
+1 70 280 -32 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 2 270 -56 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 290 -56 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 288 270 -56 -50 0 0 1 0 1 0 -1 0 0 54200.dat
+1 288 290 -56 -50 0 0 -1 0 1 0 1 0 0 54200.dat
+0 STEP

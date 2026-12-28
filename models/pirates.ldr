@@ -1,0 +1,138 @@
+0 Pirate Ship (LEGO Classic 10696)
+0 Name: pirates.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Піратський корабель","en":"Pirate Ship"},"emoji":"🏴‍☠️","blurb":{"uk":"Смугасті вітрила, гармати, штурвал і каюта капітана","en":"Striped sails, cannons, a wheel and a captain’s cabin"},"level":4}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"wheel","host":"post","hc":{"side":[1,-4]},"cc":{"cell":[1,0,1]},"kind":"fixed"},{"angle":0,"g":"flag","host":"masttop","hc":{"side":[1,-1]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":0,"g":"bow","kind":"fixed","host":"bowstud","hc":"stud","cc":{"cell":[0,0,0]}},{"angle":0,"g":"sprit","host":"bowpost","hc":{"side":[0,0]},"cc":{"cell":[0,0,0]},"kind":"fixed"}]
+
+0 !BUDUJEMO-STEP {"uk":"Темний кіль","en":"The dark keel"}
+1 72 20 -24 0 0 0 -1 0 1 0 1 0 0 3001.dat
+1 72 60 -24 0 0 0 -1 0 1 0 1 0 0 3001.dat
+1 70 40 -48 0 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Перед корпусу, скошений донизу","en":"The front of the hull, sloped underneath"}
+1 0 10 -24 -50 1 0 0 0 1 0 0 0 1 3665a.dat
+1 0 30 -24 -50 1 0 0 0 1 0 0 0 1 3665a.dat
+1 0 50 -24 -50 1 0 0 0 1 0 0 0 1 3665a.dat
+1 0 70 -24 -50 1 0 0 0 1 0 0 0 1 3665a.dat
+1 70 20 -48 -50 0 0 -1 0 1 0 1 0 0 3002.dat
+1 70 60 -48 -50 0 0 -1 0 1 0 1 0 0 3002.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Зад корпусу","en":"The back of the hull"}
+1 72 10 -24 50 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 72 30 -24 50 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 72 50 -24 50 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 72 70 -24 50 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 70 40 -48 40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 320 20 -48 70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 60 -48 70 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Жовті борти: їхні шипи дивляться назовні","en":"Yellow sides: their studs point outwards"}
+1 14 10 -72 -20 0 0 1 0 1 0 -1 0 0 30414.dat
+1 14 70 -72 -20 0 0 -1 0 1 0 1 0 0 30414.dat
+1 0 10 -72 30 1 0 0 0 1 0 0 0 1 3005.dat
+1 484 10 -72 60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 0 70 -72 30 1 0 0 0 1 0 0 0 1 3005.dat
+1 484 70 -72 60 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ніс корабля і жовта палуба","en":"The bow and the yellow deck"}
+1 25 40 -72 -70 1 0 0 0 1 0 0 0 1 3747b.dat
+1 0 10 -72 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 70 -72 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 14 40 -80 -20 0 0 -1 0 1 0 1 0 0 3035.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гармати з обох бортів","en":"Cannons on both sides"}
+1 72 -60 -62 -30 0 2.5 0 0 0 0.4 1 0 0 4589.dat
+1 0 -20 -62 10 0 2.5 0 0 0 0.4 1 0 0 6141.dat
+1 72 140 -62 -30 0 -2.5 0 0 0 0.4 -1 0 0 4589.dat
+1 0 100 -62 10 0 -2.5 0 0 0 0.4 -1 0 0 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Корма: чотири пісочні пластини тримають її згори","en":"The stern: four tan plates hold it from above"}
+1 484 20 -72 110 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 484 60 -72 110 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 10 -72 90 1 0 0 0 1 0 0 0 1 3005.dat
+1 25 70 -72 90 1 0 0 0 1 0 0 0 1 3005.dat
+1 19 10 -80 90 0 0 -1 0 1 0 1 0 0 3623.dat
+1 19 30 -80 90 0 0 -1 0 1 0 1 0 0 3623.dat
+1 19 50 -80 90 0 0 -1 0 1 0 1 0 0 3623.dat
+1 19 70 -80 90 0 0 -1 0 1 0 1 0 0 3623.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Поручні","en":"The rails"}
+1 19 10 -104 20 0 0 -1 0 1 0 1 0 0 3010.dat
+1 19 10 -104 -30 1 0 0 0 1 0 0 0 1 3040b.dat
+1 19 70 -104 20 0 0 -1 0 1 0 1 0 0 3010.dat
+1 19 70 -104 -30 1 0 0 0 1 0 0 0 1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Каюта капітана: два вікна дивляться назад","en":"The captain’s cabin: two windows look out at the back"}
+1 0 20 -128 110 -1 0 0 0 1 0 0 0 -1 60032.dat
+1 0 60 -128 110 -1 0 0 0 1 0 0 0 -1 60032.dat
+1 25 10 -104 80 0 0 -1 0 1 0 1 0 0 3004.dat
+1 25 70 -104 80 0 0 -1 0 1 0 1 0 0 3004.dat
+1 320 40 -104 70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 10 -128 70 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 70 -128 70 0 0 -1 0 1 0 1 0 0 3622.dat
+1 320 40 -128 70 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дах каюти і два ліхтарі","en":"The cabin roof and two lanterns"}
+1 484 40 -136 110 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 484 40 -136 90 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 484 40 -136 70 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 19 40 -160 110 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 14 10 -168 110 1 0 0 0 1 0 0 0 1 6141.dat
+1 14 70 -168 110 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Штурвал: одягни його на бічний шип","en":"The ship’s wheel: push it onto the side stud"}
+1 484 40 -160 70 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-P {"t":"b1x1s","c":"mint","x":1,"y":20,"z":-4,"r":2,"n":"post","lines":1}
+1 323 30 -184 70 -1 0 0 0 1 0 0 0 -1 87087.dat
+0 !BUDUJEMO-P {"t":"cross3","c":"white","x":0,"y":0,"z":0,"r":0,"g":"wheel","lines":1}
+1 15 30 -174 88 -1 0 0 0 0 -1 0 -1 0 15397.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Головна щогла","en":"The main mast"}
+1 70 40 -104 0 1 0 0 0 1 0 0 0 1 6143.dat
+1 70 40 -128 0 1 0 0 0 1 0 0 0 1 6143.dat
+1 0 40 -136 0 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Велике смугасте вітрило","en":"The big striped sail"}
+1 15 20 -160 10 1 0 0 0 1 0 0 0 1 3747b.dat
+1 15 60 -160 10 1 0 0 0 1 0 0 0 1 3747b.dat
+1 4 40 -184 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 40 -208 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 320 40 -232 -10 1 0 0 0 1 0 0 0 1 3037.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Щогла за вітрилом","en":"The mast behind the sail"}
+1 484 40 -184 10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 484 40 -208 10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 484 40 -232 10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кошик вартового і піратський прапор","en":"The crow’s nest and the pirate flag"}
+1 14 40 -240 0 1 0 0 0 1 0 0 0 1 4032a.dat
+1 0 30 -264 10 1 0 0 0 1 0 0 0 1 3062b.dat
+1 484 30 -288 10 1 0 0 0 1 0 0 0 1 3062b.dat
+0 !BUDUJEMO-P {"t":"hl","c":"darkGrey","x":1,"y":36,"z":-1,"r":1,"n":"masttop","lines":1}
+1 72 30 -312 10 0 0 -1 0 1 0 1 0 0 4070.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"black","x":0,"y":0,"z":0,"r":1,"g":"flag","lines":1}
+1 0 48 -292 40 0 -1 0 0 0 1 -1 0 0 3020.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"white","x":1,"y":1,"z":0,"r":0,"g":"flag","lines":1}
+1 15 56 -302 30 0 -1 0 0 0 -1 1 0 0 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Бушприт — довга жердина на носі","en":"The bowsprit — a long pole at the front"}
+0 !BUDUJEMO-P {"t":"j12","c":"orange","x":1,"y":9,"z":5,"r":0,"n":"bowstud","lines":1}
+1 25 40 -80 -110 1 0 0 0 1 0 0 0 1 15573.dat
+0 !BUDUJEMO-P {"t":"hl","c":"darkGrey","x":0,"y":0,"z":0,"r":0,"g":"bow","n":"bowpost","lines":1}
+1 72 40 -104 -110 1 0 0 0 1 0 0 0 1 4070.dat
+0 !BUDUJEMO-P {"t":"rb1","c":"darkOrange","x":0,"y":0,"z":0,"r":0,"g":"sprit","lines":1}
+1 484 40 -94 -144 1 0 0 0 0 -1 0 1 0 3062b.dat
+0 !BUDUJEMO-P {"t":"cone","c":"darkGrey","x":0,"y":3,"z":0,"r":0,"g":"sprit","lines":1}
+1 72 40 -94 -168 1 0 0 0 0 -1 0 1 0 4589.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Передня щогла з вітрилом","en":"The front mast with its sail"}
+1 320 40 -104 -80 1 0 0 0 1 0 0 0 1 3003.dat
+1 15 40 -112 -80 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 15 40 -136 -100 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 4 40 -160 -100 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 20 -184 -90 1 0 0 0 1 0 0 0 1 3039.dat
+1 15 60 -184 -90 1 0 0 0 1 0 0 0 1 3039.dat
+1 4 30 -208 -90 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP

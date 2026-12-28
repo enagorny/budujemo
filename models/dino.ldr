@@ -2,7 +2,7 @@
 0 Name: dino.ldr
 0 Author: Budujemo! LEGO 10696 instructions app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
-0 !BUDUJEMO {"name":{"uk":"Динозавр","en":"Dinosaur"},"emoji":"🦖","blurb":{"uk":"Тиранозавр: велика паща і маленькі лапки","en":"A T. rex: a big mouth and tiny arms"},"level":2}
+0 !BUDUJEMO {"name":{"uk":"Динозавр","en":"Dinosaur"},"emoji":"🦕","blurb":{"uk":"Тиранозавр: велика паща і маленькі лапки","en":"A T. rex: a big mouth and tiny arms"},"level":2}
 
 0 !BUDUJEMO-STEP {"uk":"Тулуб: зелена цеглинка з’єднує дві темні","en":"The body: a green brick joins two dark ones"}
 1 288 20 -72 20 0 0 -1 0 1 0 1 0 0 3001.dat

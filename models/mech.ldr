@@ -1,0 +1,167 @@
+0 Mega Mech (LEGO Classic 10696)
+0 Name: mech.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Мегаробот","en":"Mega Mech"},"emoji":"🦾","blurb":{"uk":"Скляна кабіна, гармата і клешня. Талія крутиться, руки піднімаються","en":"A glass cockpit, a cannon and a claw. The waist turns and the arms lift"},"level":4,"play":[{"g":"torso","to":35,"ms":900},{"g":"gunarm","to":-20,"ms":700},{"g":"torso","to":-35,"ms":1300},{"g":"clawarm","to":-20,"ms":700}]}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"torso","host":"hip","hc":"turn","child":"waist","cc":"turn","min":-60,"max":60,"kind":"turn"},{"angle":15,"g":"gunarm","host":"leftclip","hc":"clip","child":"gunbar","cc":"bar","min":-40,"max":60,"kind":"hinge"},{"angle":0,"g":"gun","kind":"fixed","host":"gunface","hc":"face","cc":{"at":[0,0,0]}},{"angle":35,"g":"clawarm","host":"rightclip","hc":"clip","child":"clawbar","cc":"bar","min":-40,"max":45,"kind":"hinge"},{"angle":0,"g":"claw","kind":"fixed","host":"clawface","hc":"face","cc":{"at":[0,0,0]}},{"angle":0,"g":"thumb","kind":"fixed","host":"thumbseat","hc":"stud","cc":{"cell":[0,0,0]}}]
+
+0 !BUDUJEMO-STEP {"uk":"Таз: біла пластина і поворотне коло","en":"The hips: a white plate and a turntable"}
+1 15 20 -112 0 -1 0 0 0 1 0 0 0 -1 3795.dat
+0 !BUDUJEMO-P {"t":"ttb","c":"red","x":0,"y":14,"z":-1,"r":0,"n":"hip","lines":1}
+1 4 20 -120 0 1 0 0 0 1 0 0 0 1 3680.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ноги чіпляй знизу","en":"Click the legs on from below"}
+1 320 -20 -104 10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 60 -104 10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 71 -20 -104 -10 1 0 0 0 1 0 0 0 1 3684c.dat
+1 71 60 -104 -10 1 0 0 0 1 0 0 0 1 3684c.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чорні рамки ззаду ніг, а під ними білі пластини","en":"Black frames behind the legs and white plates under them"}
+1 0 -20 -80 10 -1 0 0 0 1 0 0 0 -1 60032.dat
+1 0 60 -80 10 -1 0 0 0 1 0 0 0 -1 60032.dat
+1 15 -20 -32 -20 0 0 -1 0 1 0 1 0 0 3020.dat
+1 15 60 -32 -20 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Важкі ступні — теж знизу","en":"Heavy feet — from below too"}
+1 71 -20 -24 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 71 60 -24 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 0 -30 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 -30 -24 10 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 0 -10 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 -10 -24 10 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 0 50 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 50 -24 10 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 0 70 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 0 70 -24 10 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Червоні носки. Сірий поворотний верх клацає на таз","en":"Red toe caps. The grey turning top clicks onto the hips"}
+1 4 -20 -32 -50 1 0 0 0 1 0 0 0 1 85984.dat
+1 4 60 -32 -50 1 0 0 0 1 0 0 0 1 85984.dat
+0 !BUDUJEMO-P {"t":"ttt","c":"lightGrey","x":0,"y":14,"z":-1,"r":0,"g":"torso","n":"waist","lines":1}
+1 71 20 -120 0 1 0 0 0 1 0 0 0 1 3679.dat
+0 !BUDUJEMO-P {"t":"b2x2","c":"lightGrey","x":0,"y":15,"z":-1,"r":0,"g":"torso","lines":1}
+1 71 20 -144 0 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"black","x":0,"y":18,"z":-1,"r":0,"g":"torso","lines":1}
+1 0 20 -152 -20 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Червоні груди","en":"The red chest"}
+0 !BUDUJEMO-P {"t":"b2x8","c":"red","x":-3,"y":19,"z":-1,"r":1,"g":"torso","lines":1}
+1 4 20 -176 0 -1 0 0 0 1 0 0 0 -1 3007.dat
+0 !BUDUJEMO-P {"t":"b2x4","c":"red","x":-1,"y":19,"z":1,"r":1,"g":"torso","lines":1}
+1 4 20 -176 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"lightGrey","x":-1,"y":22,"z":-2,"r":1,"g":"torso","lines":1}
+1 71 20 -184 20 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"lightGrey","x":-1,"y":22,"z":0,"r":1,"g":"torso","lines":1}
+1 71 20 -184 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Скляна кабіна і два затискачі для рук","en":"The glass cockpit and two clips for the arms"}
+0 !BUDUJEMO-P {"t":"s22","c":"transClear","x":-1,"y":22,"z":1,"r":0,"g":"torso","lines":1}
+1 47 0 -200 -30 1 0 0 0 1 0 0 0 1 3039.dat
+0 !BUDUJEMO-P {"t":"s22","c":"transClear","x":1,"y":22,"z":1,"r":0,"g":"torso","lines":1}
+1 47 40 -200 -30 1 0 0 0 1 0 0 0 1 3039.dat
+0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":-3,"y":22,"z":-1,"r":0,"g":"torso","n":"leftclip","lines":1}
+1 14 -50 -184 0 0 0 1 0 1 0 -1 0 0 63868.dat
+0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":4,"y":22,"z":-1,"r":0,"g":"torso","n":"rightclip","lines":1}
+1 14 90 -184 0 0 0 1 0 1 0 -1 0 0 63868.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":-2,"y":22,"z":-1,"r":0,"g":"torso","lines":1}
+1 4 -30 -184 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":3,"y":22,"z":-1,"r":0,"g":"torso","lines":1}
+1 4 70 -184 0 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Двигуни ззаду — чіпляй знизу","en":"Engines at the back — from below"}
+0 !BUDUJEMO-P {"t":"rb1","c":"black","x":0,"y":19,"z":-2,"r":0,"g":"torso","lines":1}
+1 0 10 -176 30 1 0 0 0 1 0 0 0 1 3062b.dat
+0 !BUDUJEMO-P {"t":"rb1","c":"black","x":1,"y":19,"z":-2,"r":0,"g":"torso","lines":1}
+1 0 30 -176 30 1 0 0 0 1 0 0 0 1 3062b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Сталеві плечі","en":"Shoulders of steel"}
+0 !BUDUJEMO-P {"t":"p2x2","c":"red","x":-3,"y":23,"z":-1,"r":0,"g":"torso","lines":1}
+1 4 -40 -192 0 1 0 0 0 1 0 0 0 1 3022.dat
+0 !BUDUJEMO-P {"t":"p2x2","c":"red","x":3,"y":23,"z":-1,"r":0,"g":"torso","lines":1}
+1 4 80 -192 0 1 0 0 0 1 0 0 0 1 3022.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"lightGrey","x":-1,"y":23,"z":-1,"r":1,"g":"torso","lines":1}
+1 71 20 -192 0 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 !BUDUJEMO-P {"t":"b2x2","c":"darkRed","x":0,"y":24,"z":-1,"r":0,"g":"torso","lines":1}
+1 320 20 -216 0 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-P {"t":"cs31","c":"lightGrey","x":-3,"y":24,"z":-1,"r":3,"g":"torso","lines":1}
+1 71 -30 -216 10 0 0 1 0 1 0 -1 0 0 50950.dat
+0 !BUDUJEMO-P {"t":"cs31","c":"lightGrey","x":2,"y":24,"z":-1,"r":1,"g":"torso","lines":1}
+1 71 70 -216 10 0 0 -1 0 1 0 1 0 0 50950.dat
+0 !BUDUJEMO-P {"t":"cs31","c":"lightGrey","x":-3,"y":24,"z":0,"r":3,"g":"torso","lines":1}
+1 71 -30 -216 -10 0 0 1 0 1 0 -1 0 0 50950.dat
+0 !BUDUJEMO-P {"t":"cs31","c":"lightGrey","x":2,"y":24,"z":0,"r":1,"g":"torso","lines":1}
+1 71 70 -216 -10 0 0 -1 0 1 0 1 0 0 50950.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Голова з червоними очима","en":"The head with red eyes"}
+0 !BUDUJEMO-P {"t":"hl","c":"darkGrey","x":0,"y":27,"z":0,"r":0,"g":"torso","lines":1}
+1 72 10 -240 -10 1 0 0 0 1 0 0 0 1 4070.dat
+0 !BUDUJEMO-P {"t":"hl","c":"darkGrey","x":1,"y":27,"z":0,"r":0,"g":"torso","lines":1}
+1 72 30 -240 -10 1 0 0 0 1 0 0 0 1 4070.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"darkRed","x":0,"y":27,"z":-1,"r":1,"g":"torso","lines":1}
+1 320 20 -240 10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"transRed","x":0,"y":27,"z":0,"side":"f","g":"torso","lines":1}
+1 36 10 -230 -40 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"transRed","x":1,"y":27,"z":0,"side":"f","g":"torso","lines":1}
+1 36 30 -230 -40 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+0 !BUDUJEMO-P {"t":"cs21","c":"red","x":0,"y":30,"z":-1,"r":0,"g":"torso","lines":1}
+1 4 10 -240 0 1 0 0 0 1 0 0 0 1 11477.dat
+0 !BUDUJEMO-P {"t":"cs21","c":"red","x":1,"y":30,"z":-1,"r":0,"g":"torso","lines":1}
+1 4 30 -240 0 1 0 0 0 1 0 0 0 1 11477.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Перша рука: біла ручка клацає в затискач","en":"The first arm: the white handle clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":0,"y":0,"z":0,"r":2,"g":"gunarm","n":"gunbar","lines":1}
+1 15 -50 -176.167 -59.495 0 0 -1 -0.259 0.966 0 0.966 0.259 0 60478.dat
+0 !BUDUJEMO-P {"t":"rp2","c":"yellow","x":0,"y":-1,"z":0,"r":0,"g":"gunarm","lines":1}
+1 14 -40 -168.44 -57.425 1 0 0 0 0.966 -0.259 0 0.259 0.966 4032a.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"darkRed","x":1,"y":0,"z":0,"r":0,"g":"gunarm","lines":1}
+1 320 -30 -176.167 -59.495 0 0 -1 -0.259 0.966 0 0.966 0.259 0 3023.dat
+0 !BUDUJEMO-P {"t":"b2x4","c":"darkGrey","x":0,"y":1,"z":0,"r":0,"g":"gunarm","lines":1}
+1 72 -40 -194.173 -85.026 0 0 -1 -0.259 0.966 0 0.966 0.259 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гармата","en":"The cannon"}
+0 !BUDUJEMO-P {"t":"p1x2","c":"darkRed","x":0,"y":4,"z":1,"r":0,"g":"gunarm","lines":1}
+1 320 -50 -201.901 -87.096 0 0 -1 -0.259 0.966 0 0.966 0.259 0 3023.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"darkRed","x":1,"y":4,"z":1,"r":0,"g":"gunarm","lines":1}
+1 320 -30 -201.901 -87.096 0 0 -1 -0.259 0.966 0 0.966 0.259 0 3023.dat
+0 !BUDUJEMO-P {"t":"brk","c":"black","x":0,"y":4,"z":3,"r":0,"g":"gunarm","n":"gunface","lines":1}
+1 0 -40 -194.136 -116.074 1 0 0 0 0.966 -0.259 0 0.259 0.966 44728.dat
+0 !BUDUJEMO-P {"t":"grille","c":"lightGrey","x":0,"y":5,"z":2,"r":0,"g":"gunarm","lines":1}
+1 71 -50 -204.452 -108.485 0 0 -1 -0.259 0.966 0 0.966 0.259 0 2412b.dat
+0 !BUDUJEMO-P {"t":"grille","c":"lightGrey","x":1,"y":5,"z":2,"r":0,"g":"gunarm","lines":1}
+1 71 -30 -204.452 -108.485 0 0 -1 -0.259 0.966 0 0.966 0.259 0 2412b.dat
+0 !BUDUJEMO-P {"t":"rgril","c":"black","x":0,"y":0,"z":0,"r":0,"g":"gun","lines":1}
+1 0 -40 -163.947 -151.466 1 0 0 0 -0.259 -0.966 0 0.966 -0.259 92947.dat
+0 !BUDUJEMO-P {"t":"dome","c":"black","x":0,"y":3,"z":0,"r":0,"g":"gun","lines":1}
+1 0 -40 -157.735 -174.649 1 0 0 0 -0.259 -0.966 0 0.966 -0.259 98100.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Друга рука: чорна ручка клацає в затискач","en":"The second arm: the black handle clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barb","c":"black","x":0,"y":0,"z":0,"r":2,"g":"clawarm","n":"clawbar","lines":1}
+1 0 90 -178.72 -52.119 -1 0 0 0 0.819 0.574 0 0.574 -0.819 30236.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkRed","x":0,"y":-1,"z":0,"r":0,"g":"clawarm","lines":1}
+1 320 80 -141.853 -62.928 0 0 -1 -0.574 0.819 0 0.819 0.574 0 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkRed","x":1,"y":-1,"z":0,"r":0,"g":"clawarm","lines":1}
+1 320 100 -141.853 -62.928 0 0 -1 -0.574 0.819 0 0.819 0.574 0 3710.dat
+0 !BUDUJEMO-P {"t":"b2x4","c":"darkGrey","x":0,"y":0,"z":1,"r":0,"g":"clawarm","lines":1}
+1 72 90 -150.041 -93.076 0 0 -1 -0.574 0.819 0 0.819 0.574 0 3001.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"black","x":0,"y":3,"z":0,"r":0,"g":"clawarm","lines":1}
+1 0 90 -168.066 -81.282 0 0 -1 -0.574 0.819 0 0.819 0.574 0 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Клешня з трьома пазурами","en":"A claw with three talons"}
+0 !BUDUJEMO-P {"t":"brk","c":"orange","x":0,"y":3,"z":4,"r":0,"g":"clawarm","n":"clawface","lines":1}
+1 25 90 -139.387 -122.24 1 0 0 0 0.819 -0.574 0 0.574 0.819 44728.dat
+0 !BUDUJEMO-P {"t":"grille","c":"red","x":0,"y":4,"z":3,"r":0,"g":"clawarm","lines":1}
+1 4 80 -151.676 -118.637 0 0 -1 -0.574 0.819 0 0.819 0.574 0 2412b.dat
+0 !BUDUJEMO-P {"t":"grille","c":"red","x":1,"y":4,"z":3,"r":0,"g":"clawarm","lines":1}
+1 4 100 -151.676 -118.637 0 0 -1 -0.574 0.819 0 0.819 0.574 0 2412b.dat
+0 !BUDUJEMO-P {"t":"b2x2","c":"darkRed","x":0,"y":0,"z":0,"r":0,"g":"claw","lines":1}
+1 320 90 -98.914 -145.172 1 0 0 0 -0.574 -0.819 0 0.819 -0.574 3003.dat
+0 !BUDUJEMO-P {"t":"cone","c":"darkGrey","x":0,"y":3,"z":0,"r":0,"g":"claw","lines":1}
+1 72 80 -93.34 -170.568 1 0 0 0 -0.574 -0.819 0 0.819 -0.574 4589.dat
+0 !BUDUJEMO-P {"t":"cone","c":"darkGrey","x":1,"y":3,"z":0,"r":0,"g":"claw","lines":1}
+1 72 100 -93.34 -170.568 1 0 0 0 -0.574 -0.819 0 0.819 -0.574 4589.dat
+0 !BUDUJEMO-P {"t":"j12","c":"orange","x":0,"y":3,"z":1,"r":0,"g":"claw","n":"thumbseat","lines":1}
+1 25 90 -86.134 -145.99 1 0 0 0 -0.574 -0.819 0 0.819 -0.574 15573.dat
+0 !BUDUJEMO-P {"t":"cone","c":"darkGrey","x":0,"y":0,"z":0,"r":0,"g":"thumb","lines":1}
+1 72 90 -72.368 -165.65 1 0 0 0 -0.574 -0.819 0 0.819 -0.574 4589.dat
+0 STEP

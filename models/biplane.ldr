@@ -1,0 +1,98 @@
+0 Biplane (LEGO Classic 10696)
+0 Name: biplane.ldr
+0 Author: Budujemo! LEGO 10696 instructions app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Біплан «Кукурудзник»","en":"Biplane"},"emoji":"🛩️","blurb":{"uk":"Синьо-жовтий, як прапор України. Пропелер крутиться, колеса котяться","en":"Blue and yellow, like the flag of Ukraine. The propeller spins and the wheels roll"},"level":4,"play":[{"g":"prop","spin":900}]}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"engine","host":"mount","hc":{"side":[0,5]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
+
+0 !BUDUJEMO-STEP {"uk":"Сірий живіт: синя цеглинка тримає дві довгі","en":"The grey belly: a blue brick holds two long ones"}
+1 71 20 -32 20 0 0 -1 0 1 0 1 0 0 3007.dat
+1 71 60 -32 20 0 0 -1 0 1 0 1 0 0 3007.dat
+1 1 40 -56 60 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Синій ніс","en":"The blue nose"}
+1 1 10 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 30 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 50 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 70 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чіпляй знизу. Шипи жовтої цеглинки дивляться вперед: там буде мотор","en":"Click these on from below. The studs of the yellow brick point forward: the engine goes there"}
+1 71 20 -32 -80 1 0 0 0 1 0 0 0 1 3003.dat
+1 71 60 -32 -80 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-P {"t":"b1x4s","c":"yellow","x":0,"y":1,"z":5,"r":3,"n":"mount","lines":1}
+1 14 40 -32 -110 1 0 0 0 1 0 0 0 1 30414.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Нижні крила — теж знизу","en":"The lower wings — from below too"}
+1 272 -20 -8 0 -1 0 0 0 1 0 0 0 -1 3032.dat
+1 272 100 -8 0 -1 0 0 0 1 0 0 0 -1 3032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Великі колеса спереду, малі ззаду","en":"Big wheels at the front, small ones at the back"}
+1 71 40 -8 -70 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 0 40 0 -70 1 0 0 0 1 0 0 0 1 2926.dat
+1 71 40 -8 80 0 0 -1 0 1 0 1 0 0 3020.dat
+1 71 40 0 80 0 0 -1 0 1 0 1 0 0 3020.dat
+1 0 40 8 80 1 0 0 0 1 0 0 0 1 4600.dat
+1 71 -20 5 -70 0 0 -1 0 1 0 1 0 0 6014b.dat
+1 0 -20 5 -70 0 0 -1 0 1 0 1 0 0 87697.dat
+1 71 100 5 -70 0 0 1 0 1 0 -1 0 0 6014b.dat
+1 0 100 5 -70 0 0 1 0 1 0 -1 0 0 87697.dat
+1 71 12 13 80 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 12 13 80 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 68 13 80 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 68 13 80 0 0 -1 0 1 0 1 0 0 87414.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Вікна для пасажирів і скло пілота","en":"Windows for the passengers and glass for the pilot"}
+1 0 10 -80 20 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 70 -80 20 0 0 -1 0 1 0 1 0 0 60032.dat
+1 0 10 -80 -20 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 70 -80 -20 0 0 -1 0 1 0 1 0 0 60032.dat
+1 47 20 -80 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -80 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 1 40 -56 -100 -1 0 0 0 1 0 0 0 -1 88930.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвіст звужується","en":"The tail gets thinner"}
+1 1 40 -80 60 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 20 -56 90 -1 0 0 0 1 0 0 0 -1 3660a.dat
+1 1 60 -56 90 -1 0 0 0 1 0 0 0 -1 3660a.dat
+1 1 30 -80 120 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 50 -80 120 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 10 -80 90 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 1 70 -80 90 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвостові крильця","en":"Tail wings"}
+1 272 30 -88 80 0 0 -1 0 1 0 1 0 0 3710.dat
+1 272 50 -88 80 0 0 -1 0 1 0 1 0 0 3710.dat
+1 14 10 -88 140 -1 0 0 0 1 0 0 0 -1 3021.dat
+1 14 70 -88 140 -1 0 0 0 1 0 0 0 -1 3021.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кіль: жовтий знизу, синій згори","en":"The fin: yellow below, blue on top"}
+1 14 40 -112 140 1 0 0 0 1 0 0 0 1 3003.dat
+1 1 40 -112 110 1 0 0 0 1 0 0 0 1 3039.dat
+1 1 40 -136 150 1 0 0 0 1 0 0 0 1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Сірі стійки і верхнє крило","en":"Grey struts and the upper wing"}
+1 71 -70 -80 10 1 0 0 0 1 0 0 0 1 4460b.dat
+1 71 150 -80 10 1 0 0 0 1 0 0 0 1 4460b.dat
+1 14 40 -88 0 -1 0 0 0 1 0 0 0 -1 3035.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Сині кінці крила: темні плитки тримають їх згори","en":"Blue wing tips: dark tiles hold them from above"}
+1 1 -80 -88 0 1 0 0 0 1 0 0 0 1 3031.dat
+1 1 160 -88 0 1 0 0 0 1 0 0 0 1 3031.dat
+1 272 -40 -96 0 -1 0 0 0 1 0 0 0 -1 87079.dat
+1 272 120 -96 0 -1 0 0 0 1 0 0 0 -1 87079.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Мотор: чорна пластина клацає на бічні шипи","en":"The engine: the black plate clicks onto the side studs"}
+0 !BUDUJEMO-P {"t":"p2x4","c":"black","x":0,"y":0,"z":-1,"r":1,"g":"engine","lines":1}
+1 0 40 -32 -128 -1 0 0 0 0 1 0 1 0 3020.dat
+0 !BUDUJEMO-P {"t":"frame","c":"yellow","x":0,"y":1,"z":-2,"r":0,"g":"engine","lines":1}
+1 14 40 -32 -136 1 0 0 0 0 -1 0 1 0 64799.dat
+0 !BUDUJEMO-P {"t":"rgril","c":"black","x":1,"y":1,"z":-1,"r":0,"g":"engine","lines":1}
+1 0 40 -32 -152 1 0 0 0 0 -1 0 1 0 92947.dat
+0 !BUDUJEMO-P {"t":"j22","c":"blue","x":1,"y":4,"z":-1,"r":0,"g":"engine","n":"jumper","lines":1}
+1 1 40 -32 -160 1 0 0 0 0 -1 0 1 0 87580.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Пропелер на один шип — і він крутиться!","en":"The propeller goes on that one stud — and it spins!"}
+0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
+1 0 40 -32 -184 0.94 0 -0.342 -0.342 0 -0.94 0 1 0 2479.dat
+0 STEP

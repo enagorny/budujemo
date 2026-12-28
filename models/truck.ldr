@@ -35,8 +35,8 @@
 1 0 70 -14 -260 0 0 -1 0 1 0 1 0 0 61254.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Затискач ззаду — на ньому кузов буде перекидатися","en":"A clip at the back — the dump bed will tip on it"}
-0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":1,"y":7,"z":0,"r":2,"n":"tipclip","lines":1}
-1 14 30 -64 -10 -1 0 0 0 1 0 0 0 -1 61252.dat
+0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":1,"y":7,"z":0,"r":2,"n":"tipclip","lines":1}
+1 14 30 -64 -20 0 0 -1 0 1 0 1 0 0 63868.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Пластина з ручкою клацає в затискач, на неї — дно кузова","en":"The plate with a handle clicks into the clip, the bed floor goes on top"}
 0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":8,"z":-3,"r":0,"g":"bed","n":"tipbar","lines":1}
