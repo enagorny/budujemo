@@ -6,22 +6,22 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":-15,"g":"jaw","host":"jawclip","hc":"clip","child":"jawbar","cc":"bar","min":-40,"max":0,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Чотири лапи","en":"Four legs"}
+0 !BUDUJEMO-STEP {"uk":"Черевце, довга щелепа і цеглинка, що їх з’єднує","en":"The belly, the long jaw, and a brick that joins them"}
+1 2 20 -32 0 0 0 -1 0 1 0 1 0 0 3034.dat
+1 27 20 -32 -140 0 0 -1 0 1 0 1 0 0 3795.dat
+1 2 20 -56 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Спина і хвіст","en":"The back and the tail"}
+1 288 20 -56 20 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 20 -56 -120 1 0 0 0 1 0 0 0 1 3003.dat
+1 2 10 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
+1 2 30 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири лапи чіпляй знизу","en":"Click the four legs on from below"}
 1 2 10 -24 30 0 0 1 0 1 0 -1 0 0 3040b.dat
 1 2 30 -24 30 0 0 -1 0 1 0 1 0 0 3040b.dat
 1 2 10 -24 -90 0 0 1 0 1 0 -1 0 0 3040b.dat
 1 2 30 -24 -90 0 0 -1 0 1 0 1 0 0 3040b.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Черевце і довга нижня щелепа","en":"The belly and the long lower jaw"}
-1 2 20 -32 0 0 0 -1 0 1 0 1 0 0 3034.dat
-1 27 20 -32 -140 0 0 -1 0 1 0 1 0 0 3795.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Спина і хвіст","en":"The back and the tail"}
-1 288 20 -56 20 0 0 -1 0 1 0 1 0 0 3001.dat
-1 2 20 -56 -60 0 0 -1 0 1 0 1 0 0 3001.dat
-1 2 20 -56 -120 1 0 0 0 1 0 0 0 1 3003.dat
-1 2 10 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
-1 2 30 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Гребінці на спині","en":"Spikes along the back"}
 1 288 10 -56 50 -1 0 0 0 1 0 0 0 -1 54200.dat

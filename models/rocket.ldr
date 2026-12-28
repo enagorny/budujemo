@@ -2,40 +2,38 @@
 0 Name: rocket.ldr
 0 Author: Budujemo! LEGO 10696 instructions app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
-0 !BUDUJEMO {"name":{"uk":"Ракета","en":"Rocket"},"emoji":"🚀","blurb":{"uk":"Червоний ніс, крильця і жовте полум’я — старт!","en":"A red nose, fins and yellow flames — lift off!"},"level":1}
+0 !BUDUJEMO {"name":{"uk":"Ракета","en":"Rocket"},"emoji":"🚀","blurb":{"uk":"Чотири прискорювачі, віконця і полум’я — старт!","en":"Four boosters, round windows and flames — lift off!"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Полум’я з прозорих цеглинок і червона пластина","en":"Flames from see-through bricks and a red plate"}
-1 46 40 -24 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 46 40 -24 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 1 40 -32 -40 1 0 0 0 1 0 0 0 1 3031.dat
+0 !BUDUJEMO-STEP {"uk":"Полум’я по колу і синя пластина","en":"Flames all around and a blue plate"}
+1 46 30 -24 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 46 90 -24 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 45 60 -24 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 45 60 -24 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 14 60 -24 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 1 60 -32 -60 1 0 0 0 1 0 0 0 1 3031.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Перша частина ракети","en":"The first part of the rocket"}
-1 71 40 -56 -40 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-STEP {"uk":"Середина ракети: три однакові цеглинки","en":"The middle of the rocket: three bricks, all the same"}
+1 71 60 -56 -60 1 0 0 0 1 0 0 0 1 3003.dat
+1 71 60 -80 -60 1 0 0 0 1 0 0 0 1 3003.dat
+1 71 60 -104 -60 1 0 0 0 1 0 0 0 1 3003.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири крильця по колу","en":"Four fins all around"}
-1 0 30 -56 -70 1 0 0 0 1 0 0 0 1 3040b.dat
-1 0 70 -56 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
-1 0 50 -56 -10 -1 0 0 0 1 0 0 0 -1 3040b.dat
-1 0 10 -56 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+0 !BUDUJEMO-STEP {"uk":"Чотири високі прискорювачі по колу","en":"Four tall boosters all around"}
+1 71 60 -104 -90 1 0 0 0 1 0 0 0 1 3684c.dat
+1 71 60 -104 -30 -1 0 0 0 1 0 0 0 -1 3684c.dat
+1 71 30 -104 -50 0 0 1 0 1 0 -1 0 0 4460b.dat
+1 71 90 -104 -70 0 0 -1 0 1 0 1 0 0 4460b.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Ракета росте вгору","en":"The rocket grows taller"}
-1 15 40 -80 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 15 40 -80 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 71 40 -104 -40 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-STEP {"uk":"Червоний корпус","en":"The red body"}
+1 4 60 -128 -60 1 0 0 0 1 0 0 0 1 6143.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Віконця-ілюмінатори","en":"Round windows"}
-1 321 40 -128 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 321 30 -128 -50 1 0 0 0 1 0 0 0 1 87087.dat
-1 321 50 -128 -50 1 0 0 0 1 0 0 0 1 87087.dat
-1 47 30 -118 -80 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
-1 47 50 -118 -80 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 321 60 -152 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 50 -152 -70 1 0 0 0 1 0 0 0 1 87087.dat
+1 321 70 -152 -70 1 0 0 0 1 0 0 0 1 87087.dat
+1 47 50 -142 -100 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 47 70 -142 -100 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Ще один білий поверх","en":"One more white floor"}
-1 15 30 -152 -40 0 0 -1 0 1 0 1 0 0 3004.dat
-1 15 50 -152 -40 0 0 -1 0 1 0 1 0 0 3004.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Червоний ніс","en":"The red nose"}
-1 4 40 -176 -40 1 0 0 0 1 0 0 0 1 6143.dat
-1 4 40 -176 -50 1 0 0 0 1 0 0 0 1 85984.dat
-1 4 40 -176 -30 -1 0 0 0 1 0 0 0 -1 85984.dat
+0 !BUDUJEMO-STEP {"uk":"Круглий чорний ніс","en":"The round black nose"}
+1 4 60 -176 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 0 60 -200 -60 1 0 0 0 1 0 0 0 1 98100.dat
 0 STEP

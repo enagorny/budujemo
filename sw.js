@@ -1,5 +1,5 @@
 // Offline cache for the instructions app.
-const VERSION = 'b10696-3efaf4a9e8'; // filled in by tools/build.js
+const VERSION = 'b10696-285583def2'; // filled in by tools/build.js
 const SHELL = ['./', './index.html', './app.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

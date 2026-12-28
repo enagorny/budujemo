@@ -4,14 +4,14 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Качечка","en":"Duck"},"emoji":"🦆","blurb":{"uk":"Зелена голова, жовтий дзьобик і хвостик догори","en":"A green head, a yellow bill and a perky tail"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Коричневий животик","en":"The brown tummy"}
+0 !BUDUJEMO-STEP {"uk":"Дві коричневі цеглинки, а біла їх з’єднує","en":"Two brown bricks, and a white one joins them"}
 1 70 20 -24 -40 0 0 -1 0 1 0 1 0 0 3001.dat
 1 70 60 -24 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 15 40 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Біла спинка і початок хвостика","en":"The white back and the start of the tail"}
+0 !BUDUJEMO-STEP {"uk":"Початок хвостика","en":"The start of the tail"}
 1 0 30 -48 -10 -1 0 0 0 1 0 0 0 -1 3665a.dat
 1 0 50 -48 -10 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 15 40 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Крильця з обох боків","en":"A wing on each side"}
 1 71 10 -48 -50 -1 0 0 0 1 0 0 0 -1 50950.dat

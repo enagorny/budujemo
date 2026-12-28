@@ -6,11 +6,9 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":41,"g":"slide","host":"slideclip","hc":"clip","child":"slidebar","cc":"bar","min":10,"max":41,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Зелена галявина","en":"A green lawn"}
+0 !BUDUJEMO-STEP {"uk":"Дві зелені пластини, а сині цеглинки їх з’єднують","en":"Two green plates, and blue bricks that join them"}
 1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
 1 10 40 -8 -120 1 0 0 0 1 0 0 0 1 3031.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Перший поверх вежі","en":"The first floor of the tower"}
 1 1 20 -32 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 1 1 60 -32 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP

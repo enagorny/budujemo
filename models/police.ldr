@@ -4,15 +4,15 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Поліцейська машина","en":"Police Car"},"emoji":"🚓","blurb":{"uk":"Білі двері і сині мигалки на даху — віу-віу!","en":"White doors and blue lights on the roof — nee-naw!"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Дві осі, а на них — синє дно","en":"Two wheel plates, with the blue floor on top"}
-1 0 40 -8 -30 1 0 0 0 1 0 0 0 1 2926.dat
-1 0 40 -8 -150 1 0 0 0 1 0 0 0 1 2926.dat
+0 !BUDUJEMO-STEP {"uk":"Дно з двох пластин, а двері тримають їх разом","en":"A floor of two plates, and the doors hold them together"}
 1 272 40 -16 -60 0 0 -1 0 1 0 1 0 0 3032.dat
 1 1 40 -16 -160 1 0 0 0 1 0 0 0 1 3031.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Білі двері тримають обидві половини","en":"The white doors hold both halves together"}
 1 15 20 -40 -100 0 0 -1 0 1 0 1 0 0 3001.dat
 1 15 60 -40 -100 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві осі чіпляй знизу","en":"Click the two wheel plates on from below"}
+1 0 40 -8 -30 1 0 0 0 1 0 0 0 1 2926.dat
+1 0 40 -8 -150 1 0 0 0 1 0 0 0 1 2926.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Синій перед і синій багажник","en":"The blue front and the blue boot"}
 1 1 40 -40 -30 -1 0 0 0 1 0 0 0 -1 3010.dat

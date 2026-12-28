@@ -2,49 +2,54 @@
 0 Name: car.ldr
 0 Author: Budujemo! LEGO 10696 instructions app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
-0 !BUDUJEMO {"name":{"uk":"Синій кабріолет","en":"Blue Convertible"},"emoji":"🚗","blurb":{"uk":"Широкі колеса, скло і два сидіння","en":"Wide wheels, a windscreen and two seats"},"level":1}
+0 !BUDUJEMO {"name":{"uk":"Синій кабріолет","en":"Blue Convertible"},"emoji":"🚗","blurb":{"uk":"Низький, з відкритим верхом і двома сидіннями","en":"Low, with an open top and two seats"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Пластини з осями і довга сіра рама","en":"Plates with wheel pins and a long grey frame"}
-1 0 40 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
-1 0 40 -8 -160 1 0 0 0 1 0 0 0 1 4600.dat
-1 71 40 -32 -100 0 0 -1 0 1 0 1 0 0 3007.dat
+0 !BUDUJEMO-STEP {"uk":"Дно з двох пластин, а двері тримають їх разом","en":"A floor of two plates, and the doors hold them together"}
+1 272 40 -16 -60 0 0 -1 0 1 0 1 0 0 3032.dat
+1 1 40 -16 -160 1 0 0 0 1 0 0 0 1 3031.dat
+1 1 10 -40 -100 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 70 -40 -100 0 0 -1 0 1 0 1 0 0 3010.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири широкі колеса","en":"Four wide wheels"}
-1 71 0 -3 -40 0 0 -1 0 1 0 1 0 0 6014b.dat
-1 0 0 -3 -40 0 0 -1 0 1 0 1 0 0 87697.dat
-1 71 80 -3 -40 0 0 1 0 1 0 -1 0 0 6014b.dat
-1 0 80 -3 -40 0 0 1 0 1 0 -1 0 0 87697.dat
-1 71 0 -3 -160 0 0 -1 0 1 0 1 0 0 6014b.dat
-1 0 0 -3 -160 0 0 -1 0 1 0 1 0 0 87697.dat
-1 71 80 -3 -160 0 0 1 0 1 0 -1 0 0 6014b.dat
-1 0 80 -3 -160 0 0 1 0 1 0 -1 0 0 87697.dat
+0 !BUDUJEMO-STEP {"uk":"Дві осі чіпляй знизу","en":"Click the two wheel plates on from below"}
+1 0 40 -8 -30 1 0 0 0 1 0 0 0 1 2926.dat
+1 0 40 -8 -150 1 0 0 0 1 0 0 0 1 2926.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Дно машини","en":"The floor of the car"}
-1 272 40 -40 -60 0 0 -1 0 1 0 1 0 0 3032.dat
-1 1 40 -40 -160 1 0 0 0 1 0 0 0 1 3031.dat
+0 !BUDUJEMO-STEP {"uk":"Багажник і перед машини","en":"The boot and the front"}
+1 1 40 -40 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 40 -40 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 40 -40 -160 -1 0 0 0 1 0 0 0 -1 3001.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Багажник, двері і два сидіння","en":"Boot, doors and two seats"}
-1 1 40 -64 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 1 10 -64 -80 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 70 -64 -80 0 0 -1 0 1 0 1 0 0 3010.dat
-1 484 30 -64 -50 1 0 0 0 1 0 0 0 1 3040b.dat
-1 484 50 -64 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+0 !BUDUJEMO-STEP {"uk":"Фари","en":"The headlights"}
+1 272 40 -40 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 72 10 -40 -190 1 0 0 0 1 0 0 0 1 4070.dat
+1 72 70 -40 -190 1 0 0 0 1 0 0 0 1 4070.dat
+1 14 10 -30 -220 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 14 70 -30 -220 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Перед машини, фари і сріблястий бампер","en":"The front, headlights and a silver bumper"}
-1 1 40 -64 -140 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 72 10 -64 -170 1 0 0 0 1 0 0 0 1 4070.dat
-1 72 70 -64 -170 1 0 0 0 1 0 0 0 1 4070.dat
-1 272 40 -64 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 14 10 -54 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
-1 14 70 -54 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+0 !BUDUJEMO-STEP {"uk":"Два сидіння і панель водія","en":"Two seats and the dashboard"}
+1 484 30 -40 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 484 50 -40 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 272 40 -40 -130 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Капот і лобове скло","en":"The bonnet and the windscreen"}
-1 1 40 -64 -160 1 0 0 0 1 0 0 0 1 88930.dat
-1 47 20 -88 -110 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -88 -110 1 0 0 0 1 0 0 0 1 3039.dat
+0 !BUDUJEMO-STEP {"uk":"Лобове скло і округлий капот","en":"The windscreen and the rounded bonnet"}
+1 47 20 -64 -130 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -64 -130 1 0 0 0 1 0 0 0 1 3039.dat
+1 1 40 -40 -180 1 0 0 0 1 0 0 0 1 88930.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Червоні ліхтарики ззаду","en":"Red lights at the back"}
-1 36 10 -72 -10 1 0 0 0 1 0 0 0 1 6141.dat
-1 36 70 -72 -10 1 0 0 0 1 0 0 0 1 6141.dat
-1 71 40 -72 -10 -1 0 0 0 1 0 0 0 -1 2412b.dat
+0 !BUDUJEMO-STEP {"uk":"Гладенькі борти і червоні ліхтарики","en":"Smooth sides and red lights"}
+1 322 10 -48 -80 0 0 -1 0 1 0 1 0 0 2431.dat
+1 322 70 -48 -80 0 0 -1 0 1 0 1 0 0 2431.dat
+1 36 10 -48 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 70 -48 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 71 40 -48 -10 -1 0 0 0 1 0 0 0 -1 2412b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири колеса","en":"Four wheels"}
+1 71 -8 -3 -30 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 -8 -3 -30 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 88 -3 -30 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 88 -3 -30 0 0 -1 0 1 0 1 0 0 87414.dat
+1 71 -8 -3 -150 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 -8 -3 -150 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 88 -3 -150 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 88 -3 -150 0 0 -1 0 1 0 1 0 0 87414.dat
 0 STEP

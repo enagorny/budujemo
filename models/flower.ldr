@@ -4,11 +4,9 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Квітка в горщику","en":"Potted Flower"},"emoji":"🌸","blurb":{"uk":"Вісім пелюсток і жовта серединка","en":"Eight petals and a yellow heart"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Горщик","en":"The pot"}
+0 !BUDUJEMO-STEP {"uk":"Горщик: пластини поперек тримають обидві цеглинки","en":"The pot: plates laid across hold both bricks"}
 1 70 20 -24 -40 0 0 -1 0 1 0 1 0 0 3001.dat
 1 70 60 -24 -40 0 0 -1 0 1 0 1 0 0 3001.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Край горщика — поклади пластини поперек","en":"The rim: lay the plates the other way"}
 1 484 40 -32 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
 1 484 40 -32 -30 -1 0 0 0 1 0 0 0 -1 3710.dat
 1 484 40 -32 -50 -1 0 0 0 1 0 0 0 -1 3710.dat

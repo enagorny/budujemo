@@ -4,27 +4,26 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Цуценя","en":"Puppy"},"emoji":"🐶","blurb":{"uk":"Золотисте цуценя з висячими вушками","en":"A golden puppy with floppy ears"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Чотири лапки","en":"Four paws"}
+0 !BUDUJEMO-STEP {"uk":"Тулуб: помаранчева пластина з’єднує дві цеглинки","en":"The body: an orange plate joins two bricks"}
+1 191 20 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 191 60 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 25 40 -56 -40 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири лапки чіпляй знизу","en":"Click the four paws on from below"}
 1 484 10 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
 1 484 70 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
 1 484 10 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
 1 484 70 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Тулуб","en":"The body"}
-1 191 20 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
-1 191 60 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Груди і спинка","en":"The chest and the back"}
 1 19 40 -48 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
 1 19 40 -48 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Спинка","en":"The back"}
-1 484 10 -56 -40 0 0 -1 0 1 0 1 0 0 3710.dat
-1 484 70 -56 -40 0 0 -1 0 1 0 1 0 0 3710.dat
-1 19 30 -56 -50 0 0 -1 0 1 0 1 0 0 3623.dat
-1 19 50 -56 -50 0 0 -1 0 1 0 1 0 0 3623.dat
+1 484 40 -56 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 484 40 -56 -70 -1 0 0 0 1 0 0 0 -1 3710.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Хвостик догори","en":"A tail that sticks up"}
-1 25 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 25 40 -96 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 40 -80 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 40 -104 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Шия і біла мордочка","en":"The neck and the white muzzle"}
 1 19 40 -72 -90 -1 0 0 0 1 0 0 0 -1 3010.dat

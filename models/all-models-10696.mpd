@@ -44,14 +44,14 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Качечка","en":"Duck"},"emoji":"🦆","blurb":{"uk":"Зелена голова, жовтий дзьобик і хвостик догори","en":"A green head, a yellow bill and a perky tail"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Коричневий животик","en":"The brown tummy"}
+0 !BUDUJEMO-STEP {"uk":"Дві коричневі цеглинки, а біла їх з’єднує","en":"Two brown bricks, and a white one joins them"}
 1 70 20 -24 -40 0 0 -1 0 1 0 1 0 0 3001.dat
 1 70 60 -24 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 15 40 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Біла спинка і початок хвостика","en":"The white back and the start of the tail"}
+0 !BUDUJEMO-STEP {"uk":"Початок хвостика","en":"The start of the tail"}
 1 0 30 -48 -10 -1 0 0 0 1 0 0 0 -1 3665a.dat
 1 0 50 -48 -10 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 15 40 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Крильця з обох боків","en":"A wing on each side"}
 1 71 10 -48 -50 -1 0 0 0 1 0 0 0 -1 50950.dat
@@ -84,42 +84,40 @@
 0 Name: rocket.ldr
 0 Author: Budujemo! LEGO 10696 instructions app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
-0 !BUDUJEMO {"name":{"uk":"Ракета","en":"Rocket"},"emoji":"🚀","blurb":{"uk":"Червоний ніс, крильця і жовте полум’я — старт!","en":"A red nose, fins and yellow flames — lift off!"},"level":1}
+0 !BUDUJEMO {"name":{"uk":"Ракета","en":"Rocket"},"emoji":"🚀","blurb":{"uk":"Чотири прискорювачі, віконця і полум’я — старт!","en":"Four boosters, round windows and flames — lift off!"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Полум’я з прозорих цеглинок і червона пластина","en":"Flames from see-through bricks and a red plate"}
-1 46 40 -24 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 46 40 -24 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 1 40 -32 -40 1 0 0 0 1 0 0 0 1 3031.dat
+0 !BUDUJEMO-STEP {"uk":"Полум’я по колу і синя пластина","en":"Flames all around and a blue plate"}
+1 46 30 -24 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 46 90 -24 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 45 60 -24 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 45 60 -24 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 14 60 -24 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 1 60 -32 -60 1 0 0 0 1 0 0 0 1 3031.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Перша частина ракети","en":"The first part of the rocket"}
-1 71 40 -56 -40 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-STEP {"uk":"Середина ракети: три однакові цеглинки","en":"The middle of the rocket: three bricks, all the same"}
+1 71 60 -56 -60 1 0 0 0 1 0 0 0 1 3003.dat
+1 71 60 -80 -60 1 0 0 0 1 0 0 0 1 3003.dat
+1 71 60 -104 -60 1 0 0 0 1 0 0 0 1 3003.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири крильця по колу","en":"Four fins all around"}
-1 0 30 -56 -70 1 0 0 0 1 0 0 0 1 3040b.dat
-1 0 70 -56 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
-1 0 50 -56 -10 -1 0 0 0 1 0 0 0 -1 3040b.dat
-1 0 10 -56 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+0 !BUDUJEMO-STEP {"uk":"Чотири високі прискорювачі по колу","en":"Four tall boosters all around"}
+1 71 60 -104 -90 1 0 0 0 1 0 0 0 1 3684c.dat
+1 71 60 -104 -30 -1 0 0 0 1 0 0 0 -1 3684c.dat
+1 71 30 -104 -50 0 0 1 0 1 0 -1 0 0 4460b.dat
+1 71 90 -104 -70 0 0 -1 0 1 0 1 0 0 4460b.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Ракета росте вгору","en":"The rocket grows taller"}
-1 15 40 -80 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 15 40 -80 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 71 40 -104 -40 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-STEP {"uk":"Червоний корпус","en":"The red body"}
+1 4 60 -128 -60 1 0 0 0 1 0 0 0 1 6143.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Віконця-ілюмінатори","en":"Round windows"}
-1 321 40 -128 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 321 30 -128 -50 1 0 0 0 1 0 0 0 1 87087.dat
-1 321 50 -128 -50 1 0 0 0 1 0 0 0 1 87087.dat
-1 47 30 -118 -80 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
-1 47 50 -118 -80 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 321 60 -152 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 50 -152 -70 1 0 0 0 1 0 0 0 1 87087.dat
+1 321 70 -152 -70 1 0 0 0 1 0 0 0 1 87087.dat
+1 47 50 -142 -100 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 47 70 -142 -100 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Ще один білий поверх","en":"One more white floor"}
-1 15 30 -152 -40 0 0 -1 0 1 0 1 0 0 3004.dat
-1 15 50 -152 -40 0 0 -1 0 1 0 1 0 0 3004.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Червоний ніс","en":"The red nose"}
-1 4 40 -176 -40 1 0 0 0 1 0 0 0 1 6143.dat
-1 4 40 -176 -50 1 0 0 0 1 0 0 0 1 85984.dat
-1 4 40 -176 -30 -1 0 0 0 1 0 0 0 -1 85984.dat
+0 !BUDUJEMO-STEP {"uk":"Круглий чорний ніс","en":"The round black nose"}
+1 4 60 -176 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 0 60 -200 -60 1 0 0 0 1 0 0 0 1 98100.dat
 0 STEP
 0 FILE flower.ldr
 0 Potted Flower (LEGO Classic 10696)
@@ -128,11 +126,9 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Квітка в горщику","en":"Potted Flower"},"emoji":"🌸","blurb":{"uk":"Вісім пелюсток і жовта серединка","en":"Eight petals and a yellow heart"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Горщик","en":"The pot"}
+0 !BUDUJEMO-STEP {"uk":"Горщик: пластини поперек тримають обидві цеглинки","en":"The pot: plates laid across hold both bricks"}
 1 70 20 -24 -40 0 0 -1 0 1 0 1 0 0 3001.dat
 1 70 60 -24 -40 0 0 -1 0 1 0 1 0 0 3001.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Край горщика — поклади пластини поперек","en":"The rim: lay the plates the other way"}
 1 484 40 -32 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
 1 484 40 -32 -30 -1 0 0 0 1 0 0 0 -1 3710.dat
 1 484 40 -32 -50 -1 0 0 0 1 0 0 0 -1 3710.dat
@@ -171,51 +167,56 @@
 0 Name: car.ldr
 0 Author: Budujemo! LEGO 10696 instructions app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
-0 !BUDUJEMO {"name":{"uk":"Синій кабріолет","en":"Blue Convertible"},"emoji":"🚗","blurb":{"uk":"Широкі колеса, скло і два сидіння","en":"Wide wheels, a windscreen and two seats"},"level":1}
+0 !BUDUJEMO {"name":{"uk":"Синій кабріолет","en":"Blue Convertible"},"emoji":"🚗","blurb":{"uk":"Низький, з відкритим верхом і двома сидіннями","en":"Low, with an open top and two seats"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Пластини з осями і довга сіра рама","en":"Plates with wheel pins and a long grey frame"}
-1 0 40 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
-1 0 40 -8 -160 1 0 0 0 1 0 0 0 1 4600.dat
-1 71 40 -32 -100 0 0 -1 0 1 0 1 0 0 3007.dat
+0 !BUDUJEMO-STEP {"uk":"Дно з двох пластин, а двері тримають їх разом","en":"A floor of two plates, and the doors hold them together"}
+1 272 40 -16 -60 0 0 -1 0 1 0 1 0 0 3032.dat
+1 1 40 -16 -160 1 0 0 0 1 0 0 0 1 3031.dat
+1 1 10 -40 -100 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 70 -40 -100 0 0 -1 0 1 0 1 0 0 3010.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири широкі колеса","en":"Four wide wheels"}
-1 71 0 -3 -40 0 0 -1 0 1 0 1 0 0 6014b.dat
-1 0 0 -3 -40 0 0 -1 0 1 0 1 0 0 87697.dat
-1 71 80 -3 -40 0 0 1 0 1 0 -1 0 0 6014b.dat
-1 0 80 -3 -40 0 0 1 0 1 0 -1 0 0 87697.dat
-1 71 0 -3 -160 0 0 -1 0 1 0 1 0 0 6014b.dat
-1 0 0 -3 -160 0 0 -1 0 1 0 1 0 0 87697.dat
-1 71 80 -3 -160 0 0 1 0 1 0 -1 0 0 6014b.dat
-1 0 80 -3 -160 0 0 1 0 1 0 -1 0 0 87697.dat
+0 !BUDUJEMO-STEP {"uk":"Дві осі чіпляй знизу","en":"Click the two wheel plates on from below"}
+1 0 40 -8 -30 1 0 0 0 1 0 0 0 1 2926.dat
+1 0 40 -8 -150 1 0 0 0 1 0 0 0 1 2926.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Дно машини","en":"The floor of the car"}
-1 272 40 -40 -60 0 0 -1 0 1 0 1 0 0 3032.dat
-1 1 40 -40 -160 1 0 0 0 1 0 0 0 1 3031.dat
+0 !BUDUJEMO-STEP {"uk":"Багажник і перед машини","en":"The boot and the front"}
+1 1 40 -40 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 40 -40 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 40 -40 -160 -1 0 0 0 1 0 0 0 -1 3001.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Багажник, двері і два сидіння","en":"Boot, doors and two seats"}
-1 1 40 -64 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 1 10 -64 -80 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 70 -64 -80 0 0 -1 0 1 0 1 0 0 3010.dat
-1 484 30 -64 -50 1 0 0 0 1 0 0 0 1 3040b.dat
-1 484 50 -64 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+0 !BUDUJEMO-STEP {"uk":"Фари","en":"The headlights"}
+1 272 40 -40 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 72 10 -40 -190 1 0 0 0 1 0 0 0 1 4070.dat
+1 72 70 -40 -190 1 0 0 0 1 0 0 0 1 4070.dat
+1 14 10 -30 -220 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 14 70 -30 -220 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Перед машини, фари і сріблястий бампер","en":"The front, headlights and a silver bumper"}
-1 1 40 -64 -140 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 72 10 -64 -170 1 0 0 0 1 0 0 0 1 4070.dat
-1 72 70 -64 -170 1 0 0 0 1 0 0 0 1 4070.dat
-1 272 40 -64 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 14 10 -54 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
-1 14 70 -54 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+0 !BUDUJEMO-STEP {"uk":"Два сидіння і панель водія","en":"Two seats and the dashboard"}
+1 484 30 -40 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 484 50 -40 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 272 40 -40 -130 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Капот і лобове скло","en":"The bonnet and the windscreen"}
-1 1 40 -64 -160 1 0 0 0 1 0 0 0 1 88930.dat
-1 47 20 -88 -110 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -88 -110 1 0 0 0 1 0 0 0 1 3039.dat
+0 !BUDUJEMO-STEP {"uk":"Лобове скло і округлий капот","en":"The windscreen and the rounded bonnet"}
+1 47 20 -64 -130 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -64 -130 1 0 0 0 1 0 0 0 1 3039.dat
+1 1 40 -40 -180 1 0 0 0 1 0 0 0 1 88930.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Червоні ліхтарики ззаду","en":"Red lights at the back"}
-1 36 10 -72 -10 1 0 0 0 1 0 0 0 1 6141.dat
-1 36 70 -72 -10 1 0 0 0 1 0 0 0 1 6141.dat
-1 71 40 -72 -10 -1 0 0 0 1 0 0 0 -1 2412b.dat
+0 !BUDUJEMO-STEP {"uk":"Гладенькі борти і червоні ліхтарики","en":"Smooth sides and red lights"}
+1 322 10 -48 -80 0 0 -1 0 1 0 1 0 0 2431.dat
+1 322 70 -48 -80 0 0 -1 0 1 0 1 0 0 2431.dat
+1 36 10 -48 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 70 -48 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 71 40 -48 -10 -1 0 0 0 1 0 0 0 -1 2412b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири колеса","en":"Four wheels"}
+1 71 -8 -3 -30 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 -8 -3 -30 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 88 -3 -30 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 88 -3 -30 0 0 -1 0 1 0 1 0 0 87414.dat
+1 71 -8 -3 -150 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 -8 -3 -150 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 88 -3 -150 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 88 -3 -150 0 0 -1 0 1 0 1 0 0 87414.dat
 0 STEP
 0 FILE plane.ldr
 0 Aeroplane (LEGO Classic 10696)
@@ -279,16 +280,16 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Гоночна машина","en":"Race Car"},"emoji":"🏎️","blurb":{"uk":"Низька, червона і дуже швидка","en":"Low, red and very fast"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Осі для коліс і біле переднє крило","en":"Plates with wheel pins and the white front wing"}
+0 !BUDUJEMO-STEP {"uk":"Біле переднє крило і довгий червоний кузов","en":"The white front wing and the long red body"}
+1 15 20 -8 -200 -1 0 0 0 1 0 0 0 -1 3795.dat
+1 4 20 -32 -120 0 0 -1 0 1 0 1 0 0 3007.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві осі чіпляй знизу","en":"Click the two wheel plates on from below"}
 1 0 20 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
 1 0 20 -8 -140 1 0 0 0 1 0 0 0 1 4600.dat
-1 15 20 -8 -200 -1 0 0 0 1 0 0 0 -1 3795.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Довгий червоний кузов з’єднує все","en":"The long red body joins it all"}
-1 4 20 -32 -120 0 0 -1 0 1 0 1 0 0 3007.dat
+0 !BUDUJEMO-STEP {"uk":"Чотири широкі колеса і цеглинка ззаду","en":"Four wide wheels, and a brick at the back"}
 1 320 20 -32 -20 1 0 0 0 1 0 0 0 1 3003.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири широкі колеса","en":"Four wide wheels"}
 1 71 -20 -3 -40 0 0 -1 0 1 0 1 0 0 6014b.dat
 1 0 -20 -3 -40 0 0 -1 0 1 0 1 0 0 87697.dat
 1 71 60 -3 -40 0 0 1 0 1 0 -1 0 0 6014b.dat
@@ -405,27 +406,26 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Цуценя","en":"Puppy"},"emoji":"🐶","blurb":{"uk":"Золотисте цуценя з висячими вушками","en":"A golden puppy with floppy ears"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Чотири лапки","en":"Four paws"}
+0 !BUDUJEMO-STEP {"uk":"Тулуб: помаранчева пластина з’єднує дві цеглинки","en":"The body: an orange plate joins two bricks"}
+1 191 20 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 191 60 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 25 40 -56 -40 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири лапки чіпляй знизу","en":"Click the four paws on from below"}
 1 484 10 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
 1 484 70 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
 1 484 10 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
 1 484 70 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Тулуб","en":"The body"}
-1 191 20 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
-1 191 60 -48 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Груди і спинка","en":"The chest and the back"}
 1 19 40 -48 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
 1 19 40 -48 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Спинка","en":"The back"}
-1 484 10 -56 -40 0 0 -1 0 1 0 1 0 0 3710.dat
-1 484 70 -56 -40 0 0 -1 0 1 0 1 0 0 3710.dat
-1 19 30 -56 -50 0 0 -1 0 1 0 1 0 0 3623.dat
-1 19 50 -56 -50 0 0 -1 0 1 0 1 0 0 3623.dat
+1 484 40 -56 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 484 40 -56 -70 -1 0 0 0 1 0 0 0 -1 3710.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Хвостик догори","en":"A tail that sticks up"}
-1 25 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 25 40 -96 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 40 -80 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 40 -104 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Шия і біла мордочка","en":"The neck and the white muzzle"}
 1 19 40 -72 -90 -1 0 0 0 1 0 0 0 -1 3010.dat
@@ -462,22 +462,22 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":-15,"g":"jaw","host":"jawclip","hc":"clip","child":"jawbar","cc":"bar","min":-40,"max":0,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Чотири лапи","en":"Four legs"}
+0 !BUDUJEMO-STEP {"uk":"Черевце, довга щелепа і цеглинка, що їх з’єднує","en":"The belly, the long jaw, and a brick that joins them"}
+1 2 20 -32 0 0 0 -1 0 1 0 1 0 0 3034.dat
+1 27 20 -32 -140 0 0 -1 0 1 0 1 0 0 3795.dat
+1 2 20 -56 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Спина і хвіст","en":"The back and the tail"}
+1 288 20 -56 20 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 20 -56 -120 1 0 0 0 1 0 0 0 1 3003.dat
+1 2 10 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
+1 2 30 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири лапи чіпляй знизу","en":"Click the four legs on from below"}
 1 2 10 -24 30 0 0 1 0 1 0 -1 0 0 3040b.dat
 1 2 30 -24 30 0 0 -1 0 1 0 1 0 0 3040b.dat
 1 2 10 -24 -90 0 0 1 0 1 0 -1 0 0 3040b.dat
 1 2 30 -24 -90 0 0 -1 0 1 0 1 0 0 3040b.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Черевце і довга нижня щелепа","en":"The belly and the long lower jaw"}
-1 2 20 -32 0 0 0 -1 0 1 0 1 0 0 3034.dat
-1 27 20 -32 -140 0 0 -1 0 1 0 1 0 0 3795.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Спина і хвіст","en":"The back and the tail"}
-1 288 20 -56 20 0 0 -1 0 1 0 1 0 0 3001.dat
-1 2 20 -56 -60 0 0 -1 0 1 0 1 0 0 3001.dat
-1 2 20 -56 -120 1 0 0 0 1 0 0 0 1 3003.dat
-1 2 10 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
-1 2 30 -56 70 -1 0 0 0 1 0 0 0 -1 4286.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Гребінці на спині","en":"Spikes along the back"}
 1 288 10 -56 50 -1 0 0 0 1 0 0 0 -1 54200.dat
@@ -522,71 +522,66 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Паровозик","en":"Steam Train"},"emoji":"🚂","blurb":{"uk":"Чух-чух! Труба, котел і кабіна машиніста","en":"Choo-choo! A chimney, a boiler and a driver’s cab"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Осі для коліс","en":"Holders for the wheels"}
-1 72 20 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
-1 0 20 -8 -100 1 0 0 0 1 0 0 0 1 4600.dat
-1 0 20 -8 -140 1 0 0 0 1 0 0 0 1 4600.dat
-1 71 20 -16 -120 0 0 -1 0 1 0 1 0 0 3020.dat
-1 71 20 -24 -120 0 0 -1 0 1 0 1 0 0 3020.dat
+0 !BUDUJEMO-STEP {"uk":"Осі для коліс і довга сіра рама","en":"Wheel holders and the long grey frame"}
+1 72 40 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
+1 72 40 -24 -80 1 0 0 0 1 0 0 0 1 30000.dat
+1 72 40 -24 -140 1 0 0 0 1 0 0 0 1 30000.dat
+1 71 40 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Червона рама тримає все разом","en":"The red frame holds it all together"}
-1 4 20 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
+0 !BUDUJEMO-STEP {"uk":"Шість великих коліс","en":"Six big wheels"}
+1 71 10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 10 -14 -20 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 70 -14 -20 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 70 -14 -20 0 0 -1 0 1 0 1 0 0 61254.dat
+1 71 10 -14 -80 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 10 -14 -80 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 70 -14 -80 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 70 -14 -80 0 0 -1 0 1 0 1 0 0 61254.dat
+1 71 10 -14 -140 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 10 -14 -140 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 70 -14 -140 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 70 -14 -140 0 0 -1 0 1 0 1 0 0 61254.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Великі колеса ззаду, маленькі спереду","en":"Big wheels at the back, small ones in front"}
-1 71 -10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat
-1 0 -10 -14 -20 0 0 1 0 1 0 -1 0 0 61254.dat
-1 71 50 -14 -20 0 0 -1 0 1 0 1 0 0 13971.dat
-1 0 50 -14 -20 0 0 -1 0 1 0 1 0 0 61254.dat
-1 71 -8 -3 -100 0 0 1 0 1 0 -1 0 0 4624.dat
-1 0 -8 -3 -100 0 0 1 0 1 0 -1 0 0 87414.dat
-1 71 48 -3 -100 0 0 -1 0 1 0 1 0 0 4624.dat
-1 0 48 -3 -100 0 0 -1 0 1 0 1 0 0 87414.dat
-1 71 -8 -3 -140 0 0 1 0 1 0 -1 0 0 4624.dat
-1 0 -8 -3 -140 0 0 1 0 1 0 -1 0 0 87414.dat
-1 71 48 -3 -140 0 0 -1 0 1 0 1 0 0 4624.dat
-1 0 48 -3 -140 0 0 -1 0 1 0 1 0 0 87414.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Синя підлога","en":"The blue floor"}
-1 1 20 -56 -40 1 0 0 0 1 0 0 0 1 3031.dat
-1 1 20 -56 -120 1 0 0 0 1 0 0 0 1 3031.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Котел","en":"The boiler"}
-1 1 20 -80 -140 0 0 -1 0 1 0 1 0 0 3001.dat
-1 272 20 -80 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 1 -10 -80 -120 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 50 -80 -120 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 20 -104 -120 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Підлога","en":"The floor"}
+1 1 40 -56 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 272 40 -56 -140 0 0 -1 0 1 0 1 0 0 3032.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Червоний відбійник чіпляй знизу спереду","en":"Click the red bumper on from below, at the front"}
-1 320 20 -56 -170 -1 0 0 0 1 0 0 0 -1 3710.dat
-1 320 20 -48 -170 1 0 0 0 1 0 0 0 1 3037.dat
+1 320 40 -48 -190 1 0 0 0 1 0 0 0 1 3037.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Округлі боки і дві фари","en":"Rounded sides and two lamps"}
-1 1 -10 -80 -120 1 0 0 0 1 0 0 0 1 93273.dat
-1 1 50 -80 -120 1 0 0 0 1 0 0 0 1 93273.dat
-1 72 10 -104 -170 1 0 0 0 1 0 0 0 1 4070.dat
+0 !BUDUJEMO-STEP {"uk":"Довгий вузький котел","en":"The long, narrow boiler"}
+1 1 40 -80 -120 0 0 -1 0 1 0 1 0 0 3001.dat
+1 1 40 -104 -120 0 0 -1 0 1 0 1 0 0 3001.dat
+1 320 10 -64 -120 0 0 -1 0 1 0 1 0 0 3710.dat
+1 320 70 -64 -120 0 0 -1 0 1 0 1 0 0 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Перед котла і дві лампи","en":"The front of the boiler and two lamps"}
+1 320 40 -80 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
 1 72 30 -104 -170 1 0 0 0 1 0 0 0 1 4070.dat
-1 14 10 -94 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 72 50 -104 -170 1 0 0 0 1 0 0 0 1 4070.dat
 1 14 30 -94 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 14 50 -94 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 71 40 -64 -190 -1 0 0 0 1 0 0 0 -1 2412b.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Стінки кабіни і віконця","en":"Cab walls and windows"}
-1 1 20 -80 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 1 20 -104 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 0 -10 -104 -40 0 0 1 0 1 0 -1 0 0 60032.dat
-1 0 50 -104 -40 0 0 -1 0 1 0 1 0 0 60032.dat
-1 1 20 -80 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 1 20 -104 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 40 -80 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 40 -104 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 0 10 -104 -40 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 70 -104 -40 0 0 -1 0 1 0 1 0 0 60032.dat
+1 1 40 -80 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 40 -104 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Округлий дах","en":"The rounded roof"}
-1 0 20 -112 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 0 20 -112 -60 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 1 20 -112 -60 1 0 0 0 1 0 0 0 1 88930.dat
-1 1 20 -112 -20 -1 0 0 0 1 0 0 0 -1 88930.dat
+1 0 40 -112 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 0 40 -112 -60 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 1 40 -112 -60 1 0 0 0 1 0 0 0 1 88930.dat
+1 1 40 -112 -20 -1 0 0 0 1 0 0 0 -1 88930.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Труба і паровий купол","en":"The chimney and the steam dome"}
-1 4 20 -128 -140 1 0 0 0 1 0 0 0 1 6143.dat
-1 14 20 -136 -140 1 0 0 0 1 0 0 0 1 4032a.dat
-1 4 20 -104 -170 1 0 0 0 1 0 0 0 1 85984.dat
+0 !BUDUJEMO-STEP {"uk":"Паровий купол, труба і хмаринка пари","en":"The steam dome, the chimney and a puff of steam"}
+1 0 40 -128 -100 1 0 0 0 1 0 0 0 1 98100.dat
+1 4 40 -128 -140 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 40 -136 -140 1 0 0 0 1 0 0 0 1 4032a.dat
+1 15 30 -184 -150 1 0 0 0 1 0 0 0 1 88292.dat
 0 STEP
 0 FILE robot.ldr
 0 Robot (LEGO Classic 10696)
@@ -597,19 +592,17 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":0,"g":"head","host":"neck","hc":"turn","child":"necktop","cc":"turn","min":-60,"max":60,"kind":"turn"}]
 
-0 !BUDUJEMO-STEP {"uk":"Дві великі ступні","en":"Two big feet"}
-1 14 20 -8 -30 0 0 -1 0 1 0 1 0 0 3021.dat
-1 14 100 -8 -30 0 0 -1 0 1 0 1 0 0 3021.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Ноги","en":"Legs"}
-1 4 20 -32 -20 1 0 0 0 1 0 0 0 1 6143.dat
-1 4 100 -32 -20 1 0 0 0 1 0 0 0 1 6143.dat
+0 !BUDUJEMO-STEP {"uk":"Довгі пластини з’єднують верх обох ніг","en":"Long plates join the tops of both legs"}
 1 71 20 -56 -20 1 0 0 0 1 0 0 0 1 3003.dat
 1 71 100 -56 -20 1 0 0 0 1 0 0 0 1 3003.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Довгі пластини з’єднують ноги","en":"Long plates join the legs"}
 1 322 60 -64 -10 -1 0 0 0 1 0 0 0 -1 3666.dat
 1 322 60 -64 -30 -1 0 0 0 1 0 0 0 -1 3666.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ноги і ступні чіпляй знизу","en":"Click the legs and the feet on from below"}
+1 4 20 -32 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 4 100 -32 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 20 -8 -30 0 0 -1 0 1 0 1 0 0 3021.dat
+1 14 100 -8 -30 0 0 -1 0 1 0 1 0 0 3021.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Тулуб","en":"The body"}
 1 322 60 -88 -10 -1 0 0 0 1 0 0 0 -1 3009.dat
@@ -682,52 +675,53 @@
 0 !BUDUJEMO-JOINTS [{"angle":25,"g":"rotor","host":"mast","hc":"stud","child":"rotor","cc":"hub","kind":"turn"}]
 
 0 !BUDUJEMO-STEP {"uk":"Дві полозки і дві арки","en":"Two skids and two arches"}
-1 322 10 -8 -60 0 0 -1 0 1 0 1 0 0 3666.dat
-1 322 70 -8 -60 0 0 -1 0 1 0 1 0 0 3666.dat
+1 71 10 -8 -60 0 0 -1 0 1 0 1 0 0 3710.dat
+1 71 70 -8 -60 0 0 -1 0 1 0 1 0 0 3710.dat
 1 308 40 -32 -30 1 0 0 0 1 0 0 0 1 3659.dat
 1 308 40 -32 -90 1 0 0 0 1 0 0 0 1 3659.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Підлога","en":"The floor"}
+0 !BUDUJEMO-STEP {"uk":"Підлога і червоний низ","en":"The floor and the red lower part"}
 1 272 40 -40 -60 0 0 -1 0 1 0 1 0 0 3032.dat
+1 4 40 -64 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 4 40 -64 -60 -1 0 0 0 1 0 0 0 -1 3001.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Округлий ніс і стінки","en":"A rounded nose and walls"}
-1 15 40 -64 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 322 40 -64 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 322 40 -64 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 1 40 -40 -100 1 0 0 0 1 0 0 0 1 88930.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Велике скло кабіни","en":"The big cockpit window"}
+0 !BUDUJEMO-STEP {"uk":"Велике скло від підлоги до даху","en":"A big window from the floor to the roof"}
+1 47 20 -64 -90 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -64 -90 1 0 0 0 1 0 0 0 1 3039.dat
 1 47 20 -88 -70 1 0 0 0 1 0 0 0 1 3039.dat
 1 47 60 -88 -70 1 0 0 0 1 0 0 0 1 3039.dat
-1 322 40 -88 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 322 40 -88 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 15 40 -88 -10 -1 0 0 0 1 0 0 0 -1 3747b.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Дах і хвіст","en":"The roof and the tail"}
-1 1 10 -88 -10 1 0 0 0 1 0 0 0 1 3005.dat
-1 1 70 -88 -10 1 0 0 0 1 0 0 0 1 3005.dat
-1 1 40 -96 -40 1 0 0 0 1 0 0 0 1 3031.dat
-1 15 40 -96 60 0 0 -1 0 1 0 1 0 0 3795.dat
+0 !BUDUJEMO-STEP {"uk":"Білі стінки","en":"The white walls"}
+1 15 40 -88 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 20 -88 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 60 -88 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пластина зверху тримає хвіст","en":"A plate on top holds the tail"}
-1 15 40 -104 0 0 0 -1 0 1 0 1 0 0 3020.dat
-1 25 40 -120 110 1 0 0 0 1 0 0 0 1 3039.dat
-0 !BUDUJEMO-P {"t":"j12","c":"orange","x":1,"y":13,"z":1,"r":0,"n":"mast","lines":1}
-1 25 40 -112 -30 1 0 0 0 1 0 0 0 1 15573.dat
+0 !BUDUJEMO-STEP {"uk":"Довга червона цеглинка — це дах і хвіст. Спершу причепи до неї знизу білий скіс","en":"The long red brick is the roof and the tail. First click the white slope under it"}
+1 15 40 -88 10 -1 0 0 0 1 0 0 0 -1 3747b.dat
+1 4 40 -112 0 0 0 -1 0 1 0 1 0 0 3007.dat
+1 320 10 -96 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+1 320 70 -96 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кіль і хвостове крильце","en":"The tail fin and the little tail wing"}
+1 4 30 -136 70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 4 50 -136 70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 4 40 -120 30 -1 0 0 0 1 0 0 0 -1 2431.dat
+0 !BUDUJEMO-P {"t":"j12","c":"orange","x":1,"y":14,"z":1,"r":0,"n":"mast","lines":1}
+1 25 40 -120 -30 1 0 0 0 1 0 0 0 1 15573.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Пропелер на один шип — і він крутиться!","en":"The propeller goes on a single stud — and it spins!"}
 0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"rotor","n":"rotor","lines":1}
-1 0 40 -136 -30 0.906 0 -0.423 0 1 0 0.423 0 0.906 2479.dat
+1 0 40 -144 -30 0.906 0 -0.423 0 1 0 0.423 0 0.906 2479.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Довгі лопаті","en":"Long blades"}
 0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":2,"y":3,"z":-2,"r":0,"g":"rotor","lines":1}
-1 14 18.869 -144 15.315 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3710.dat
-0 !BUDUJEMO-P {"t":"p1x4","c":"darkRed","x":3,"y":3,"z":2,"r":1,"g":"rotor","lines":1}
-1 320 85.315 -144 -8.869 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3710.dat
+1 14 18.869 -152 15.315 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":3,"y":3,"z":2,"r":1,"g":"rotor","lines":1}
+1 484 85.315 -152 -8.869 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":2,"y":3,"z":3,"r":0,"g":"rotor","lines":1}
-1 14 61.131 -144 -75.315 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3710.dat
-0 !BUDUJEMO-P {"t":"p1x4","c":"darkRed","x":-2,"y":3,"z":2,"r":1,"g":"rotor","lines":1}
-1 320 -5.315 -144 -51.131 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3710.dat
+1 14 61.131 -152 -75.315 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-2,"y":3,"z":2,"r":1,"g":"rotor","lines":1}
+1 484 -5.315 -152 -51.131 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3710.dat
 0 STEP
 0 FILE elephant.ldr
 0 Elephant (LEGO Classic 10696)
@@ -736,27 +730,29 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Слоник","en":"Elephant"},"emoji":"🐘","blurb":{"uk":"Великі вуха, бивні і хобот догори","en":"Big ears, tusks and a curled-up trunk"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Чотири міцні ноги","en":"Four strong legs"}
-1 321 10 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
-1 321 10 -48 -20 0 0 -1 0 1 0 1 0 0 3004.dat
-1 321 70 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
-1 321 70 -48 -20 0 0 -1 0 1 0 1 0 0 3004.dat
-1 321 10 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
-1 321 10 -48 -100 0 0 -1 0 1 0 1 0 0 3004.dat
-1 321 70 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
-1 321 70 -48 -100 0 0 -1 0 1 0 1 0 0 3004.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Тулуб","en":"The body"}
-1 321 20 -72 -60 0 0 -1 0 1 0 1 0 0 3001.dat
-1 321 60 -72 -60 0 0 -1 0 1 0 1 0 0 3001.dat
-1 322 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 322 40 -72 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Спинка; дві довгі цеглинки виступають уперед","en":"The back; two long bricks stick out in front"}
+0 !BUDUJEMO-STEP {"uk":"Тулуб: дві цеглинки, а чотири довгі лежать поперек","en":"The body: two bricks, with four long ones laid across"}
+1 321 40 -72 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 321 40 -72 -80 -1 0 0 0 1 0 0 0 -1 3001.dat
 1 322 30 -96 -100 0 0 -1 0 1 0 1 0 0 3009.dat
 1 322 50 -96 -100 0 0 -1 0 1 0 1 0 0 3009.dat
 1 322 10 -96 -40 0 0 -1 0 1 0 1 0 0 3010.dat
 1 322 70 -96 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Груди, спина і верх ніг — чіпляй знизу","en":"The chest, the back end and the upper legs — from below"}
+1 322 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 322 40 -72 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 321 10 -48 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -48 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 10 -48 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -48 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Низ ніг — теж знизу","en":"The lower legs — from below too"}
+1 321 10 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 10 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 70 -24 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Заповни спинку","en":"Fill in the back"}
 1 321 10 -96 -100 0 0 -1 0 1 0 1 0 0 3004.dat
 1 321 70 -96 -100 0 0 -1 0 1 0 1 0 0 3004.dat
 1 321 30 -96 -20 0 0 -1 0 1 0 1 0 0 3004.dat
@@ -767,15 +763,17 @@
 1 4 40 -104 -30 -1 0 0 0 1 0 0 0 -1 2431.dat
 1 4 40 -104 -50 -1 0 0 0 1 0 0 0 -1 2431.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Голова: товста цеглинка-хобот і очі","en":"The head: a thick trunk brick and the eyes"}
-1 1 40 -128 -160 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Голова: дві довгі цеглинки — початок хобота, і очі","en":"The head: two long bricks start the trunk, and the eyes"}
+1 322 30 -128 -160 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 50 -128 -160 0 0 -1 0 1 0 1 0 0 3010.dat
 1 321 10 -128 -150 1 0 0 0 1 0 0 0 1 87087.dat
 1 321 70 -128 -150 1 0 0 0 1 0 0 0 1 87087.dat
 1 15 10 -118 -180 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
 1 15 70 -118 -180 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Чоло","en":"The forehead"}
-1 1 40 -152 -140 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 322 40 -152 -130 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 322 40 -152 -150 -1 0 0 0 1 0 0 0 -1 3010.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Хобот росте донизу: чіпляй цеглинки знизу","en":"The trunk grows down: click the bricks on from below"}
 1 321 40 -104 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
@@ -795,7 +793,8 @@
 0 !BUDUJEMO-STEP {"uk":"Округлюємо вуха і чоло","en":"Round off the ears and the forehead"}
 1 1 -20 -152 -110 0 0 -1 0 1 0 1 0 0 93273.dat
 1 1 100 -152 -110 0 0 -1 0 1 0 1 0 0 93273.dat
-1 1 40 -152 -140 1 0 0 0 1 0 0 0 1 88930.dat
+1 322 40 -160 -130 -1 0 0 0 1 0 0 0 -1 2431.dat
+1 322 40 -160 -150 -1 0 0 0 1 0 0 0 -1 2431.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Білі бивні","en":"White tusks"}
 1 15 10 -96 -150 1 0 0 0 1 0 0 0 1 49668.dat
@@ -853,15 +852,15 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Поліцейська машина","en":"Police Car"},"emoji":"🚓","blurb":{"uk":"Білі двері і сині мигалки на даху — віу-віу!","en":"White doors and blue lights on the roof — nee-naw!"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Дві осі, а на них — синє дно","en":"Two wheel plates, with the blue floor on top"}
-1 0 40 -8 -30 1 0 0 0 1 0 0 0 1 2926.dat
-1 0 40 -8 -150 1 0 0 0 1 0 0 0 1 2926.dat
+0 !BUDUJEMO-STEP {"uk":"Дно з двох пластин, а двері тримають їх разом","en":"A floor of two plates, and the doors hold them together"}
 1 272 40 -16 -60 0 0 -1 0 1 0 1 0 0 3032.dat
 1 1 40 -16 -160 1 0 0 0 1 0 0 0 1 3031.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Білі двері тримають обидві половини","en":"The white doors hold both halves together"}
 1 15 20 -40 -100 0 0 -1 0 1 0 1 0 0 3001.dat
 1 15 60 -40 -100 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві осі чіпляй знизу","en":"Click the two wheel plates on from below"}
+1 0 40 -8 -30 1 0 0 0 1 0 0 0 1 2926.dat
+1 0 40 -8 -150 1 0 0 0 1 0 0 0 1 2926.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Синій перед і синій багажник","en":"The blue front and the blue boot"}
 1 1 40 -40 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
@@ -920,7 +919,19 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Акула","en":"Shark"},"emoji":"🦈","blurb":{"uk":"Гострі зуби і великий плавець на спині","en":"Sharp teeth and a big fin on its back"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Білий живіт","en":"The white belly"}
+0 !BUDUJEMO-STEP {"uk":"Тулуб: сині цеглинки тримають усі пластини","en":"The body: blue bricks hold all the plates"}
+1 272 40 -32 -80 -1 0 0 0 1 0 0 0 -1 3032.dat
+1 272 30 -32 0 0 0 -1 0 1 0 1 0 0 3710.dat
+1 272 50 -32 0 0 0 -1 0 1 0 1 0 0 3710.dat
+1 1 20 -56 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 1 50 -56 -60 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 70 -56 -60 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвіст і місце для голови","en":"The tail, and the place for the head"}
+1 1 40 -56 20 0 0 -1 0 1 0 1 0 0 3001.dat
+1 1 40 -56 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білий живіт і щелепа — чіпляй знизу","en":"The white belly and jaw — click them on from below"}
 1 15 20 -24 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 1 15 60 -24 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 1 15 20 -24 -110 1 0 0 0 1 0 0 0 1 3747b.dat
@@ -928,25 +939,13 @@
 1 1 30 -24 -10 -1 0 0 0 1 0 0 0 -1 3665a.dat
 1 1 50 -24 -10 -1 0 0 0 1 0 0 0 -1 3665a.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Бічні плавці і червона паща","en":"The side fins and the red mouth"}
-1 272 30 -32 0 0 0 -1 0 1 0 1 0 0 3710.dat
-1 272 50 -32 0 0 0 -1 0 1 0 1 0 0 3710.dat
-1 272 40 -32 -80 -1 0 0 0 1 0 0 0 -1 3032.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Нижні зуби","en":"The bottom teeth"}
+0 !BUDUJEMO-STEP {"uk":"Червона паща і нижні зуби","en":"The red mouth and the bottom teeth"}
+1 4 20 -32 -130 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 4 60 -32 -130 -1 0 0 0 1 0 0 0 -1 3023.dat
 1 15 10 -32 -150 1 0 0 0 1 0 0 0 1 6141.dat
 1 15 30 -32 -150 1 0 0 0 1 0 0 0 1 6141.dat
 1 15 50 -32 -150 1 0 0 0 1 0 0 0 1 6141.dat
 1 15 70 -32 -150 1 0 0 0 1 0 0 0 1 6141.dat
-1 4 20 -32 -130 -1 0 0 0 1 0 0 0 -1 3023.dat
-1 4 60 -32 -130 -1 0 0 0 1 0 0 0 -1 3023.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Хвіст і тулуб","en":"The tail and the body"}
-1 1 40 -56 20 0 0 -1 0 1 0 1 0 0 3001.dat
-1 1 20 -56 -60 0 0 -1 0 1 0 1 0 0 3001.dat
-1 1 50 -56 -60 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 70 -56 -60 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 40 -56 -110 -1 0 0 0 1 0 0 0 -1 3010.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Голова","en":"The head"}
 1 1 40 -64 -140 1 0 0 0 1 0 0 0 1 3031.dat
@@ -983,62 +982,60 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":0,"g":"face","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
 
-0 !BUDUJEMO-STEP {"uk":"Темне дно, скошене спереду і ззаду","en":"The dark bottom, sloped at the front and the back"}
-1 72 20 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
-1 72 60 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
-1 72 10 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
-1 0 10 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 72 30 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
-1 0 30 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 72 50 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
-1 0 50 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 72 70 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
-1 0 70 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+0 !BUDUJEMO-STEP {"uk":"Темний кіль, а на ньому синє дно","en":"The dark keel with the blue bottom on it"}
+1 72 40 -24 -100 0 0 -1 0 1 0 1 0 0 3001.dat
+1 1 20 -48 -100 0 0 -1 0 1 0 1 0 0 3001.dat
+1 1 60 -48 -100 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Жовтий корпус; бічні шипи дивляться назовні","en":"The yellow hull; the side studs point outwards"}
-1 191 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 191 40 -48 -80 0 0 -1 0 1 0 1 0 0 3001.dat
-1 14 10 -48 -80 0 0 1 0 1 0 -1 0 0 30414.dat
-1 14 70 -48 -80 0 0 -1 0 1 0 1 0 0 30414.dat
-1 14 20 -48 -140 1 0 0 0 1 0 0 0 1 3003.dat
-1 14 60 -48 -140 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-STEP {"uk":"Причепи чотири скоси знизу до довгої цеглинки, а тоді постав її на дно","en":"Click the four slopes under the long brick, then put it on the bottom"}
+1 1 20 -48 -150 1 0 0 0 1 0 0 0 1 3660a.dat
+1 1 60 -48 -150 1 0 0 0 1 0 0 0 1 3660a.dat
+1 1 30 -48 -50 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 1 50 -48 -50 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 71 40 -72 -100 0 0 -1 0 1 0 1 0 0 3007.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Жовта палуба і круглі ілюмінатори","en":"The yellow deck and round portholes"}
-1 14 40 -56 -80 0 0 -1 0 1 0 1 0 0 3035.dat
-1 15 -20 -38 -70 0 2.5 0 0 0 0.4 1 0 0 6141.dat
-1 15 100 -38 -70 0 -2.5 0 0 0 0.4 -1 0 0 6141.dat
-1 15 -20 -38 -110 0 2.5 0 0 0 0.4 1 0 0 6141.dat
-1 15 100 -38 -110 0 -2.5 0 0 0 0.4 -1 0 0 6141.dat
+0 !BUDUJEMO-STEP {"uk":"Жовті боки з круглими ілюмінаторами","en":"Yellow sides with round portholes"}
+1 14 10 -72 -100 0 0 1 0 1 0 -1 0 0 30414.dat
+1 14 70 -72 -100 0 0 -1 0 1 0 1 0 0 30414.dat
+1 15 -20 -62 -90 0 2.5 0 0 0 0.4 1 0 0 6141.dat
+1 15 100 -62 -90 0 -2.5 0 0 0 0.4 -1 0 0 6141.dat
+1 15 -20 -62 -130 0 2.5 0 0 0 0.4 1 0 0 6141.dat
+1 15 100 -62 -130 0 -2.5 0 0 0 0.4 -1 0 0 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Верх корпусу з круглими боками","en":"The top of the hull with rounded sides"}
-1 191 40 -80 -80 0 0 -1 0 1 0 1 0 0 3001.dat
-1 1 10 -56 -80 1 0 0 0 1 0 0 0 1 93273.dat
-1 1 70 -56 -80 1 0 0 0 1 0 0 0 1 93273.dat
+0 !BUDUJEMO-STEP {"uk":"Дві фари спереду","en":"Two lamps at the front"}
+1 1 10 -72 -150 1 0 0 0 1 0 0 0 1 3005.dat
+1 1 70 -72 -150 1 0 0 0 1 0 0 0 1 3005.dat
+1 72 10 -72 -170 1 0 0 0 1 0 0 0 1 4070.dat
+1 72 70 -72 -170 1 0 0 0 1 0 0 0 1 4070.dat
+1 14 10 -62 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 14 70 -62 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Велике скло спереду","en":"The big front window"}
-1 47 20 -80 -130 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -80 -130 1 0 0 0 1 0 0 0 1 3039.dat
+0 !BUDUJEMO-STEP {"uk":"Палуба і кутик ззаду: його шипи дивляться назад","en":"The deck, and a bracket whose studs point backwards"}
+1 272 40 -80 -120 0 0 -1 0 1 0 1 0 0 3032.dat
+1 272 40 -80 -50 -1 0 0 0 1 0 0 0 -1 3710.dat
+0 !BUDUJEMO-P {"t":"brk","c":"black","x":1,"y":9,"z":1,"r":2,"n":"bracket","lines":1}
+1 0 40 -80 -30 -1 0 0 0 1 0 0 0 -1 44728.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Округлий верх","en":"The rounded top"}
+1 1 40 -80 -160 1 0 0 0 1 0 0 0 1 88930.dat
+1 1 40 -80 -40 -1 0 0 0 1 0 0 0 -1 88930.dat
+1 1 10 -80 -100 1 0 0 0 1 0 0 0 1 93273.dat
+1 1 70 -80 -100 1 0 0 0 1 0 0 0 1 93273.dat
+1 14 40 -104 -80 1 0 0 0 1 0 0 0 1 3003.dat
+1 14 40 -104 -120 1 0 0 0 1 0 0 0 1 3003.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Рубка і перископ","en":"The tower and the periscope"}
-1 14 40 -104 -80 1 0 0 0 1 0 0 0 1 6143.dat
-1 14 40 -128 -80 1 0 0 0 1 0 0 0 1 6143.dat
-1 0 30 -152 -90 1 0 0 0 1 0 0 0 1 3062b.dat
-1 72 30 -176 -90 1 0 0 0 1 0 0 0 1 4070.dat
-1 47 30 -166 -120 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Кутик ззаду: його шипи дивляться назад","en":"A bracket at the back: its studs point backwards"}
-1 71 20 -64 -30 -1 0 0 0 1 0 0 0 -1 2412b.dat
-1 71 60 -64 -30 -1 0 0 0 1 0 0 0 -1 2412b.dat
-1 14 40 -64 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
-1 14 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
-0 !BUDUJEMO-P {"t":"brk","c":"orange","x":1,"y":9,"z":0,"r":2,"n":"bracket","lines":1}
-1 25 40 -80 -10 -1 0 0 0 1 0 0 0 -1 44728.dat
+1 14 40 -128 -100 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 40 -152 -100 1 0 0 0 1 0 0 0 1 6143.dat
+1 0 30 -176 -110 1 0 0 0 1 0 0 0 1 3062b.dat
+1 321 30 -200 -110 1 0 0 0 1 0 0 0 1 87087.dat
+1 47 30 -190 -140 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Пластинка з одним шипом і гвинт","en":"A plate with one stud, and the propeller"}
 0 !BUDUJEMO-P {"t":"j22","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"face","n":"jumper","lines":1}
-1 1 40 -60 16 -1 0 0 0 0 -1 0 -1 0 87580.dat
+1 1 40 -60 -4 -1 0 0 0 0 -1 0 -1 0 87580.dat
 0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
-1 0 40 -60 40 -0.94 0 0.342 -0.342 0 -0.94 0 -1 0 2479.dat
+1 0 40 -60 20 -0.94 0 0.342 -0.342 0 -0.94 0 -1 0 2479.dat
 0 STEP
 0 FILE boat.ldr
 0 Rescue Boat (LEGO Classic 10696)
@@ -1047,15 +1044,16 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Рятувальний катер","en":"Rescue Boat"},"emoji":"🚤","blurb":{"uk":"Помаранчевий катер з рятувальним кругом","en":"An orange boat with a lifebuoy"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Дно катера","en":"The bottom of the boat"}
-1 14 40 -8 -80 0 0 -1 0 1 0 1 0 0 3035.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Помаранчеві борти","en":"The orange sides"}
-1 25 40 -32 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-STEP {"uk":"Темне дно і два довгі борти, що його тримають","en":"The dark bottom, and two long sides that hold it"}
+1 0 40 -8 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 272 40 -8 -100 0 0 -1 0 1 0 1 0 0 3032.dat
 1 25 10 -32 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 70 -32 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Решта бортів","en":"The rest of the sides"}
+1 25 40 -32 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
 1 25 10 -32 -80 0 0 -1 0 1 0 1 0 0 3004.dat
 1 25 10 -32 -120 0 0 -1 0 1 0 1 0 0 3004.dat
-1 25 70 -32 -30 0 0 -1 0 1 0 1 0 0 3622.dat
 1 25 70 -32 -80 0 0 -1 0 1 0 1 0 0 3004.dat
 1 25 70 -32 -120 0 0 -1 0 1 0 1 0 0 3004.dat
 0 STEP
@@ -1074,21 +1072,28 @@
 1 484 70 -40 -40 0 0 -1 0 1 0 1 0 0 3710.dat
 1 484 70 -40 -120 0 0 -1 0 1 0 1 0 0 3710.dat
 1 25 70 -56 -170 1 0 0 0 1 0 0 0 1 3040b.dat
-1 4 40 -40 -190 1 0 0 0 1 0 0 0 1 85984.dat
+1 25 30 -40 -190 1 0 0 0 1 0 0 0 1 54200.dat
+1 25 50 -40 -190 1 0 0 0 1 0 0 0 1 54200.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Рубка і лобове скло","en":"The cabin and the windscreen"}
-1 15 40 -64 -100 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 47 20 -64 -130 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -64 -130 1 0 0 0 1 0 0 0 1 3039.dat
+0 !BUDUJEMO-STEP {"uk":"Рубка з вікнами","en":"The cabin with windows"}
+1 0 10 -88 -80 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 70 -88 -80 0 0 -1 0 1 0 1 0 0 60032.dat
+1 15 40 -64 -120 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 47 20 -88 -110 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -88 -110 1 0 0 0 1 0 0 0 1 3039.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Дах, радар і мигалки","en":"The roof, a radar and flashing lights"}
-1 25 40 -72 -120 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 0 40 -96 -120 1 0 0 0 1 0 0 0 1 98100.dat
-1 36 10 -80 -130 1 0 0 0 1 0 0 0 1 6141.dat
-1 36 70 -80 -130 1 0 0 0 1 0 0 0 1 6141.dat
+0 !BUDUJEMO-STEP {"uk":"Дах і мигалки","en":"The roof and the flashing lights"}
+1 15 40 -96 -80 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 25 40 -96 -120 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 36 10 -104 -130 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 70 -104 -130 1 0 0 0 1 0 0 0 1 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Рятувальний круг","en":"The lifebuoy"}
-1 15 40 -48 -40 1 0 0 0 1 0 0 0 1 75937.dat
+0 !BUDUJEMO-STEP {"uk":"Рятувальний круг на даху","en":"The lifebuoy on the roof"}
+1 15 40 -104 -80 1 0 0 0 1 0 0 0 1 75937.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Мотор на кормі","en":"The motor at the back"}
+1 0 40 -64 -20 1 0 0 0 1 0 0 0 1 92947.dat
+1 0 40 -88 -20 1 0 0 0 1 0 0 0 1 98100.dat
 0 STEP
 0 FILE garbage.ldr
 0 Bin Lorry (LEGO Classic 10696)
@@ -1099,72 +1104,75 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":-50,"g":"hatch","host":"hatchclip","hc":"clip","child":"hatchbar","cc":"bar","min":-60,"max":80,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Осі для коліс і довга рама","en":"Wheel holders and the long frame"}
-1 72 40 -24 -40 1 0 0 0 1 0 0 0 1 30000.dat
-1 72 40 -24 -180 1 0 0 0 1 0 0 0 1 30000.dat
-1 71 40 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
-1 72 40 -48 -200 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Дві осі і пластини рами","en":"Two wheel plates and the plates of the frame"}
+1 0 40 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
+1 0 40 -8 -180 1 0 0 0 1 0 0 0 1 4600.dat
+1 0 40 -16 -40 0 0 -1 0 1 0 1 0 0 3020.dat
+1 0 40 -16 -180 0 0 -1 0 1 0 1 0 0 3020.dat
+1 27 40 -24 -100 0 0 -1 0 1 0 1 0 0 3795.dat
+1 71 40 -24 -200 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дно машини","en":"The floor"}
+1 272 40 -32 -60 0 0 -1 0 1 0 1 0 0 3032.dat
+1 272 40 -32 -180 0 0 -1 0 1 0 1 0 0 3032.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Чотири колеса","en":"Four wheels"}
-1 71 10 -14 -40 0 0 1 0 1 0 -1 0 0 13971.dat
-1 0 10 -14 -40 0 0 1 0 1 0 -1 0 0 61254.dat
-1 71 70 -14 -40 0 0 -1 0 1 0 1 0 0 13971.dat
-1 0 70 -14 -40 0 0 -1 0 1 0 1 0 0 61254.dat
-1 71 10 -14 -180 0 0 1 0 1 0 -1 0 0 13971.dat
-1 0 10 -14 -180 0 0 1 0 1 0 -1 0 0 61254.dat
-1 71 70 -14 -180 0 0 -1 0 1 0 1 0 0 13971.dat
-1 0 70 -14 -180 0 0 -1 0 1 0 1 0 0 61254.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Синє дно","en":"The blue floor"}
-1 272 40 -56 -60 0 0 -1 0 1 0 1 0 0 3032.dat
-1 272 40 -56 -180 0 0 -1 0 1 0 1 0 0 3032.dat
+1 71 12 -3 -40 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 12 -3 -40 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 68 -3 -40 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 68 -3 -40 0 0 -1 0 1 0 1 0 0 87414.dat
+1 71 12 -3 -180 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 12 -3 -180 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 68 -3 -180 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 68 -3 -180 0 0 -1 0 1 0 1 0 0 87414.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Зелений бак: ззаду він порожній","en":"The green bin: it is hollow at the back"}
-1 288 20 -80 -120 0 0 -1 0 1 0 1 0 0 3001.dat
-1 288 60 -80 -120 0 0 -1 0 1 0 1 0 0 3001.dat
-1 27 10 -80 -40 0 0 -1 0 1 0 1 0 0 3010.dat
-1 27 70 -80 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 27 20 -56 -120 0 0 -1 0 1 0 1 0 0 3001.dat
+1 27 60 -56 -120 0 0 -1 0 1 0 1 0 0 3001.dat
+1 27 10 -56 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 27 70 -56 -40 0 0 -1 0 1 0 1 0 0 3010.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Другий поверх бака","en":"The second layer of the bin"}
-1 2 20 -104 -80 0 0 -1 0 1 0 1 0 0 3001.dat
-1 2 60 -104 -80 0 0 -1 0 1 0 1 0 0 3001.dat
-1 27 40 -104 -140 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 27 10 -104 -20 0 0 -1 0 1 0 1 0 0 3004.dat
-1 27 70 -104 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 2 20 -80 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 60 -80 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 20 -80 -140 1 0 0 0 1 0 0 0 1 3003.dat
+1 2 60 -80 -140 1 0 0 0 1 0 0 0 1 3003.dat
+1 288 10 -80 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 288 70 -80 -20 0 0 -1 0 1 0 1 0 0 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Кришка бака і затискач ззаду","en":"The lid of the bin and a clip at the back"}
-1 2 40 -112 -80 0 0 -1 0 1 0 1 0 0 3034.dat
-1 27 10 -112 -40 0 0 -1 0 1 0 1 0 0 2431.dat
-1 14 10 -112 -120 0 0 -1 0 1 0 1 0 0 3710.dat
-1 27 70 -112 -40 0 0 -1 0 1 0 1 0 0 2431.dat
-1 14 70 -112 -120 0 0 -1 0 1 0 1 0 0 3710.dat
-0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":1,"y":14,"z":0,"r":2,"n":"hatchclip","lines":1}
-1 14 30 -120 -10 -1 0 0 0 1 0 0 0 -1 61252.dat
+1 2 40 -88 -80 0 0 -1 0 1 0 1 0 0 3034.dat
+1 27 10 -88 -40 0 0 -1 0 1 0 1 0 0 2431.dat
+1 14 10 -88 -120 0 0 -1 0 1 0 1 0 0 3710.dat
+1 27 70 -88 -40 0 0 -1 0 1 0 1 0 0 2431.dat
+1 14 70 -88 -120 0 0 -1 0 1 0 1 0 0 3710.dat
+0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":1,"y":11,"z":0,"r":2,"n":"hatchclip","lines":1}
+1 14 30 -96 -10 -1 0 0 0 1 0 0 0 -1 61252.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Біла кабіна і фари","en":"The white cab and the headlights"}
-1 15 20 -80 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 15 60 -80 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 15 40 -80 -200 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 14 40 -80 -230 1 0 0 0 1 0 0 0 1 30414.dat
-1 47 10 -70 -260 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
-1 47 70 -70 -260 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 15 20 -56 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 60 -56 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 40 -56 -200 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 14 40 -56 -230 1 0 0 0 1 0 0 0 1 30414.dat
+1 47 10 -46 -260 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 47 70 -46 -260 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Лобове скло, дах і мигалка","en":"The windscreen, the roof and a lamp"}
-1 15 40 -104 -180 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 47 20 -104 -210 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -104 -210 1 0 0 0 1 0 0 0 1 3039.dat
-1 15 40 -112 -200 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 46 40 -136 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 40 -80 -180 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 47 20 -80 -210 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -80 -210 1 0 0 0 1 0 0 0 1 3039.dat
+1 15 40 -88 -200 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 46 40 -112 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Задні дверцята клацають у затискач","en":"The back door clicks into the clip"}
-0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":14,"z":-3,"r":0,"g":"hatch","n":"hatchbar","lines":1}
-1 15 30 -142.267 27.752 0 0 1 0.766 0.643 0 -0.643 0.766 0 60478.dat
-0 !BUDUJEMO-P {"t":"p4x4","c":"brightGreen","x":0,"y":15,"z":-5,"r":0,"g":"hatch","lines":1}
-1 10 40 -162.73 34.479 1 0 0 0 0.643 -0.766 0 0.766 0.643 3031.dat
-0 !BUDUJEMO-P {"t":"t1x2","c":"yellow","x":0,"y":16,"z":-5,"r":1,"g":"hatch","lines":1}
-1 14 20 -190.854 47.634 -1 0 0 0 0.643 0.766 0 0.766 -0.643 3069b.dat
-0 !BUDUJEMO-P {"t":"t1x2","c":"yellow","x":2,"y":16,"z":-5,"r":1,"g":"hatch","lines":1}
-1 14 60 -190.854 47.634 -1 0 0 0 0.643 0.766 0 0.766 -0.643 3069b.dat
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":11,"z":-3,"r":0,"g":"hatch","n":"hatchbar","lines":1}
+1 15 30 -118.267 27.752 0 0 1 0.766 0.643 0 -0.643 0.766 0 60478.dat
+0 !BUDUJEMO-P {"t":"p4x4","c":"brightGreen","x":0,"y":12,"z":-5,"r":0,"g":"hatch","lines":1}
+1 10 40 -138.73 34.479 1 0 0 0 0.643 -0.766 0 0.766 0.643 3031.dat
+0 !BUDUJEMO-P {"t":"t1x2","c":"yellow","x":0,"y":13,"z":-5,"r":1,"g":"hatch","lines":1}
+1 14 20 -166.854 47.634 -1 0 0 0 0.643 0.766 0 0.766 -0.643 3069b.dat
+0 !BUDUJEMO-P {"t":"t1x2","c":"yellow","x":2,"y":13,"z":-5,"r":1,"g":"hatch","lines":1}
+1 14 60 -166.854 47.634 -1 0 0 0 0.643 0.766 0 0.766 -0.643 3069b.dat
 0 STEP
 0 FILE monster.ldr
 0 Monster Truck (LEGO Classic 10696)
@@ -1173,11 +1181,16 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Монстр-трак","en":"Monster Truck"},"emoji":"🚙","blurb":{"uk":"Величезні колеса, пружини і гучний мотор","en":"Huge wheels, springs and a roaring engine"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Осі, а на них червоні пружини","en":"Wheel holders with red springs on top"}
-1 72 40 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
-1 72 40 -24 -140 1 0 0 0 1 0 0 0 1 30000.dat
+0 !BUDUJEMO-STEP {"uk":"Жовта рама і зелена кабіна","en":"The yellow frame and the green cab"}
+1 14 40 -56 -80 0 0 -1 0 1 0 1 0 0 3035.dat
+1 27 40 -80 -80 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 27 40 -80 -120 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Пружини й осі чіпляй знизу","en":"Click the springs and the wheel holders on from below"}
 1 4 40 -48 -20 1 0 0 0 1 0 0 0 1 6143.dat
 1 4 40 -48 -140 1 0 0 0 1 0 0 0 1 6143.dat
+1 72 40 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
+1 72 40 -24 -140 1 0 0 0 1 0 0 0 1 30000.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Чотири величезні колеса","en":"Four huge wheels"}
 1 71 10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat
@@ -1189,19 +1202,14 @@
 1 71 70 -14 -140 0 0 -1 0 1 0 1 0 0 13971.dat
 1 0 70 -14 -140 0 0 -1 0 1 0 1 0 0 61254.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Жовта рама лежить на пружинах","en":"The yellow frame sits on the springs"}
-1 14 40 -56 -80 0 0 -1 0 1 0 1 0 0 3035.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Перед машини і чотири фари","en":"The front and four headlights"}
-1 27 40 -80 -120 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Чотири фари","en":"Four headlights"}
 1 14 40 -80 -150 1 0 0 0 1 0 0 0 1 30414.dat
 1 15 10 -70 -180 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 1 14 30 -70 -180 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 1 14 50 -70 -180 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 1 15 70 -70 -180 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Кабіна і борти кузова","en":"The cab and the sides of the bed"}
-1 27 40 -80 -80 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Борти кузова","en":"The sides of the bed"}
 1 25 10 -80 -30 0 0 -1 0 1 0 1 0 0 3622.dat
 1 25 70 -80 -30 0 0 -1 0 1 0 1 0 0 3622.dat
 1 25 40 -80 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
@@ -1288,24 +1296,24 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Динозавр","en":"Dinosaur"},"emoji":"🦖","blurb":{"uk":"Тиранозавр: велика паща і маленькі лапки","en":"A T. rex: a big mouth and tiny arms"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Дві великі лапи","en":"Two big feet"}
-1 2 10 -24 10 1 0 0 0 1 0 0 0 1 4286.dat
-1 288 10 -24 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
-1 288 10 -48 20 0 0 -1 0 1 0 1 0 0 3004.dat
-1 2 70 -24 10 1 0 0 0 1 0 0 0 1 4286.dat
-1 288 70 -24 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
-1 288 70 -48 20 0 0 -1 0 1 0 1 0 0 3004.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Тулуб з’єднує лапи","en":"The body joins the legs"}
+0 !BUDUJEMO-STEP {"uk":"Тулуб: зелена цеглинка з’єднує дві темні","en":"The body: a green brick joins two dark ones"}
 1 288 20 -72 20 0 0 -1 0 1 0 1 0 0 3001.dat
 1 288 60 -72 20 0 0 -1 0 1 0 1 0 0 3001.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Хвіст і груди","en":"The tail and the chest"}
-1 2 40 -96 80 0 0 -1 0 1 0 1 0 0 3001.dat
 1 2 40 -96 0 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Довга пластина тримає хвіст, з боків — скоси","en":"A long plate holds the tail; slopes go on the sides"}
+0 !BUDUJEMO-STEP {"uk":"Хвіст і довга пластина, що його тримає","en":"The tail, and a long plate that holds it"}
+1 2 40 -96 80 0 0 -1 0 1 0 1 0 0 3001.dat
 1 2 40 -104 40 0 0 -1 0 1 0 1 0 0 3034.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві великі лапи чіпляй знизу","en":"Click the two big legs on from below"}
+1 288 10 -48 20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 288 70 -48 20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 2 10 -24 10 1 0 0 0 1 0 0 0 1 4286.dat
+1 288 10 -24 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 2 70 -24 10 1 0 0 0 1 0 0 0 1 4286.dat
+1 288 70 -24 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Округлі боки","en":"Rounded sides"}
 1 2 10 -96 10 1 0 0 0 1 0 0 0 1 3040b.dat
 1 2 10 -96 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
 1 2 70 -96 10 1 0 0 0 1 0 0 0 1 3040b.dat
@@ -1353,24 +1361,23 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":0,"g":"face","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":12,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
 
-0 !BUDUJEMO-STEP {"uk":"Зелена галявина","en":"A green meadow"}
+0 !BUDUJEMO-STEP {"uk":"Галявина з двох пластин. Стіни тримають їх разом; спереду лиши місце для дверей","en":"A meadow of two plates. The walls hold them together; leave a gap at the front for the door"}
 1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
 1 10 40 -8 -120 1 0 0 0 1 0 0 0 1 3031.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Перший поверх: спереду лишаємо місце для дверей","en":"First layer: leave a gap at the front for the door"}
-1 321 40 -32 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 321 40 -32 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
 1 321 10 -32 -80 0 0 -1 0 1 0 1 0 0 3004.dat
 1 321 70 -32 -80 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 40 -32 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 40 -32 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Другий поверх — такий самий","en":"Second layer — just the same"}
-1 321 40 -56 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 321 40 -56 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
 1 321 10 -56 -80 0 0 -1 0 1 0 1 0 0 3004.dat
 1 321 70 -56 -80 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 40 -56 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 40 -56 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Третій поверх","en":"Third layer"}
-1 1 40 -80 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 322 40 -80 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 322 40 -80 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
 1 321 40 -80 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
 1 321 10 -80 -80 0 0 -1 0 1 0 1 0 0 3004.dat
 1 321 70 -80 -80 0 0 -1 0 1 0 1 0 0 3004.dat
@@ -1385,11 +1392,9 @@
 1 322 40 -104 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
 1 322 40 -104 -90 -1 0 0 0 1 0 0 0 -1 3010.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Ще один поверх — цеглинки поклади поперек","en":"One more layer — lay the bricks the other way"}
-1 322 10 -128 -60 0 0 -1 0 1 0 1 0 0 3010.dat
-1 322 30 -128 -60 0 0 -1 0 1 0 1 0 0 3010.dat
-1 322 50 -128 -60 0 0 -1 0 1 0 1 0 0 3010.dat
-1 322 70 -128 -60 0 0 -1 0 1 0 1 0 0 3010.dat
+0 !BUDUJEMO-STEP {"uk":"Білий поверх — цеглинки поклади поперек","en":"A white layer — lay the bricks the other way"}
+1 15 20 -128 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 15 60 -128 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Чорний кутик: його шипи дивляться вперед","en":"A black bracket: its studs point forward"}
 0 !BUDUJEMO-P {"t":"brk","c":"black","x":1,"y":16,"z":4,"r":0,"n":"bracket","lines":1}
@@ -1398,12 +1403,14 @@
 1 320 70 -136 -60 0 0 -1 0 1 0 1 0 0 3710.dat
 1 14 40 -136 -50 0 0 -1 0 1 0 1 0 0 3021.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Білий дах","en":"The white roof"}
-1 15 30 -160 -40 0 0 1 0 1 0 -1 0 0 3039.dat
-1 15 30 -160 -80 0 0 1 0 1 0 -1 0 0 3039.dat
-1 15 50 -160 -40 0 0 -1 0 1 0 1 0 0 3039.dat
-1 15 50 -160 -80 0 0 -1 0 1 0 1 0 0 3039.dat
-1 15 40 -168 -60 0 0 -1 0 1 0 1 0 0 3020.dat
+0 !BUDUJEMO-STEP {"uk":"Теплий помаранчевий дах","en":"The warm orange roof"}
+1 25 30 -160 -40 0 0 1 0 1 0 -1 0 0 3039.dat
+1 25 50 -160 -40 0 0 -1 0 1 0 1 0 0 3039.dat
+1 484 30 -160 -70 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 484 50 -160 -70 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 484 30 -160 -90 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 484 50 -160 -90 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 25 40 -168 -60 0 0 -1 0 1 0 1 0 0 3020.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Пластинка з одним шипом посередині","en":"A plate with one stud in the middle"}
 0 !BUDUJEMO-P {"t":"j22","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"face","n":"jumper","lines":1}
@@ -1438,62 +1445,63 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Фіолетовий дракон","en":"Purple Dragon"},"emoji":"🐉","blurb":{"uk":"Великі крила, ріжки і гострі зуби","en":"Big wings, horns and sharp teeth"},"level":3}
 
-0 !BUDUJEMO-STEP {"uk":"Чотири лапи","en":"Four feet"}
-1 5 0 -24 -20 1 0 0 0 1 0 0 0 1 3003.dat
-1 5 40 -24 -20 1 0 0 0 1 0 0 0 1 3003.dat
-1 85 0 -24 -120 1 0 0 0 1 0 0 0 1 6143.dat
-1 85 40 -24 -120 1 0 0 0 1 0 0 0 1 6143.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Бузкові цеглинки з’єднують лапи парами","en":"Lilac bricks join the feet in pairs"}
-1 30 20 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 30 20 -48 -120 -1 0 0 0 1 0 0 0 -1 3001.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Довгий тулуб","en":"The long body"}
+0 !BUDUJEMO-STEP {"uk":"Тулуб: рожева цеглинка з’єднує дві фіолетові","en":"The body: a pink brick joins two purple ones"}
 1 85 20 -72 -20 0 0 -1 0 1 0 1 0 0 3001.dat
 1 85 20 -72 -100 0 0 -1 0 1 0 1 0 0 3001.dat
+1 29 20 -96 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири лапи чіпляй знизу","en":"Click the four paws on from below"}
+1 30 20 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 30 20 -48 -120 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 30 -10 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 30 50 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 30 -10 -24 -110 1 0 0 0 1 0 0 0 1 3040b.dat
+1 30 50 -24 -110 1 0 0 0 1 0 0 0 1 3040b.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Хвіст","en":"The tail"}
-1 26 10 -96 40 0 0 -1 0 1 0 1 0 0 3010.dat
-1 26 30 -96 40 0 0 -1 0 1 0 1 0 0 3010.dat
-1 29 10 -120 70 1 0 0 0 1 0 0 0 1 3040b.dat
-1 29 30 -120 70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 29 20 -96 20 0 0 -1 0 1 0 1 0 0 3001.dat
+1 29 10 -120 50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 29 30 -120 50 1 0 0 0 1 0 0 0 1 3040b.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Шия і рожева щелепа","en":"The neck and the pink jaw"}
-1 29 20 -96 -140 0 0 -1 0 1 0 1 0 0 3001.dat
-1 29 20 -120 -160 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Основа крил","en":"The base of the wings"}
+1 31 -20 -120 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 31 60 -120 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 26 -20 -120 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 26 60 -120 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Округлі крила і чарівні кристали","en":"Rounded wings and magic crystals"}
+1 31 -40 -144 -50 0 0 1 0 1 0 -1 0 0 61678.dat
+1 31 80 -144 -50 0 0 -1 0 1 0 1 0 0 61678.dat
+1 31 -40 -144 -70 0 0 1 0 1 0 -1 0 0 61678.dat
+1 31 80 -144 -70 0 0 -1 0 1 0 1 0 0 61678.dat
+1 45 10 -144 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 45 30 -144 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кругла шия","en":"The round neck"}
+1 85 20 -96 -120 1 0 0 0 1 0 0 0 1 6143.dat
+1 85 20 -120 -120 1 0 0 0 1 0 0 0 1 6143.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Голова: дві цеглинки, а зверху їх тримають пластини","en":"The head: two bricks, held together by plates on top"}
+1 5 20 -144 -120 1 0 0 0 1 0 0 0 1 3003.dat
+1 5 20 -144 -160 1 0 0 0 1 0 0 0 1 3003.dat
+1 85 10 -152 -140 0 0 -1 0 1 0 1 0 0 3023.dat
+1 85 30 -152 -140 0 0 -1 0 1 0 1 0 0 3023.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Гострі зуби — чіпляй знизу","en":"Sharp teeth — click them on from below"}
-1 15 10 -96 -190 1 0 0 0 1 0 0 0 1 49668.dat
-1 15 30 -96 -190 1 0 0 0 1 0 0 0 1 49668.dat
+1 15 10 -120 -170 1 0 0 0 1 0 0 0 1 49668.dat
+1 15 30 -120 -170 1 0 0 0 1 0 0 0 1 49668.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Очі і мордочка","en":"Eyes and snout"}
-1 323 10 -144 -150 0 0 1 0 1 0 -1 0 0 87087.dat
-1 323 30 -144 -150 0 0 -1 0 1 0 1 0 0 87087.dat
-1 15 -20 -134 -150 0 2.5 0 0 0 0.4 1 0 0 98138p07.dat
-1 15 60 -134 -150 0 -2.5 0 0 0 0.4 -1 0 0 98138p07.dat
-1 29 10 -144 -170 1 0 0 0 1 0 0 0 1 3040b.dat
-1 29 30 -144 -170 1 0 0 0 1 0 0 0 1 3040b.dat
+1 323 10 -176 -130 0 0 1 0 1 0 -1 0 0 87087.dat
+1 323 30 -176 -130 0 0 -1 0 1 0 1 0 0 87087.dat
+1 15 -20 -166 -130 0 2.5 0 0 0 0.4 1 0 0 98138p07.dat
+1 15 60 -166 -130 0 -2.5 0 0 0 0.4 -1 0 0 98138p07.dat
+1 29 10 -176 -150 1 0 0 0 1 0 0 0 1 3040b.dat
+1 29 30 -176 -150 1 0 0 0 1 0 0 0 1 3040b.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Ріжки і грива","en":"Horns and mane"}
-1 30 10 -144 -130 -1 0 0 0 1 0 0 0 -1 3040b.dat
-1 30 30 -144 -130 -1 0 0 0 1 0 0 0 -1 3040b.dat
-1 26 10 -168 -150 1 0 0 0 1 0 0 0 1 4589.dat
-1 26 30 -168 -150 1 0 0 0 1 0 0 0 1 4589.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Великі крила","en":"The big wings"}
-1 15 20 -80 -60 0 0 -1 0 1 0 1 0 0 3020.dat
-1 272 -60 -80 -60 -1 0 0 0 1 0 0 0 -1 3032.dat
-1 272 100 -80 -60 -1 0 0 0 1 0 0 0 -1 3032.dat
-1 31 20 -104 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 31 20 -104 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Гребені на крилах і спині","en":"Ridges on the wings and back"}
-1 31 -60 -104 -50 0 0 1 0 1 0 -1 0 0 61678.dat
-1 31 -60 -104 -70 0 0 1 0 1 0 -1 0 0 61678.dat
-1 31 100 -104 -50 0 0 -1 0 1 0 1 0 0 61678.dat
-1 31 100 -104 -70 0 0 -1 0 1 0 1 0 0 61678.dat
-1 30 10 -128 -70 -1 0 0 0 1 0 0 0 -1 3040b.dat
-1 30 30 -128 -70 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 !BUDUJEMO-STEP {"uk":"Ріжки","en":"Horns"}
+1 26 10 -200 -130 1 0 0 0 1 0 0 0 1 4589.dat
+1 26 30 -200 -130 1 0 0 0 1 0 0 0 1 4589.dat
 0 STEP
 0 FILE spaceship.ldr
 0 Spaceship (LEGO Classic 10696)
@@ -1502,46 +1510,48 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Космічний корабель","en":"Spaceship"},"emoji":"🛸","blurb":{"uk":"Гострий ніс, крила і два реактивні двигуни","en":"A sharp nose, wings and two jet engines"},"level":3}
 
-0 !BUDUJEMO-STEP {"uk":"Темно-сіре дно і білий ніс","en":"The dark grey floor and the white nose"}
+0 !BUDUJEMO-STEP {"uk":"Темне дно, ніс і довга цеглинка, що їх з’єднує","en":"The dark floor, the nose, and a long brick that joins them"}
 1 72 40 -8 -80 0 0 -1 0 1 0 1 0 0 3036.dat
-1 15 40 -8 -220 0 0 -1 0 1 0 1 0 0 3795.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Довга цеглинка тримає ніс","en":"A long brick holds the nose"}
-1 71 40 -32 -160 0 0 -1 0 1 0 1 0 0 3007.dat
+1 71 40 -8 -200 0 0 -1 0 1 0 1 0 0 3020.dat
+1 71 40 -32 -120 0 0 -1 0 1 0 1 0 0 3007.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Широкі крила","en":"Wide wings"}
 1 272 -60 -16 -40 -1 0 0 0 1 0 0 0 -1 3032.dat
 1 272 140 -16 -40 -1 0 0 0 1 0 0 0 -1 3032.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Корпус","en":"The hull"}
-1 15 40 -32 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 15 40 -32 -60 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 1 10 -32 -120 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 70 -32 -120 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 40 -32 -250 1 0 0 0 1 0 0 0 1 3039.dat
+0 !BUDUJEMO-STEP {"uk":"Синій корпус","en":"The blue hull"}
+1 1 40 -32 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 10 -32 -80 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 70 -32 -80 0 0 -1 0 1 0 1 0 0 3010.dat
+1 272 10 -32 -140 0 0 -1 0 1 0 1 0 0 3004.dat
+1 272 70 -32 -140 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гострий ніс","en":"The sharp nose"}
+1 1 40 -32 -210 1 0 0 0 1 0 0 0 1 3039.dat
+1 1 40 -56 -170 1 0 0 0 1 0 0 0 1 3039.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Скляна кабіна","en":"The glass cockpit"}
-1 47 40 -56 -170 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 40 -56 -150 -1 0 0 0 1 0 0 0 -1 3039.dat
-1 71 10 -56 -130 1 0 0 0 1 0 0 0 1 50950.dat
-1 71 70 -56 -130 1 0 0 0 1 0 0 0 1 50950.dat
+1 47 20 -56 -130 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -56 -130 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 20 -56 -110 -1 0 0 0 1 0 0 0 -1 3039.dat
+1 47 60 -56 -110 -1 0 0 0 1 0 0 0 -1 3039.dat
+1 272 40 -64 -120 -1 0 0 0 1 0 0 0 -1 87079.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Блакитна спинка","en":"The blue back"}
+0 !BUDUJEMO-STEP {"uk":"Синя спинка","en":"The blue back"}
 1 1 40 -40 -40 1 0 0 0 1 0 0 0 1 3031.dat
-1 4 40 -32 -90 -1 0 0 0 1 0 0 0 -1 85984.dat
+1 1 40 -40 -60 -1 0 0 0 1 0 0 0 -1 88930.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Два високі кілі","en":"Two tall tail fins"}
+0 !BUDUJEMO-STEP {"uk":"Головний двигун і два високі кілі","en":"The main engine and two tall tail fins"}
+1 0 40 -64 -20 1 0 0 0 1 0 0 0 1 92947.dat
 1 71 10 -112 -10 1 0 0 0 1 0 0 0 1 4460b.dat
 1 71 70 -112 -10 1 0 0 0 1 0 0 0 1 4460b.dat
-1 71 40 -64 -20 1 0 0 0 1 0 0 0 1 3003.dat
-1 14 40 -48 -60 1 0 0 0 1 0 0 0 1 4032a.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Двигуни з червоним вогнем","en":"Engines with a red glow"}
+0 !BUDUJEMO-STEP {"uk":"Двигуни на крилах із червоним вогнем","en":"Engines on the wings with a red glow"}
 1 72 -30 -40 -10 -1 0 0 0 1 0 0 0 -1 4070.dat
-1 72 110 -40 -10 -1 0 0 0 1 0 0 0 -1 4070.dat
 1 36 -30 -30 20 1 0 0 0 0 0.4 0 -2.5 0 6141.dat
-1 36 110 -30 20 1 0 0 0 0 0.4 0 -2.5 0 6141.dat
 1 71 -30 -40 -50 1 0 0 0 1 0 0 0 1 50950.dat
+1 72 110 -40 -10 -1 0 0 0 1 0 0 0 -1 4070.dat
+1 36 110 -30 20 1 0 0 0 0 0.4 0 -2.5 0 6141.dat
 1 71 110 -40 -50 1 0 0 0 1 0 0 0 1 50950.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Гармати на кінчиках крил","en":"Blasters on the wing tips"}
@@ -1549,10 +1559,8 @@
 1 321 190 -40 -70 1 0 0 0 1 0 0 0 1 87087.dat
 1 72 -110 -30 -140 -1 0 0 0 0 0.4 0 2.5 0 4589.dat
 1 72 190 -30 -140 -1 0 0 0 0 0.4 0 2.5 0 4589.dat
-1 4 -70 -24 -40 0 0 -1 0 1 0 1 0 0 2431.dat
-1 4 150 -24 -40 0 0 -1 0 1 0 1 0 0 2431.dat
-1 14 -110 -24 -10 1 0 0 0 1 0 0 0 1 6141.dat
-1 14 190 -24 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 322 -70 -24 -40 0 0 -1 0 1 0 1 0 0 2431.dat
+1 322 150 -24 -40 0 0 -1 0 1 0 1 0 0 2431.dat
 0 STEP
 0 FILE house.ldr
 0 House with Garden (LEGO Classic 10696)
@@ -1645,15 +1653,19 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":0,"g":"bed","host":"tipclip","hc":"clip","child":"tipbar","cc":"bar","min":0,"max":50,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Три пластини для коліс, дві сірі рами і вузькі пластини зверху","en":"Three wheel holders, two grey frames and narrow plates on top"}
+0 !BUDUJEMO-STEP {"uk":"Дві сірі рами, а жовта пластина їх з’єднує","en":"Two grey frames, and a yellow plate that joins them"}
+1 71 40 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
+1 71 40 -48 -240 0 0 -1 0 1 0 1 0 0 3007.dat
+1 14 40 -56 -160 0 0 -1 0 1 0 1 0 0 3035.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дно спереду і ззаду","en":"The floor at the front and at the back"}
+1 1 40 -56 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 1 40 -56 -280 1 0 0 0 1 0 0 0 1 3031.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Три осі чіпляй знизу","en":"Click the three wheel holders on from below"}
 1 72 40 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
 1 72 40 -24 -100 1 0 0 0 1 0 0 0 1 30000.dat
 1 72 40 -24 -260 1 0 0 0 1 0 0 0 1 30000.dat
-1 71 40 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
-1 71 40 -48 -240 0 0 -1 0 1 0 1 0 0 3007.dat
-1 2 40 -56 -80 0 0 -1 0 1 0 1 0 0 3034.dat
-1 15 40 -56 -220 0 0 -1 0 1 0 1 0 0 3795.dat
-1 4 40 -56 -300 1 0 0 0 1 0 0 0 1 3022.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Шість коліс","en":"Six wheels"}
 1 71 10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat
@@ -1669,196 +1681,186 @@
 1 71 70 -14 -260 0 0 -1 0 1 0 1 0 0 13971.dat
 1 0 70 -14 -260 0 0 -1 0 1 0 1 0 0 61254.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пластини з’єднують обидві рами","en":"Plates join both frames together"}
-1 1 40 -64 -40 1 0 0 0 1 0 0 0 1 3031.dat
-1 14 40 -64 -160 0 0 -1 0 1 0 1 0 0 3035.dat
-1 1 40 -64 -280 1 0 0 0 1 0 0 0 1 3031.dat
-0 STEP
 0 !BUDUJEMO-STEP {"uk":"Затискач ззаду — на ньому кузов буде перекидатися","en":"A clip at the back — the dump bed will tip on it"}
-0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":1,"y":8,"z":0,"r":2,"n":"tipclip","lines":1}
-1 14 30 -72 -10 -1 0 0 0 1 0 0 0 -1 61252.dat
+0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":1,"y":7,"z":0,"r":2,"n":"tipclip","lines":1}
+1 14 30 -64 -10 -1 0 0 0 1 0 0 0 -1 61252.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Пластина з ручкою клацає в затискач, на неї — дно кузова","en":"The plate with a handle clicks into the clip, the bed floor goes on top"}
 0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":8,"z":-3,"r":0,"g":"bed","n":"tipbar","lines":1}
-1 15 30 -72 40 0 0 1 0 1 0 -1 0 0 60478.dat
+1 15 30 -64 40 0 0 1 0 1 0 -1 0 0 60478.dat
 0 !BUDUJEMO-P {"t":"p1x2","c":"darkRed","x":1,"y":9,"z":-3,"r":0,"g":"bed","lines":1}
-1 320 30 -80 40 0 0 -1 0 1 0 1 0 0 3023.dat
+1 320 30 -72 40 0 0 -1 0 1 0 1 0 0 3023.dat
 0 !BUDUJEMO-P {"t":"p4x6","c":"darkBlue","x":0,"y":10,"z":-3,"r":0,"g":"bed","lines":1}
-1 272 40 -88 0 0 0 -1 0 1 0 1 0 0 3032.dat
+1 272 40 -80 0 0 0 -1 0 1 0 1 0 0 3032.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Друга частина дна і борти кузова","en":"The rest of the floor and the sides of the bed"}
 0 !BUDUJEMO-P {"t":"p4x6","c":"darkBlue","x":0,"y":10,"z":3,"r":0,"g":"bed","lines":1}
-1 272 40 -88 -120 0 0 -1 0 1 0 1 0 0 3032.dat
-0 !BUDUJEMO-P {"t":"b1x6","c":"yellow","x":0,"y":11,"z":1,"r":0,"g":"bed","lines":1}
-1 14 10 -112 -80 0 0 -1 0 1 0 1 0 0 3009.dat
-0 !BUDUJEMO-P {"t":"b1x6","c":"yellow","x":3,"y":11,"z":1,"r":0,"g":"bed","lines":1}
-1 14 70 -112 -80 0 0 -1 0 1 0 1 0 0 3009.dat
+1 272 40 -80 -120 0 0 -1 0 1 0 1 0 0 3032.dat
+0 !BUDUJEMO-P {"t":"b1x6","c":"turquoise","x":0,"y":11,"z":1,"r":0,"g":"bed","lines":1}
+1 322 10 -104 -80 0 0 -1 0 1 0 1 0 0 3009.dat
+0 !BUDUJEMO-P {"t":"b1x6","c":"turquoise","x":3,"y":11,"z":1,"r":0,"g":"bed","lines":1}
+1 322 70 -104 -80 0 0 -1 0 1 0 1 0 0 3009.dat
 0 !BUDUJEMO-P {"t":"b1x4","c":"turquoise","x":0,"y":11,"z":-3,"r":0,"g":"bed","lines":1}
-1 322 10 -112 20 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 10 -104 20 0 0 -1 0 1 0 1 0 0 3010.dat
 0 !BUDUJEMO-P {"t":"b1x4","c":"turquoise","x":3,"y":11,"z":-3,"r":0,"g":"bed","lines":1}
-1 322 70 -112 20 0 0 -1 0 1 0 1 0 0 3010.dat
-0 !BUDUJEMO-P {"t":"b1x2","c":"orange","x":0,"y":11,"z":7,"r":0,"g":"bed","lines":1}
-1 25 10 -112 -160 0 0 -1 0 1 0 1 0 0 3004.dat
-0 !BUDUJEMO-P {"t":"b1x2","c":"orange","x":3,"y":11,"z":7,"r":0,"g":"bed","lines":1}
-1 25 70 -112 -160 0 0 -1 0 1 0 1 0 0 3004.dat
-0 !BUDUJEMO-P {"t":"b1x2","c":"orange","x":1,"y":11,"z":8,"r":1,"g":"bed","lines":1}
-1 25 40 -112 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 322 70 -104 20 0 0 -1 0 1 0 1 0 0 3010.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"skyBlue","x":0,"y":11,"z":7,"r":0,"g":"bed","lines":1}
+1 321 10 -104 -160 0 0 -1 0 1 0 1 0 0 3004.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"skyBlue","x":3,"y":11,"z":7,"r":0,"g":"bed","lines":1}
+1 321 70 -104 -160 0 0 -1 0 1 0 1 0 0 3004.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"skyBlue","x":1,"y":11,"z":8,"r":1,"g":"bed","lines":1}
+1 321 40 -104 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Ще вищі борти","en":"Even taller sides"}
 0 !BUDUJEMO-P {"t":"b1x4","c":"turquoise","x":0,"y":14,"z":5,"r":0,"g":"bed","lines":1}
-1 322 10 -136 -140 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 10 -128 -140 0 0 -1 0 1 0 1 0 0 3010.dat
 0 !BUDUJEMO-P {"t":"b1x4","c":"turquoise","x":3,"y":14,"z":5,"r":0,"g":"bed","lines":1}
-1 322 70 -136 -140 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 70 -128 -140 0 0 -1 0 1 0 1 0 0 3010.dat
 0 !BUDUJEMO-P {"t":"b1x4","c":"turquoise","x":0,"y":14,"z":1,"r":0,"g":"bed","lines":1}
-1 322 10 -136 -60 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 10 -128 -60 0 0 -1 0 1 0 1 0 0 3010.dat
 0 !BUDUJEMO-P {"t":"b1x4","c":"turquoise","x":3,"y":14,"z":1,"r":0,"g":"bed","lines":1}
-1 322 70 -136 -60 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 70 -128 -60 0 0 -1 0 1 0 1 0 0 3010.dat
 0 !BUDUJEMO-P {"t":"b1x4","c":"turquoise","x":0,"y":14,"z":-3,"r":0,"g":"bed","lines":1}
-1 322 10 -136 20 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 10 -128 20 0 0 -1 0 1 0 1 0 0 3010.dat
 0 !BUDUJEMO-P {"t":"b1x4","c":"turquoise","x":3,"y":14,"z":-3,"r":0,"g":"bed","lines":1}
-1 322 70 -136 20 0 0 -1 0 1 0 1 0 0 3010.dat
-0 !BUDUJEMO-P {"t":"b1x2","c":"orange","x":1,"y":14,"z":8,"r":1,"g":"bed","lines":1}
-1 25 40 -136 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 322 70 -128 20 0 0 -1 0 1 0 1 0 0 3010.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"skyBlue","x":1,"y":14,"z":8,"r":1,"g":"bed","lines":1}
+1 321 40 -128 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 !BUDUJEMO-P {"t":"rp1","c":"transRed","x":0,"y":17,"z":-3,"r":0,"g":"bed","lines":1}
-1 36 10 -144 50 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 10 -136 50 1 0 0 0 1 0 0 0 1 6141.dat
 0 !BUDUJEMO-P {"t":"rp1","c":"transRed","x":3,"y":17,"z":-3,"r":0,"g":"bed","lines":1}
-1 36 70 -144 50 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 70 -136 50 1 0 0 0 1 0 0 0 1 6141.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Кабіна водія","en":"The driver’s cab"}
-1 4 40 -88 -220 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 4 40 -88 -260 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 71 20 -72 -290 -1 0 0 0 1 0 0 0 -1 2412b.dat
-1 71 60 -72 -290 -1 0 0 0 1 0 0 0 -1 2412b.dat
-1 14 10 -72 -310 1 0 0 0 1 0 0 0 1 6141.dat
-1 14 70 -72 -310 1 0 0 0 1 0 0 0 1 6141.dat
-1 47 30 -72 -310 1 0 0 0 1 0 0 0 1 6141.dat
-1 47 50 -72 -310 1 0 0 0 1 0 0 0 1 6141.dat
+1 4 40 -80 -220 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 4 40 -80 -260 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 71 20 -64 -290 -1 0 0 0 1 0 0 0 -1 2412b.dat
+1 71 60 -64 -290 -1 0 0 0 1 0 0 0 -1 2412b.dat
+1 14 10 -64 -310 1 0 0 0 1 0 0 0 1 6141.dat
+1 14 70 -64 -310 1 0 0 0 1 0 0 0 1 6141.dat
+1 47 30 -64 -310 1 0 0 0 1 0 0 0 1 6141.dat
+1 47 50 -64 -310 1 0 0 0 1 0 0 0 1 6141.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Лобове скло і задня стінка кабіни","en":"Windscreen and the back of the cab"}
-1 47 20 -112 -250 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -112 -250 1 0 0 0 1 0 0 0 1 3039.dat
-1 1 40 -112 -210 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 1 40 -112 -230 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 47 20 -104 -250 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -104 -250 1 0 0 0 1 0 0 0 1 3039.dat
+1 320 20 -104 -210 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 60 -104 -210 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 20 -104 -230 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 60 -104 -230 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Дах і жовта мигалка","en":"Roof and an amber beacon"}
-1 15 40 -120 -240 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 320 40 -120 -210 -1 0 0 0 1 0 0 0 -1 3710.dat
-1 46 40 -144 -230 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 0 40 -112 -240 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 320 40 -112 -210 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 46 40 -136 -230 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
 0 FILE excavator.ldr
 0 Excavator (LEGO Classic 10696)
 0 Name: excavator.ldr
 0 Author: Budujemo! LEGO 10696 instructions app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
-0 !BUDUJEMO {"name":{"uk":"Екскаватор","en":"Excavator"},"emoji":"🚜","blurb":{"uk":"Кабіна обертається, стріла і ківш рухаються","en":"The cab turns, the boom and bucket move"},"level":3,"play":[{"g":"boom","to":-10,"ms":900},{"g":"stick","to":160,"ms":700},{"g":"bucket","to":55,"ms":600},{"g":"boom","to":-55,"ms":900},{"g":"cab","to":110,"ms":1400},{"g":"bucket","to":-25,"ms":600},{"g":"cab","to":25,"ms":1400},{"g":"stick","to":135,"ms":700},{"g":"boom","to":-35,"ms":700},{"g":"bucket","to":30,"ms":500}]}
+0 !BUDUJEMO {"name":{"uk":"Екскаватор","en":"Excavator"},"emoji":"🚜","blurb":{"uk":"Кабіна обертається, стріла і ківш рухаються","en":"The cab turns, the boom and bucket move"},"level":3,"play":[{"g":"boom","to":-10,"ms":900},{"g":"stick","to":160,"ms":700},{"g":"bucket","to":55,"ms":600},{"g":"boom","to":-55,"ms":900},{"g":"cab","to":40,"ms":1400},{"g":"bucket","to":-25,"ms":600},{"g":"cab","to":-40,"ms":1400},{"g":"stick","to":135,"ms":700},{"g":"boom","to":-35,"ms":700},{"g":"bucket","to":30,"ms":500}]}
 
-0 !BUDUJEMO-JOINTS [{"angle":25,"g":"cab","host":"ttbase","hc":"turn","child":"tttop","cc":"turn","kind":"turn"},{"angle":-35,"g":"boom","host":"boomclip","hc":"clip","child":"boombar","cc":"bar","min":-60,"max":0,"kind":"hinge"},{"angle":135,"g":"stick","host":"stickclip","hc":"clip","child":"stickbar","cc":"bar","min":60,"max":165,"kind":"hinge"},{"angle":30,"g":"bucket","host":"stickball","hc":"ball","child":"bucketsock","cc":"sock","min":-25,"max":55,"kind":"ball"}]
+0 !BUDUJEMO-JOINTS [{"angle":-40,"g":"cab","host":"ttbase","hc":"turn","child":"tttop","cc":"turn","kind":"turn"},{"angle":-35,"g":"boom","host":"boomclip","hc":"clip","child":"boombar","cc":"bar","min":-60,"max":0,"kind":"hinge"},{"angle":135,"g":"stick","host":"stickclip","hc":"clip","child":"stickbar","cc":"bar","min":60,"max":165,"kind":"hinge"},{"angle":30,"g":"bucket","host":"stickball","hc":"ball","child":"bucketsock","cc":"sock","min":-25,"max":55,"kind":"ball"}]
 
-0 !BUDUJEMO-STEP {"uk":"Дві пластини з осями — колеса будуть тут","en":"Two plates with wheel pins"}
-1 0 40 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
-1 0 40 -8 -140 1 0 0 0 1 0 0 0 1 4600.dat
+0 !BUDUJEMO-STEP {"uk":"Велика пластина і поворотний круг: спершу червона основа","en":"The big plate and the turntable: first the red base"}
+1 72 60 -32 -80 0 0 -1 0 1 0 1 0 0 3036.dat
+0 !BUDUJEMO-P {"t":"ttb","c":"red","x":2,"y":4,"z":3,"r":0,"n":"ttbase","lines":1}
+1 4 60 -40 -80 1 0 0 0 1 0 0 0 1 3680.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири широкі колеса","en":"Four wide wheels"}
-1 71 0 -3 -40 0 0 -1 0 1 0 1 0 0 6014b.dat
-1 0 0 -3 -40 0 0 -1 0 1 0 1 0 0 87697.dat
-1 71 80 -3 -40 0 0 1 0 1 0 -1 0 0 6014b.dat
-1 0 80 -3 -40 0 0 1 0 1 0 -1 0 0 87697.dat
-1 71 0 -3 -140 0 0 -1 0 1 0 1 0 0 6014b.dat
-1 0 0 -3 -140 0 0 -1 0 1 0 1 0 0 87697.dat
-1 71 80 -3 -140 0 0 1 0 1 0 -1 0 0 6014b.dat
-1 0 80 -3 -140 0 0 1 0 1 0 -1 0 0 87697.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Опори і жовта рама","en":"Supports and the yellow frame"}
-1 71 40 -32 -40 1 0 0 0 1 0 0 0 1 3003.dat
-1 71 40 -32 -140 1 0 0 0 1 0 0 0 1 3003.dat
-1 14 40 -40 -80 0 0 -1 0 1 0 1 0 0 3035.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Поворотний круг: спершу червона основа","en":"Turntable: first the red base"}
-0 !BUDUJEMO-P {"t":"ttb","c":"red","x":1,"y":5,"z":3,"r":0,"n":"ttbase","lines":1}
-1 4 40 -48 -80 1 0 0 0 1 0 0 0 1 3680.dat
-1 0 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 71 20 -48 -150 -1 0 0 0 1 0 0 0 -1 2412b.dat
-1 71 60 -48 -150 -1 0 0 0 1 0 0 0 -1 2412b.dat
+0 !BUDUJEMO-STEP {"uk":"Дві гусениці чіпляй знизу","en":"Click the two tracks on from below"}
+1 72 20 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 72 100 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 0 10 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 10 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 0 30 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 30 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 0 90 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 90 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 0 110 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 110 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Сіра кришка круга — тепер верх може обертатися","en":"The grey top — now everything above can turn"}
 0 !BUDUJEMO-P {"t":"ttt","c":"lightGrey","x":1,"y":5,"z":3,"r":0,"g":"cab","n":"tttop","lines":1}
-1 71 40 -48 -80 0.906 0 -0.423 0 1 0 0.423 0 0.906 3679.dat
-0 !BUDUJEMO-P {"t":"p4x6","c":"darkBlue","x":0,"y":6,"z":1,"r":0,"g":"cab","lines":1}
-1 272 40 -56 -80 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3032.dat
+1 71 60 -40 -80 0.766 0 0.643 0 1 0 -0.643 0 0.766 3679.dat
+0 !BUDUJEMO-P {"t":"p4x8","c":"yellow","x":0,"y":6,"z":0,"r":0,"g":"cab","lines":1}
+1 14 60 -48 -80 0.643 0 -0.766 0 1 0 0.766 0 0.643 3035.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Противага ззаду і стінка кабіни","en":"Counterweight at the back and the cab wall"}
 0 !BUDUJEMO-P {"t":"b2x4","c":"lightOrange","x":0,"y":7,"z":1,"r":1,"g":"cab","lines":1}
-1 191 23.095 -80 -43.748 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3001.dat
-0 !BUDUJEMO-P {"t":"b1x2","c":"lemon","x":0,"y":7,"z":3,"r":1,"g":"cab","lines":1}
-1 226 17.648 -80 -79.389 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3004.dat
+1 191 85.712 -72 -49.358 -0.766 0 -0.643 0 1 0 0.643 0 -0.766 3001.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"lightOrange","x":0,"y":7,"z":3,"r":1,"g":"cab","lines":1}
+1 191 51.107 -72 -59.484 -0.766 0 -0.643 0 1 0 0.643 0 -0.766 3004.dat
 0 !BUDUJEMO-P {"t":"b2x2","c":"yellow","x":2,"y":7,"z":3,"r":0,"g":"cab","lines":1}
-1 14 58.126 -80 -71.548 0.906 0 -0.423 0 1 0 0.423 0 0.906 3003.dat
+1 14 75.321 -72 -92.856 0.766 0 0.643 0 1 0 -0.643 0 0.766 3003.dat
 0 !BUDUJEMO-P {"t":"b2x2","c":"yellow","x":2,"y":7,"z":5,"r":0,"g":"cab","lines":1}
-1 14 75.031 -80 -107.8 0.906 0 -0.423 0 1 0 0.423 0 0.906 3003.dat
+1 14 49.609 -72 -123.498 0.766 0 0.643 0 1 0 -0.643 0 0.766 3003.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Віконця кабіни","en":"Cab windows"}
 0 !BUDUJEMO-P {"t":"win","c":"black","x":0,"y":7,"z":6,"r":0,"g":"cab","lines":1}
-1 0 43.005 -104 -133.768 0.906 0 -0.423 0 1 0 0.423 0 0.906 60032.dat
+1 0 12.54 -96 -105.446 0.766 0 0.643 0 1 0 -0.643 0 0.766 60032.dat
 0 !BUDUJEMO-P {"t":"win","c":"black","x":0,"y":7,"z":4,"r":3,"g":"cab","lines":1}
-1 0 21.263 -104 -110.805 0.423 0 0.906 0 1 0 -0.906 0 0.423 60032.dat
+1 0 24.163 -96 -76.037 -0.643 0 0.766 0 1 0 -0.766 0 -0.643 60032.dat
 0 !BUDUJEMO-P {"t":"win","c":"black","x":1,"y":7,"z":4,"r":1,"g":"cab","lines":1}
-1 0 39.389 -104 -102.352 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 60032.dat
-0 !BUDUJEMO-P {"t":"b1x2","c":"lemon","x":0,"y":10,"z":3,"r":1,"g":"cab","lines":1}
-1 226 17.648 -104 -79.389 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3004.dat
+1 0 39.484 -96 -88.893 0.643 0 -0.766 0 1 0 0.766 0 0.643 60032.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"lightOrange","x":0,"y":10,"z":3,"r":1,"g":"cab","lines":1}
+1 191 51.107 -96 -59.484 -0.766 0 -0.643 0 1 0 0.643 0 -0.766 3004.dat
 0 !BUDUJEMO-P {"t":"b2x4","c":"lightOrange","x":0,"y":10,"z":1,"r":1,"g":"cab","lines":1}
-1 191 23.095 -104 -43.748 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3001.dat
+1 191 85.712 -96 -49.358 -0.766 0 -0.643 0 1 0 0.643 0 -0.766 3001.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Дах, мотор і затискач для стріли","en":"Roof, engine and the clip for the boom"}
 0 !BUDUJEMO-P {"t":"p2x4","c":"black","x":0,"y":13,"z":3,"r":0,"g":"cab","lines":1}
-1 0 30.326 -112 -106.579 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3020.dat
+1 0 31.823 -104 -82.465 0.643 0 -0.766 0 1 0 0.766 0 0.643 3020.dat
 0 !BUDUJEMO-P {"t":"rgril","c":"black","x":2,"y":10,"z":3,"r":0,"g":"cab","lines":1}
-1 0 58.126 -104 -71.548 0.906 0 -0.423 0 1 0 0.423 0 0.906 92947.dat
+1 0 75.321 -96 -92.856 0.766 0 0.643 0 1 0 -0.643 0 0.766 92947.dat
 0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":2,"y":10,"z":5,"r":0,"g":"cab","n":"boomclip","lines":1}
-1 14 65.968 -88 -112.026 0.423 0 0.906 0 1 0 -0.906 0 0.423 63868.dat
+1 14 41.949 -80 -117.07 -0.643 0 0.766 0 1 0 -0.766 0 -0.643 63868.dat
 0 !BUDUJEMO-P {"t":"t1x2","c":"yellow","x":3,"y":10,"z":5,"r":0,"g":"cab","lines":1}
-1 14 84.094 -88 -103.574 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3069b.dat
+1 14 57.27 -80 -129.925 0.643 0 -0.766 0 1 0 0.766 0 0.643 3069b.dat
 0 !BUDUJEMO-P {"t":"rp1","c":"transRed","x":0,"y":13,"z":1,"r":0,"g":"cab","lines":1}
-1 36 -8.32 -112 -47.363 0.906 0 -0.423 0 1 0 0.423 0 0.906 6141.dat
+1 36 69.158 -104 -22.414 0.766 0 0.643 0 1 0 -0.643 0 0.766 6141.dat
 0 !BUDUJEMO-P {"t":"rp1","c":"transRed","x":3,"y":13,"z":1,"r":0,"g":"cab","lines":1}
-1 36 46.058 -112 -22.006 0.906 0 -0.423 0 1 0 0.423 0 0.906 6141.dat
+1 36 115.121 -104 -60.981 0.766 0 0.643 0 1 0 -0.643 0 0.766 6141.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Стріла: пластина з ручкою клацає в затискач","en":"The boom: the plate with a handle clicks into the clip"}
 0 !BUDUJEMO-P {"t":"barp","c":"white","x":0,"y":0,"z":0,"r":0,"g":"boom","n":"boombar","lines":1}
-1 15 88.547 -104.846 -160.448 -0.346 0.242 -0.906 0.574 0.819 0 0.742 -0.52 -0.423 60478.dat
+1 15 7.606 -96.846 -157.997 0.527 -0.369 -0.766 0.574 0.819 0 0.628 -0.439 0.643 60478.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":0,"y":0,"z":-4,"r":0,"g":"boom","lines":1}
-1 14 109.319 -139.26 -204.992 0.346 0.242 0.906 -0.574 0.819 0 -0.742 -0.52 0.423 3710.dat
+1 14 -23.986 -131.26 -195.648 -0.527 -0.369 0.766 -0.574 0.819 0 -0.628 -0.439 -0.643 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"lightGrey","x":0,"y":1,"z":-3,"r":0,"g":"boom","lines":1}
-1 71 100.456 -134.342 -185.985 0.346 0.242 0.906 -0.574 0.819 0 -0.742 -0.52 0.423 3710.dat
+1 71 -10.506 -126.342 -179.583 -0.527 -0.369 0.766 -0.574 0.819 0 -0.628 -0.439 -0.643 3710.dat
 0 !BUDUJEMO-P {"t":"p1x2","c":"darkRed","x":0,"y":1,"z":-5,"r":0,"g":"boom","lines":1}
-1 320 121.227 -168.756 -230.529 0.346 0.242 0.906 -0.574 0.819 0 -0.742 -0.52 0.423 3023.dat
+1 320 -42.098 -160.756 -217.233 -0.527 -0.369 0.766 -0.574 0.819 0 -0.628 -0.439 -0.643 3023.dat
 0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":0,"y":0,"z":-6,"r":2,"g":"boom","n":"stickclip","lines":1}
-1 14 130.09 -173.675 -249.536 0.346 0.242 0.906 -0.574 0.819 0 -0.742 -0.52 0.423 63868.dat
+1 14 -55.578 -165.675 -233.298 -0.527 -0.369 0.766 -0.574 0.819 0 -0.628 -0.439 -0.643 63868.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Рукоять: цеглинка з ручкою в затискач на кінці стріли","en":"The stick: a brick with a handle into the clip at the boom’s end"}
 0 !BUDUJEMO-P {"t":"barb","c":"black","x":0,"y":0,"z":0,"r":0,"g":"stick","n":"stickbar","lines":1}
-1 0 143.655 -167.811 -278.626 -0.906 -0.416 -0.073 0 -0.174 0.985 -0.423 0.893 0.157 30236.dat
-0 !BUDUJEMO-P {"t":"p2x6","c":"white","x":0,"y":3,"z":-5,"r":0,"g":"stick","lines":1}
-1 15 143.315 -117.182 -277.897 -0.073 -0.416 0.906 0.985 -0.174 0 0.157 0.893 0.423 3795.dat
-0 !BUDUJEMO-P {"t":"p1x3","c":"tan","x":0,"y":4,"z":-3,"r":0,"g":"stick","lines":1}
-1 19 156.441 -125.64 -282.385 -0.073 -0.416 0.906 0.985 -0.174 0 0.157 0.893 0.423 3623.dat
-0 !BUDUJEMO-P {"t":"p1x3","c":"tan","x":1,"y":4,"z":-3,"r":0,"g":"stick","lines":1}
-1 19 138.315 -125.64 -290.838 -0.073 -0.416 0.906 0.985 -0.174 0 0.157 0.893 0.423 3623.dat
+1 0 -76.21 -159.811 -257.886 -0.766 0.633 0.112 0 -0.174 0.985 0.643 0.754 0.133 30236.dat
+0 !BUDUJEMO-P {"t":"p2x3","c":"yellow","x":0,"y":3,"z":-5,"r":0,"g":"stick","lines":1}
+1 14 -72.345 -79.637 -253.279 0.112 0.633 0.766 0.985 -0.174 0 0.133 0.754 -0.643 3021.dat
+0 !BUDUJEMO-P {"t":"p2x3","c":"yellow","x":0,"y":3,"z":-2,"r":0,"g":"stick","lines":1}
+1 14 -79.042 -138.726 -261.261 0.112 0.633 0.766 0.985 -0.174 0 0.133 0.754 -0.643 3021.dat
+0 !BUDUJEMO-P {"t":"p1x3","c":"tan","x":0,"y":4,"z":-4,"r":0,"g":"stick","lines":1}
+1 19 -71.981 -97.944 -268.403 0.112 0.633 0.766 0.985 -0.174 0 0.133 0.754 -0.643 3623.dat
+0 !BUDUJEMO-P {"t":"p1x3","c":"tan","x":1,"y":4,"z":-4,"r":0,"g":"stick","lines":1}
+1 19 -87.302 -97.944 -255.547 0.112 0.633 0.766 0.985 -0.174 0 0.133 0.754 -0.643 3623.dat
 0 !BUDUJEMO-P {"t":"ball","c":"black","x":-1,"y":4,"z":-5,"r":2,"g":"stick","n":"stickball","lines":1}
-1 0 142.975 -66.552 -277.169 0.906 -0.416 0.073 0 -0.174 -0.985 0.423 0.893 -0.157 3184.dat
+1 0 -75.176 -58.552 -256.654 0.766 0.633 -0.112 0 -0.174 -0.985 -0.643 0.754 -0.133 3184.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Ківш на кульці","en":"The bucket on the ball joint"}
 0 !BUDUJEMO-P {"t":"sock","c":"lightGrey","x":0,"y":0,"z":0,"r":0,"g":"bucket","n":"bucketsock","lines":1}
-1 71 136.747 -26.376 -263.813 -0.906 -0.324 -0.272 0 -0.643 0.766 -0.423 0.694 0.583 3183c.dat
+1 71 -65.704 -18.376 -245.366 -0.766 0.492 0.413 0 -0.643 0.766 0.643 0.587 0.492 3183c.dat
 0 !BUDUJEMO-P {"t":"p2x4","c":"lightGrey","x":0,"y":1,"z":-1,"r":1,"g":"bucket","lines":1}
-1 71 136.621 -13.573 -263.542 0.906 -0.324 0.272 0 -0.643 -0.766 0.423 0.694 -0.583 3020.dat
+1 71 -65.512 -5.573 -245.136 0.766 0.492 -0.413 0 -0.643 -0.766 -0.643 0.587 -0.492 3020.dat
 0 !BUDUJEMO-P {"t":"cs31","c":"lightGrey","x":0,"y":2,"z":-1,"r":0,"g":"bucket","lines":1}
-1 71 174.296 -5.807 -273.351 -0.906 -0.324 -0.272 0 -0.643 0.766 -0.423 0.694 0.583 50950.dat
+1 71 -58.48 2.193 -283.428 -0.766 0.492 0.413 0 -0.643 0.766 0.643 0.587 0.492 50950.dat
 0 !BUDUJEMO-P {"t":"cs31","c":"lightGrey","x":1,"y":2,"z":-1,"r":0,"g":"bucket","lines":1}
-1 71 156.17 -5.807 -281.804 -0.906 -0.324 -0.272 0 -0.643 0.766 -0.423 0.694 0.583 50950.dat
+1 71 -73.801 2.193 -270.572 -0.766 0.492 0.413 0 -0.643 0.766 0.643 0.587 0.492 50950.dat
 0 !BUDUJEMO-P {"t":"cs31","c":"lightGrey","x":2,"y":2,"z":-1,"r":0,"g":"bucket","lines":1}
-1 71 138.044 -5.807 -290.256 -0.906 -0.324 -0.272 0 -0.643 0.766 -0.423 0.694 0.583 50950.dat
+1 71 -89.121 2.193 -257.716 -0.766 0.492 0.413 0 -0.643 0.766 0.643 0.587 0.492 50950.dat
 0 !BUDUJEMO-P {"t":"cs31","c":"lightGrey","x":3,"y":2,"z":-1,"r":0,"g":"bucket","lines":1}
-1 71 119.918 -5.807 -298.708 -0.906 -0.324 -0.272 0 -0.643 0.766 -0.423 0.694 0.583 50950.dat
+1 71 -104.442 2.193 -244.86 -0.766 0.492 0.413 0 -0.643 0.766 0.643 0.587 0.492 50950.dat
 0 STEP
 0 FILE firetruck.ldr
 0 Fire Engine (LEGO Classic 10696)
@@ -1869,88 +1871,86 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":0,"g":"turn","host":"base","hc":"turn","child":"top","cc":"turn","kind":"turn"},{"angle":-12,"g":"ladder","host":"ladderclip","hc":"clip","child":"ladderbar","cc":"bar","min":-55,"max":-8,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Осі для коліс і довга рама","en":"Wheel holders and the long frame"}
-1 72 40 -24 -40 1 0 0 0 1 0 0 0 1 30000.dat
-1 72 40 -24 -160 1 0 0 0 1 0 0 0 1 30000.dat
-1 71 40 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
-1 72 40 -48 -200 0 0 -1 0 1 0 1 0 0 3001.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири колеса","en":"Four wheels"}
-1 71 10 -14 -40 0 0 1 0 1 0 -1 0 0 13971.dat
-1 0 10 -14 -40 0 0 1 0 1 0 -1 0 0 61254.dat
-1 71 70 -14 -40 0 0 -1 0 1 0 1 0 0 13971.dat
-1 0 70 -14 -40 0 0 -1 0 1 0 1 0 0 61254.dat
-1 71 10 -14 -160 0 0 1 0 1 0 -1 0 0 13971.dat
-1 0 10 -14 -160 0 0 1 0 1 0 -1 0 0 61254.dat
-1 71 70 -14 -160 0 0 -1 0 1 0 1 0 0 13971.dat
-1 0 70 -14 -160 0 0 -1 0 1 0 1 0 0 61254.dat
+0 !BUDUJEMO-STEP {"uk":"Дві осі і пластини рами","en":"Two wheel plates and the plates of the frame"}
+1 0 40 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
+1 0 40 -8 -180 1 0 0 0 1 0 0 0 1 4600.dat
+1 0 40 -16 -40 0 0 -1 0 1 0 1 0 0 3020.dat
+1 0 40 -16 -180 0 0 -1 0 1 0 1 0 0 3020.dat
+1 27 40 -24 -100 0 0 -1 0 1 0 1 0 0 3795.dat
+1 71 40 -24 -200 0 0 -1 0 1 0 1 0 0 3020.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Дно машини","en":"The floor"}
-1 14 40 -56 -160 0 0 -1 0 1 0 1 0 0 3035.dat
-1 0 40 -56 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 0 40 -56 -60 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 272 40 -32 -60 0 0 -1 0 1 0 1 0 0 3032.dat
+1 272 40 -32 -180 0 0 -1 0 1 0 1 0 0 3032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири колеса","en":"Four wheels"}
+1 71 12 -3 -40 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 12 -3 -40 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 68 -3 -40 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 68 -3 -40 0 0 -1 0 1 0 1 0 0 87414.dat
+1 71 12 -3 -180 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 12 -3 -180 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 68 -3 -180 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 68 -3 -180 0 0 -1 0 1 0 1 0 0 87414.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Червоний кузов з білими шторками","en":"The red body with white shutters"}
-1 4 40 -80 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 15 10 -80 -60 0 0 -1 0 1 0 1 0 0 3004.dat
-1 15 10 -80 -100 0 0 -1 0 1 0 1 0 0 3004.dat
-1 15 70 -80 -60 0 0 -1 0 1 0 1 0 0 3004.dat
-1 15 70 -80 -100 0 0 -1 0 1 0 1 0 0 3004.dat
-1 4 40 -80 -140 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 4 40 -56 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 10 -56 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 10 -56 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -56 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -56 -100 0 0 -1 0 1 0 1 0 0 3004.dat
+1 4 40 -56 -140 -1 0 0 0 1 0 0 0 -1 3001.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Перед кабіни, фари і бампер","en":"The front of the cab, headlights and the bumper"}
-1 320 20 -80 -180 1 0 0 0 1 0 0 0 1 3003.dat
-1 320 60 -80 -180 1 0 0 0 1 0 0 0 1 3003.dat
-1 72 10 -80 -210 1 0 0 0 1 0 0 0 1 4070.dat
-1 72 70 -80 -210 1 0 0 0 1 0 0 0 1 4070.dat
-1 320 40 -80 -210 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 14 10 -70 -240 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
-1 14 70 -70 -240 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
-1 71 40 -64 -230 -1 0 0 0 1 0 0 0 -1 2412b.dat
+1 320 20 -56 -180 1 0 0 0 1 0 0 0 1 3003.dat
+1 320 60 -56 -180 1 0 0 0 1 0 0 0 1 3003.dat
+1 72 10 -56 -210 1 0 0 0 1 0 0 0 1 4070.dat
+1 72 70 -56 -210 1 0 0 0 1 0 0 0 1 4070.dat
+1 320 40 -56 -210 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 14 10 -46 -240 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 14 70 -46 -240 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 71 40 -40 -230 -1 0 0 0 1 0 0 0 -1 2412b.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Дах кузова","en":"The roof of the body"}
-1 71 40 -88 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 15 40 -88 -60 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 15 40 -88 -100 -1 0 0 0 1 0 0 0 -1 3020.dat
-1 71 40 -88 -140 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 !BUDUJEMO-STEP {"uk":"Жовтий дах кузова","en":"The yellow roof of the body"}
+1 14 40 -64 -80 0 0 -1 0 1 0 1 0 0 3035.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Лобове скло і стінка кабіни","en":"The windscreen and the cab wall"}
-1 320 20 -104 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 320 60 -104 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 47 20 -104 -190 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -104 -190 1 0 0 0 1 0 0 0 1 3039.dat
+1 320 20 -80 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 60 -80 -170 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 47 20 -80 -190 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -80 -190 1 0 0 0 1 0 0 0 1 3039.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Червоний дах і мигалки","en":"The red roof and the flashing lights"}
-1 4 20 -112 -180 1 0 0 0 1 0 0 0 1 3022.dat
-1 4 60 -112 -180 1 0 0 0 1 0 0 0 1 3022.dat
-1 36 10 -120 -190 1 0 0 0 1 0 0 0 1 6141.dat
-1 36 70 -120 -190 1 0 0 0 1 0 0 0 1 6141.dat
+1 4 20 -88 -180 1 0 0 0 1 0 0 0 1 3022.dat
+1 4 60 -88 -180 1 0 0 0 1 0 0 0 1 3022.dat
+1 36 10 -96 -190 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 70 -96 -190 1 0 0 0 1 0 0 0 1 6141.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Поворотний круг для драбини","en":"The turntable for the ladder"}
-0 !BUDUJEMO-P {"t":"ttb","c":"red","x":1,"y":11,"z":2,"r":0,"n":"base","lines":1}
-1 4 40 -96 -60 1 0 0 0 1 0 0 0 1 3680.dat
-0 !BUDUJEMO-P {"t":"ttt","c":"lightGrey","x":1,"y":11,"z":2,"r":0,"g":"turn","n":"top","lines":1}
-1 71 40 -96 -60 1 0 0 0 1 0 0 0 1 3679.dat
-0 !BUDUJEMO-P {"t":"b2x2","c":"darkRed","x":1,"y":12,"z":2,"r":0,"g":"turn","lines":1}
-1 320 40 -120 -60 1 0 0 0 1 0 0 0 1 3003.dat
-0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":1,"y":15,"z":3,"r":0,"g":"turn","n":"ladderclip","lines":1}
-1 14 30 -128 -70 1 0 0 0 1 0 0 0 1 61252.dat
-0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":1,"y":15,"z":2,"r":1,"g":"turn","lines":1}
-1 4 40 -128 -50 -1 0 0 0 1 0 0 0 -1 3023.dat
+0 !BUDUJEMO-P {"t":"ttb","c":"red","x":1,"y":8,"z":2,"r":0,"n":"base","lines":1}
+1 4 40 -72 -60 1 0 0 0 1 0 0 0 1 3680.dat
+0 !BUDUJEMO-P {"t":"ttt","c":"lightGrey","x":1,"y":8,"z":2,"r":0,"g":"turn","n":"top","lines":1}
+1 71 40 -72 -60 1 0 0 0 1 0 0 0 1 3679.dat
+0 !BUDUJEMO-P {"t":"b2x2","c":"darkRed","x":1,"y":9,"z":2,"r":0,"g":"turn","lines":1}
+1 320 40 -96 -60 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-P {"t":"clip1","c":"yellow","x":1,"y":12,"z":3,"r":0,"g":"turn","n":"ladderclip","lines":1}
+1 14 30 -104 -70 1 0 0 0 1 0 0 0 1 61252.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":1,"y":12,"z":2,"r":1,"g":"turn","lines":1}
+1 4 40 -104 -50 -1 0 0 0 1 0 0 0 -1 3023.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Драбина: ручка клацає в затискач","en":"The ladder: its handle clicks into the clip"}
-0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":15,"z":5,"r":2,"g":"ladder","n":"ladderbar","lines":1}
-1 15 30 -134.194 -118.929 0 0 -1 0.208 0.978 0 0.978 -0.208 0 60478.dat
-0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":2,"y":15,"z":5,"r":0,"g":"ladder","lines":1}
-1 4 50 -134.194 -118.929 0 0 -1 0.208 0.978 0 0.978 -0.208 0 3023.dat
-0 !BUDUJEMO-P {"t":"p2x6","c":"white","x":1,"y":16,"z":5,"r":0,"g":"ladder","lines":1}
-1 15 40 -150.335 -156.391 0 0 -1 0.208 0.978 0 0.978 -0.208 0 3795.dat
-0 !BUDUJEMO-P {"t":"grille","c":"lightGrey","x":1,"y":17,"z":6,"r":1,"g":"ladder","lines":1}
-1 71 40 -151.923 -125.383 -1 0 0 0 0.978 -0.208 0 -0.208 -0.978 2412b.dat
-0 !BUDUJEMO-P {"t":"grille","c":"lightGrey","x":1,"y":17,"z":8,"r":1,"g":"ladder","lines":1}
-1 71 40 -160.24 -164.509 -1 0 0 0 0.978 -0.208 0 -0.208 -0.978 2412b.dat
-0 !BUDUJEMO-P {"t":"grille","c":"lightGrey","x":1,"y":17,"z":10,"r":1,"g":"ladder","lines":1}
-1 71 40 -168.556 -203.635 -1 0 0 0 0.978 -0.208 0 -0.208 -0.978 2412b.dat
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":12,"z":5,"r":2,"g":"ladder","n":"ladderbar","lines":1}
+1 15 30 -110.194 -118.929 0 0 -1 0.208 0.978 0 0.978 -0.208 0 60478.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":2,"y":12,"z":5,"r":0,"g":"ladder","lines":1}
+1 4 50 -110.194 -118.929 0 0 -1 0.208 0.978 0 0.978 -0.208 0 3023.dat
+0 !BUDUJEMO-P {"t":"p2x6","c":"white","x":1,"y":13,"z":5,"r":0,"g":"ladder","lines":1}
+1 15 40 -126.335 -156.391 0 0 -1 0.208 0.978 0 0.978 -0.208 0 3795.dat
+0 !BUDUJEMO-P {"t":"grille","c":"lightGrey","x":1,"y":14,"z":6,"r":1,"g":"ladder","lines":1}
+1 71 40 -127.923 -125.383 -1 0 0 0 0.978 -0.208 0 -0.208 -0.978 2412b.dat
+0 !BUDUJEMO-P {"t":"grille","c":"lightGrey","x":1,"y":14,"z":8,"r":1,"g":"ladder","lines":1}
+1 71 40 -136.24 -164.509 -1 0 0 0 0.978 -0.208 0 -0.208 -0.978 2412b.dat
+0 !BUDUJEMO-P {"t":"grille","c":"lightGrey","x":1,"y":14,"z":10,"r":1,"g":"ladder","lines":1}
+1 71 40 -144.556 -203.635 -1 0 0 0 0.978 -0.208 0 -0.208 -0.978 2412b.dat
 0 STEP
 0 FILE bulldozer.ldr
 0 Bulldozer (LEGO Classic 10696)
@@ -1961,26 +1961,24 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":0,"g":"blade","host":"bladeclip","hc":"clip","child":"bladebar","cc":"bar","min":-30,"max":0,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Дві гусениці","en":"Two tracks"}
-1 72 20 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
-1 0 10 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
-1 72 10 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 0 30 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
-1 72 30 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 72 100 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
-1 0 90 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
-1 72 90 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 0 110 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
-1 72 110 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Велика пластина з’єднує гусениці","en":"A big plate joins the tracks"}
+0 !BUDUJEMO-STEP {"uk":"Велика пластина і жовтий корпус","en":"The big plate and the yellow body"}
 1 72 60 -32 -80 0 0 -1 0 1 0 1 0 0 3036.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Жовтий корпус","en":"The yellow body"}
 1 14 30 -56 -60 0 0 -1 0 1 0 1 0 0 3009.dat
 1 14 90 -56 -60 0 0 -1 0 1 0 1 0 0 3009.dat
 1 25 60 -56 -30 0 0 -1 0 1 0 1 0 0 3002.dat
 1 191 60 -56 -100 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві гусениці чіпляй знизу","en":"Click the two tracks on from below"}
+1 72 20 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 72 100 -24 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+1 0 10 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 10 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 0 30 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 30 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 0 90 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 90 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 0 110 -24 -130 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 110 -24 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Фари і затискач для відвала","en":"Headlights, and a clip for the blade"}
 1 72 30 -56 -130 1 0 0 0 1 0 0 0 1 4070.dat
@@ -2048,11 +2046,9 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":41,"g":"slide","host":"slideclip","hc":"clip","child":"slidebar","cc":"bar","min":10,"max":41,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Зелена галявина","en":"A green lawn"}
+0 !BUDUJEMO-STEP {"uk":"Дві зелені пластини, а сині цеглинки їх з’єднують","en":"Two green plates, and blue bricks that join them"}
 1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
 1 10 40 -8 -120 1 0 0 0 1 0 0 0 1 3031.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Перший поверх вежі","en":"The first floor of the tower"}
 1 1 20 -32 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 1 1 60 -32 -60 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP

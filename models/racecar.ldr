@@ -4,16 +4,16 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Гоночна машина","en":"Race Car"},"emoji":"🏎️","blurb":{"uk":"Низька, червона і дуже швидка","en":"Low, red and very fast"},"level":1}
 
-0 !BUDUJEMO-STEP {"uk":"Осі для коліс і біле переднє крило","en":"Plates with wheel pins and the white front wing"}
+0 !BUDUJEMO-STEP {"uk":"Біле переднє крило і довгий червоний кузов","en":"The white front wing and the long red body"}
+1 15 20 -8 -200 -1 0 0 0 1 0 0 0 -1 3795.dat
+1 4 20 -32 -120 0 0 -1 0 1 0 1 0 0 3007.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві осі чіпляй знизу","en":"Click the two wheel plates on from below"}
 1 0 20 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
 1 0 20 -8 -140 1 0 0 0 1 0 0 0 1 4600.dat
-1 15 20 -8 -200 -1 0 0 0 1 0 0 0 -1 3795.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Довгий червоний кузов з’єднує все","en":"The long red body joins it all"}
-1 4 20 -32 -120 0 0 -1 0 1 0 1 0 0 3007.dat
+0 !BUDUJEMO-STEP {"uk":"Чотири широкі колеса і цеглинка ззаду","en":"Four wide wheels, and a brick at the back"}
 1 320 20 -32 -20 1 0 0 0 1 0 0 0 1 3003.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири широкі колеса","en":"Four wide wheels"}
 1 71 -20 -3 -40 0 0 -1 0 1 0 1 0 0 6014b.dat
 1 0 -20 -3 -40 0 0 -1 0 1 0 1 0 0 87697.dat
 1 71 60 -3 -40 0 0 1 0 1 0 -1 0 0 6014b.dat

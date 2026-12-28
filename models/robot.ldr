@@ -6,19 +6,17 @@
 
 0 !BUDUJEMO-JOINTS [{"angle":0,"g":"head","host":"neck","hc":"turn","child":"necktop","cc":"turn","min":-60,"max":60,"kind":"turn"}]
 
-0 !BUDUJEMO-STEP {"uk":"Дві великі ступні","en":"Two big feet"}
-1 14 20 -8 -30 0 0 -1 0 1 0 1 0 0 3021.dat
-1 14 100 -8 -30 0 0 -1 0 1 0 1 0 0 3021.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Ноги","en":"Legs"}
-1 4 20 -32 -20 1 0 0 0 1 0 0 0 1 6143.dat
-1 4 100 -32 -20 1 0 0 0 1 0 0 0 1 6143.dat
+0 !BUDUJEMO-STEP {"uk":"Довгі пластини з’єднують верх обох ніг","en":"Long plates join the tops of both legs"}
 1 71 20 -56 -20 1 0 0 0 1 0 0 0 1 3003.dat
 1 71 100 -56 -20 1 0 0 0 1 0 0 0 1 3003.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Довгі пластини з’єднують ноги","en":"Long plates join the legs"}
 1 322 60 -64 -10 -1 0 0 0 1 0 0 0 -1 3666.dat
 1 322 60 -64 -30 -1 0 0 0 1 0 0 0 -1 3666.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ноги і ступні чіпляй знизу","en":"Click the legs and the feet on from below"}
+1 4 20 -32 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 4 100 -32 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 20 -8 -30 0 0 -1 0 1 0 1 0 0 3021.dat
+1 14 100 -8 -30 0 0 -1 0 1 0 1 0 0 3021.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Тулуб","en":"The body"}
 1 322 60 -88 -10 -1 0 0 0 1 0 0 0 -1 3009.dat
