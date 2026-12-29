@@ -4,15 +4,15 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Літачок","en":"Aeroplane"},"emoji":"✈️","blurb":{"uk":"Широкі крила і пропелер, який крутиться","en":"Big wings and a propeller that spins"},"level":1,"play":[{"g":"prop","spin":900}]}
 
-0 !BUDUJEMO-JOINTS [{"angle":0,"g":"face","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
+0 !BUDUJEMO-JOINTS [{"angle":20,"g":"prop","host":"axle","hc":"pin","child":"prop","cc":"hub","kind":"turn"}]
 
-0 !BUDUJEMO-STEP {"uk":"Довгий червоний тулуб, дві ніжки ззаду і пластина для коліс","en":"The long red body, two legs at the back and the wheel plate"}
-1 0 10 -8 -10 1 0 0 0 1 0 0 0 1 6141.dat
-1 0 30 -8 -10 1 0 0 0 1 0 0 0 1 6141.dat
-1 0 10 -32 -10 1 0 0 0 1 0 0 0 1 3062b.dat
-1 0 30 -32 -10 1 0 0 0 1 0 0 0 1 3062b.dat
-1 0 20 -32 -120 1 0 0 0 1 0 0 0 1 4600.dat
+0 !BUDUJEMO-STEP {"uk":"Довгий червоний тулуб, а під ним дві ніжки ззаду і пластина для коліс","en":"The long red body; under it two legs at the back and the wheel plate"}
 1 4 20 -56 -80 0 0 -1 0 1 0 1 0 0 3007.dat
+1 0 10 -32 -10 1 0 0 0 1 0 0 0 1 3062b.dat
+1 0 10 -8 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 0 30 -32 -10 1 0 0 0 1 0 0 0 1 3062b.dat
+1 0 30 -8 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 0 20 -32 -120 1 0 0 0 1 0 0 0 1 4600.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Два широкі колеса","en":"Two wide wheels"}
 1 71 -20 -27 -120 0 0 -1 0 1 0 1 0 0 6014b.dat
@@ -28,27 +28,24 @@
 1 4 70 -72 -100 0 0 -1 0 1 0 1 0 0 2431.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Мотор і хвіст","en":"The engine and the tail"}
-1 4 20 -88 -120 0 0 -1 0 1 0 1 0 0 3001.dat
 1 320 20 -88 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 20 -88 -100 1 0 0 0 1 0 0 0 1 3003.dat
 1 4 20 -88 -40 0 0 -1 0 1 0 1 0 0 6215.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ніс — бежева цеглинка зі штирем. Штир дивиться вперед","en":"The nose is a tan brick with a pin. The pin points forward"}
+0 !BUDUJEMO-P {"t":"pin22","c":"tan","x":0,"y":8,"z":6,"r":3,"n":"axle","lines":1}
+1 19 20 -88 -140 0 0 1 0 1 0 -1 0 0 6232.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Кабіна зі скла","en":"The glass cockpit"}
 1 47 20 -112 -110 1 0 0 0 1 0 0 0 1 3039.dat
 1 47 20 -112 -90 -1 0 0 0 1 0 0 0 -1 3039.dat
+1 4 20 -88 -150 1 0 0 0 1 0 0 0 1 85984.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Хвостові крильця","en":"Tail wings"}
 1 15 20 -96 -40 -1 0 0 0 1 0 0 0 -1 3795.dat
 1 15 20 -120 -30 1 0 0 0 1 0 0 0 1 3039.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чорний кутик на носі: його шипи дивляться вперед","en":"A black bracket on the nose: its studs point forward"}
-0 !BUDUJEMO-P {"t":"brk","c":"black","x":0,"y":11,"z":7,"r":0,"n":"bracket","lines":1}
-1 0 20 -96 -150 1 0 0 0 1 0 0 0 1 44728.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пластинка з одним шипом посередині","en":"A plate with one stud in the middle"}
-0 !BUDUJEMO-P {"t":"j22","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"face","n":"jumper","lines":1}
-1 1 20 -76 -176 1 0 0 0 0 -1 0 1 0 87580.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пропелер на один шип — і він крутиться!","en":"The propeller goes on that one stud — and it spins!"}
+0 !BUDUJEMO-STEP {"uk":"Натисни пропелер на штир, доки не клацне. Він крутиться і не злітає!","en":"Press the propeller onto the pin until it clicks. It spins and stays on!"}
 0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
-1 0 20 -76 -200 0.94 0 -0.342 -0.342 0 -0.94 0 1 0 2479.dat
+1 0 20 -78 -184 -0.94 0 0.342 0.342 0 0.94 0 1 0 2479.dat
 0 STEP

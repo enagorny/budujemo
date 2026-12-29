@@ -4,7 +4,7 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Біплан «Кукурудзник»","en":"Biplane"},"emoji":"🛩️","blurb":{"uk":"Синьо-жовтий, як прапор України. Пропелер крутиться, колеса котяться","en":"Blue and yellow, like the flag of Ukraine. The propeller spins and the wheels roll"},"level":4,"play":[{"g":"prop","spin":900}]}
 
-0 !BUDUJEMO-JOINTS [{"angle":0,"g":"engine","host":"mount","hc":{"side":[0,5]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"engine","host":"mount","hc":{"side":[0,5]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"axle","hc":"pin","child":"prop","cc":"hub","kind":"turn"}]
 
 0 !BUDUJEMO-STEP {"uk":"Сірий живіт: синя цеглинка тримає дві довгі","en":"The grey belly: a blue brick holds two long ones"}
 1 71 20 -32 20 0 0 -1 0 1 0 1 0 0 3007.dat
@@ -13,9 +13,9 @@
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Синій ніс","en":"The blue nose"}
 1 1 10 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 30 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 50 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
 1 1 70 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
+1 272 30 -56 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 272 50 -56 -60 0 0 -1 0 1 0 1 0 0 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Чіпляй знизу. Шипи жовтої цеглинки дивляться вперед: там буде мотор","en":"Click these on from below. The studs of the yellow brick point forward: the engine goes there"}
 1 71 20 -32 -80 1 0 0 0 1 0 0 0 1 3003.dat
@@ -23,11 +23,21 @@
 0 !BUDUJEMO-P {"t":"b1x4s","c":"yellow","x":0,"y":1,"z":5,"r":3,"n":"mount","lines":1}
 1 14 40 -32 -110 1 0 0 0 1 0 0 0 1 30414.dat
 0 STEP
+0 !BUDUJEMO-STEP {"uk":"Мотор — бежева цеглинка зі штирем на червоній пластині. Штир дивиться вперед","en":"The engine is a tan brick with a pin on a red plate. The pin points forward"}
+1 4 40 -40 -100 1 0 0 0 1 0 0 0 1 3022.dat
+0 !BUDUJEMO-P {"t":"pin22","c":"tan","x":1,"y":5,"z":4,"r":3,"n":"axle","lines":1}
+1 19 40 -64 -100 0 0 1 0 1 0 -1 0 0 6232.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Жовті смужки по боках","en":"Yellow stripes along the sides"}
+1 4 40 -64 -60 1 0 0 0 1 0 0 0 1 3022.dat
+1 14 10 -64 -80 0 0 -1 0 1 0 1 0 0 3710.dat
+1 14 70 -64 -80 0 0 -1 0 1 0 1 0 0 3710.dat
+0 STEP
 0 !BUDUJEMO-STEP {"uk":"Нижні крила — теж знизу","en":"The lower wings — from below too"}
 1 272 -20 -8 0 -1 0 0 0 1 0 0 0 -1 3032.dat
 1 272 100 -8 0 -1 0 0 0 1 0 0 0 -1 3032.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Великі колеса спереду, малі ззаду","en":"Big wheels at the front, small ones at the back"}
+0 !BUDUJEMO-STEP {"uk":"Великі колеса спереду, малі ззаду — чіпляй знизу","en":"Big wheels at the front, small ones at the back — from below"}
 1 71 40 -8 -70 -1 0 0 0 1 0 0 0 -1 3710.dat
 1 0 40 0 -70 1 0 0 0 1 0 0 0 1 2926.dat
 1 71 40 -8 80 0 0 -1 0 1 0 1 0 0 3020.dat
@@ -47,9 +57,9 @@
 1 0 70 -80 20 0 0 -1 0 1 0 1 0 0 60032.dat
 1 0 10 -80 -20 0 0 1 0 1 0 -1 0 0 60032.dat
 1 0 70 -80 -20 0 0 -1 0 1 0 1 0 0 60032.dat
-1 47 20 -80 -50 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -80 -50 1 0 0 0 1 0 0 0 1 3039.dat
-1 1 40 -56 -100 -1 0 0 0 1 0 0 0 -1 88930.dat
+1 47 20 -88 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -88 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 1 40 -64 -100 -1 0 0 0 1 0 0 0 -1 88930.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Хвіст звужується","en":"The tail gets thinner"}
 1 1 40 -80 60 -1 0 0 0 1 0 0 0 -1 3001.dat
@@ -82,17 +92,11 @@
 1 272 -40 -96 0 -1 0 0 0 1 0 0 0 -1 87079.dat
 1 272 120 -96 0 -1 0 0 0 1 0 0 0 -1 87079.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Мотор: чорна пластина клацає на бічні шипи","en":"The engine: the black plate clicks onto the side studs"}
-0 !BUDUJEMO-P {"t":"p2x4","c":"black","x":0,"y":0,"z":-1,"r":1,"g":"engine","lines":1}
-1 0 40 -32 -128 -1 0 0 0 0 1 0 1 0 3020.dat
-0 !BUDUJEMO-P {"t":"frame","c":"yellow","x":0,"y":1,"z":-2,"r":0,"g":"engine","lines":1}
-1 14 40 -32 -136 1 0 0 0 0 -1 0 1 0 64799.dat
-0 !BUDUJEMO-P {"t":"rgril","c":"black","x":1,"y":1,"z":-1,"r":0,"g":"engine","lines":1}
-1 0 40 -32 -152 1 0 0 0 0 -1 0 1 0 92947.dat
-0 !BUDUJEMO-P {"t":"j22","c":"blue","x":1,"y":4,"z":-1,"r":0,"g":"engine","n":"jumper","lines":1}
-1 1 40 -32 -160 1 0 0 0 0 -1 0 1 0 87580.dat
+0 !BUDUJEMO-STEP {"uk":"Жовте кільце мотора клацає на бічні шипи. Штир лишається посередині","en":"The yellow engine ring clicks onto the side studs. The pin stays in the middle"}
+0 !BUDUJEMO-P {"t":"frame","c":"yellow","x":0,"y":0,"z":-3,"r":0,"g":"engine","lines":1}
+1 14 40 -52 -128 1 0 0 0 0 -1 0 1 0 64799.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пропелер на один шип — і він крутиться!","en":"The propeller goes on that one stud — and it spins!"}
+0 !BUDUJEMO-STEP {"uk":"Натисни пропелер на штир, доки не клацне. Він крутиться і не злітає!","en":"Press the propeller onto the pin until it clicks. It spins and stays on!"}
 0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
-1 0 40 -32 -184 0.94 0 -0.342 -0.342 0 -0.94 0 1 0 2479.dat
+1 0 40 -54 -144 -0.94 0 0.342 0.342 0 0.94 0 1 0 2479.dat
 0 STEP

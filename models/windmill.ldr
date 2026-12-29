@@ -4,7 +4,7 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Вітряк","en":"Windmill"},"emoji":"🌬️","blurb":{"uk":"Висока вежа з дверима і великі крила, що крутяться","en":"A tall tower with a door and big turning sails"},"level":3,"play":[{"g":"prop","spin":300}]}
 
-0 !BUDUJEMO-JOINTS [{"angle":0,"g":"face","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":12,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
+0 !BUDUJEMO-JOINTS [{"angle":12,"g":"prop","host":"axle","hc":"pin","child":"prop","cc":"hub","kind":"turn"}]
 
 0 !BUDUJEMO-STEP {"uk":"Галявина з двох пластин. Стіни тримають їх разом; спереду лиши місце для дверей","en":"A meadow of two plates. The walls hold them together; leave a gap at the front for the door"}
 1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
@@ -37,16 +37,17 @@
 1 322 40 -104 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
 1 322 40 -104 -90 -1 0 0 0 1 0 0 0 -1 3010.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Білий поверх — цеглинки поклади поперек","en":"A white layer — lay the bricks the other way"}
-1 15 20 -128 -60 0 0 -1 0 1 0 1 0 0 3001.dat
-1 15 60 -128 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Білий поверх. Спереду — бежева цеглинка зі штирем: штир дивиться вперед","en":"A white layer. At the front goes the tan brick with a pin: the pin points forward"}
+1 15 40 -128 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 10 -128 -80 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -128 -80 0 0 -1 0 1 0 1 0 0 3004.dat
+0 !BUDUJEMO-P {"t":"pin22","c":"tan","x":1,"y":13,"z":3,"r":3,"n":"axle","lines":1}
+1 19 40 -128 -80 0 0 1 0 1 0 -1 0 0 6232.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чорний кутик: його шипи дивляться вперед","en":"A black bracket: its studs point forward"}
-0 !BUDUJEMO-P {"t":"brk","c":"black","x":1,"y":16,"z":4,"r":0,"n":"bracket","lines":1}
-1 0 40 -136 -90 1 0 0 0 1 0 0 0 1 44728.dat
+0 !BUDUJEMO-STEP {"uk":"Пластини під дах","en":"Plates under the roof"}
 1 320 10 -136 -60 0 0 -1 0 1 0 1 0 0 3710.dat
 1 320 70 -136 -60 0 0 -1 0 1 0 1 0 0 3710.dat
-1 14 40 -136 -50 0 0 -1 0 1 0 1 0 0 3021.dat
+1 15 40 -136 -60 0 0 -1 0 1 0 1 0 0 3020.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Теплий помаранчевий дах","en":"The warm orange roof"}
 1 25 30 -160 -40 0 0 1 0 1 0 -1 0 0 3039.dat
@@ -57,23 +58,19 @@
 1 484 50 -160 -90 0 0 -1 0 1 0 1 0 0 3040b.dat
 1 25 40 -168 -60 0 0 -1 0 1 0 1 0 0 3020.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пластинка з одним шипом посередині","en":"A plate with one stud in the middle"}
-0 !BUDUJEMO-P {"t":"j22","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"face","n":"jumper","lines":1}
-1 1 40 -116 -116 1 0 0 0 0 -1 0 1 0 87580.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пропелер на один шип","en":"The propeller goes on the single stud"}
+0 !BUDUJEMO-STEP {"uk":"Натисни пропелер на штир, доки не клацне. Він крутиться і не злітає!","en":"Press the propeller onto the pin until it clicks. It spins and stays on!"}
 0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
-1 0 40 -116 -140 0.978 0 -0.208 -0.208 0 -0.978 0 1 0 2479.dat
+1 0 40 -118 -124 -0.978 0 0.208 0.208 0 0.978 0 1 0 2479.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Великі крила вітряка","en":"The big sails"}
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":2,"y":3,"z":-2,"r":0,"g":"prop","lines":1}
-1 484 29.604 -164.907 -148 -0.208 0 -0.978 -0.978 0 0.208 0 1 0 3710.dat
+1 484 50.396 -69.093 -132 0.208 0 0.978 0.978 0 -0.208 0 1 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":3,"y":3,"z":2,"r":1,"g":"prop","lines":1}
-1 484 88.907 -126.396 -148 -0.978 0 0.208 0.208 0 0.978 0 1 0 3710.dat
+1 484 -8.907 -107.604 -132 0.978 0 -0.208 -0.208 0 -0.978 0 1 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":2,"y":3,"z":3,"r":0,"g":"prop","lines":1}
-1 484 50.396 -67.093 -148 -0.208 0 -0.978 -0.978 0 0.208 0 1 0 3710.dat
+1 484 29.604 -166.907 -132 0.208 0 0.978 0.978 0 -0.208 0 1 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-2,"y":3,"z":2,"r":1,"g":"prop","lines":1}
-1 484 -8.907 -105.604 -148 -0.978 0 0.208 0.208 0 0.978 0 1 0 3710.dat
+1 484 88.907 -128.396 -132 0.978 0 -0.208 -0.208 0 -0.978 0 1 0 3710.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Доріжка і квіти","en":"A path and flowers"}
 1 14 30 -16 -120 0 0 -1 0 1 0 1 0 0 3069b.dat

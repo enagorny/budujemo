@@ -225,15 +225,15 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Літачок","en":"Aeroplane"},"emoji":"✈️","blurb":{"uk":"Широкі крила і пропелер, який крутиться","en":"Big wings and a propeller that spins"},"level":1,"play":[{"g":"prop","spin":900}]}
 
-0 !BUDUJEMO-JOINTS [{"angle":0,"g":"face","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
+0 !BUDUJEMO-JOINTS [{"angle":20,"g":"prop","host":"axle","hc":"pin","child":"prop","cc":"hub","kind":"turn"}]
 
-0 !BUDUJEMO-STEP {"uk":"Довгий червоний тулуб, дві ніжки ззаду і пластина для коліс","en":"The long red body, two legs at the back and the wheel plate"}
-1 0 10 -8 -10 1 0 0 0 1 0 0 0 1 6141.dat
-1 0 30 -8 -10 1 0 0 0 1 0 0 0 1 6141.dat
-1 0 10 -32 -10 1 0 0 0 1 0 0 0 1 3062b.dat
-1 0 30 -32 -10 1 0 0 0 1 0 0 0 1 3062b.dat
-1 0 20 -32 -120 1 0 0 0 1 0 0 0 1 4600.dat
+0 !BUDUJEMO-STEP {"uk":"Довгий червоний тулуб, а під ним дві ніжки ззаду і пластина для коліс","en":"The long red body; under it two legs at the back and the wheel plate"}
 1 4 20 -56 -80 0 0 -1 0 1 0 1 0 0 3007.dat
+1 0 10 -32 -10 1 0 0 0 1 0 0 0 1 3062b.dat
+1 0 10 -8 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 0 30 -32 -10 1 0 0 0 1 0 0 0 1 3062b.dat
+1 0 30 -8 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 0 20 -32 -120 1 0 0 0 1 0 0 0 1 4600.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Два широкі колеса","en":"Two wide wheels"}
 1 71 -20 -27 -120 0 0 -1 0 1 0 1 0 0 6014b.dat
@@ -249,29 +249,26 @@
 1 4 70 -72 -100 0 0 -1 0 1 0 1 0 0 2431.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Мотор і хвіст","en":"The engine and the tail"}
-1 4 20 -88 -120 0 0 -1 0 1 0 1 0 0 3001.dat
 1 320 20 -88 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 20 -88 -100 1 0 0 0 1 0 0 0 1 3003.dat
 1 4 20 -88 -40 0 0 -1 0 1 0 1 0 0 6215.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ніс — бежева цеглинка зі штирем. Штир дивиться вперед","en":"The nose is a tan brick with a pin. The pin points forward"}
+0 !BUDUJEMO-P {"t":"pin22","c":"tan","x":0,"y":8,"z":6,"r":3,"n":"axle","lines":1}
+1 19 20 -88 -140 0 0 1 0 1 0 -1 0 0 6232.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Кабіна зі скла","en":"The glass cockpit"}
 1 47 20 -112 -110 1 0 0 0 1 0 0 0 1 3039.dat
 1 47 20 -112 -90 -1 0 0 0 1 0 0 0 -1 3039.dat
+1 4 20 -88 -150 1 0 0 0 1 0 0 0 1 85984.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Хвостові крильця","en":"Tail wings"}
 1 15 20 -96 -40 -1 0 0 0 1 0 0 0 -1 3795.dat
 1 15 20 -120 -30 1 0 0 0 1 0 0 0 1 3039.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чорний кутик на носі: його шипи дивляться вперед","en":"A black bracket on the nose: its studs point forward"}
-0 !BUDUJEMO-P {"t":"brk","c":"black","x":0,"y":11,"z":7,"r":0,"n":"bracket","lines":1}
-1 0 20 -96 -150 1 0 0 0 1 0 0 0 1 44728.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пластинка з одним шипом посередині","en":"A plate with one stud in the middle"}
-0 !BUDUJEMO-P {"t":"j22","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"face","n":"jumper","lines":1}
-1 1 20 -76 -176 1 0 0 0 0 -1 0 1 0 87580.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пропелер на один шип — і він крутиться!","en":"The propeller goes on that one stud — and it spins!"}
+0 !BUDUJEMO-STEP {"uk":"Натисни пропелер на штир, доки не клацне. Він крутиться і не злітає!","en":"Press the propeller onto the pin until it clicks. It spins and stays on!"}
 0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
-1 0 20 -76 -200 0.94 0 -0.342 -0.342 0 -0.94 0 1 0 2479.dat
+1 0 20 -78 -184 -0.94 0 0.342 0.342 0 0.94 0 1 0 2479.dat
 0 STEP
 0 FILE racecar.ldr
 0 Race Car (LEGO Classic 10696)
@@ -674,56 +671,75 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Гелікоптер","en":"Helicopter"},"emoji":"🚁","blurb":{"uk":"Великий гвинт крутиться — покрути пальцем!","en":"The big rotor spins — give it a twirl!"},"level":2,"play":[{"g":"rotor","spin":900}]}
 
-0 !BUDUJEMO-JOINTS [{"angle":25,"g":"rotor","host":"mast","hc":"stud","child":"rotor","cc":"hub","kind":"turn"}]
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"mast","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":25,"g":"rotor","host":"axle","hc":"pin","child":"prop","cc":"hub","kind":"turn"}]
 
 0 !BUDUJEMO-STEP {"uk":"Дві полозки і дві арки","en":"Two skids and two arches"}
-1 71 10 -8 -60 0 0 -1 0 1 0 1 0 0 3710.dat
-1 71 70 -8 -60 0 0 -1 0 1 0 1 0 0 3710.dat
-1 308 40 -32 -30 1 0 0 0 1 0 0 0 1 3659.dat
-1 308 40 -32 -90 1 0 0 0 1 0 0 0 1 3659.dat
+1 71 10 -8 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+1 308 40 -32 -10 1 0 0 0 1 0 0 0 1 3659.dat
+1 71 70 -8 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+1 308 40 -32 -70 1 0 0 0 1 0 0 0 1 3659.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Підлога і червоний низ","en":"The floor and the red lower part"}
 1 272 40 -40 -60 0 0 -1 0 1 0 1 0 0 3032.dat
 1 4 40 -64 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
 1 4 40 -64 -60 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 320 20 -64 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 60 -64 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Велике скло від підлоги до даху","en":"A big window from the floor to the roof"}
-1 47 20 -64 -90 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -64 -90 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 20 -88 -70 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -88 -70 1 0 0 0 1 0 0 0 1 3039.dat
+0 !BUDUJEMO-STEP {"uk":"Велике скло внизу і два жовті сидіння","en":"The big window at the bottom and two yellow seats"}
+1 47 20 -64 -110 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -64 -110 1 0 0 0 1 0 0 0 1 3039.dat
+1 14 30 -72 -60 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 14 50 -72 -60 0 0 -1 0 1 0 1 0 0 3069b.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Білі стінки","en":"The white walls"}
-1 15 40 -88 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
-1 15 20 -88 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 15 60 -88 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-STEP {"uk":"Довга червона цеглинка — це хвіст. Спершу причепи до неї знизу білий скіс","en":"The long red brick is the tail. First click the white slope under it"}
+1 15 40 -64 10 -1 0 0 0 1 0 0 0 -1 3747b.dat
+1 4 40 -88 40 0 0 -1 0 1 0 1 0 0 3007.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Довга червона цеглинка — це дах і хвіст. Спершу причепи до неї знизу білий скіс","en":"The long red brick is the roof and the tail. First click the white slope under it"}
-1 15 40 -88 10 -1 0 0 0 1 0 0 0 -1 3747b.dat
-1 4 40 -112 0 0 0 -1 0 1 0 1 0 0 3007.dat
+0 !BUDUJEMO-STEP {"uk":"Білі стінки, а на них темно-червоні пластини","en":"White walls, with dark red plates on top"}
+1 15 10 -88 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 10 -88 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -88 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -88 -60 0 0 -1 0 1 0 1 0 0 3004.dat
 1 320 10 -96 -40 0 0 -1 0 1 0 1 0 0 3710.dat
 1 320 70 -96 -40 0 0 -1 0 1 0 1 0 0 3710.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Кіль і хвостове крильце","en":"The tail fin and the little tail wing"}
-1 4 30 -136 70 1 0 0 0 1 0 0 0 1 3040b.dat
-1 4 50 -136 70 1 0 0 0 1 0 0 0 1 3040b.dat
-1 4 40 -120 30 -1 0 0 0 1 0 0 0 -1 2431.dat
-0 !BUDUJEMO-P {"t":"j12","c":"orange","x":1,"y":14,"z":1,"r":0,"n":"mast","lines":1}
-1 25 40 -120 -30 1 0 0 0 1 0 0 0 1 15573.dat
+0 !BUDUJEMO-STEP {"uk":"Дві червоні пластини, а на них чорний кутик: його шипи дивляться вперед","en":"Two red plates, and a black bracket on them: its studs point forward"}
+1 4 40 -96 -20 1 0 0 0 1 0 0 0 1 3022.dat
+1 4 40 -104 -20 1 0 0 0 1 0 0 0 1 3022.dat
+0 !BUDUJEMO-P {"t":"brk","c":"black","x":1,"y":13,"z":1,"r":0,"n":"bracket","lines":1}
+1 0 40 -112 -30 1 0 0 0 1 0 0 0 1 44728.dat
+1 4 40 -112 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 4 30 -120 -20 0 0 -1 0 1 0 1 0 0 2412b.dat
+1 4 50 -120 -20 0 0 -1 0 1 0 1 0 0 2412b.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пропелер на один шип — і він крутиться!","en":"The propeller goes on a single stud — and it spins!"}
-0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"rotor","n":"rotor","lines":1}
-1 0 40 -144 -30 0.906 0 -0.423 0 1 0 0.423 0 0.906 2479.dat
+0 !BUDUJEMO-STEP {"uk":"Бежева цеглинка зі штирем клацає на кутик і стоїть на сидіннях. Штир дивиться вгору","en":"The tan brick with a pin clicks onto the bracket and stands on the seats. The pin points up"}
+0 !BUDUJEMO-P {"t":"pin22","c":"tan","x":0,"y":0,"z":0,"r":1,"g":"mast","n":"axle","lines":1}
+1 19 40 -92 -72 0 0 -1 -1 0 0 0 1 0 6232.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Верхнє скло і гладенька плитка","en":"The upper window and a smooth tile"}
+1 47 20 -88 -90 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -88 -90 1 0 0 0 1 0 0 0 1 3039.dat
+1 4 40 -96 -90 -1 0 0 0 1 0 0 0 -1 2431.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кіль і хвостове крильце","en":"The tail fin and the little tail wing"}
+1 4 30 -112 110 1 0 0 0 1 0 0 0 1 3040b.dat
+1 4 50 -112 110 1 0 0 0 1 0 0 0 1 3040b.dat
+1 4 40 -96 70 -1 0 0 0 1 0 0 0 -1 2431.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Натисни гвинт на штир, доки не клацне. Він крутиться і не злітає!","en":"Press the rotor onto the pin until it clicks. It spins and stays on!"}
+0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"rotor","n":"prop","lines":1}
+1 0 40 -136 -62 0.906 0 -0.423 0 1 0 0.423 0 0.906 2479.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Довгі лопаті","en":"Long blades"}
 0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":2,"y":3,"z":-2,"r":0,"g":"rotor","lines":1}
-1 14 18.869 -152 15.315 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3710.dat
+1 14 18.869 -144 -16.685 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":3,"y":3,"z":2,"r":1,"g":"rotor","lines":1}
-1 484 85.315 -152 -8.869 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3710.dat
+1 484 85.315 -144 -40.869 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":2,"y":3,"z":3,"r":0,"g":"rotor","lines":1}
-1 14 61.131 -152 -75.315 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3710.dat
+1 14 61.131 -144 -107.315 -0.423 0 -0.906 0 1 0 0.906 0 -0.423 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-2,"y":3,"z":2,"r":1,"g":"rotor","lines":1}
-1 484 -5.315 -152 -51.131 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3710.dat
+1 484 -5.315 -144 -83.131 -0.906 0 0.423 0 1 0 -0.423 0 -0.906 3710.dat
 0 STEP
 0 FILE elephant.ldr
 0 Elephant (LEGO Classic 10696)
@@ -983,19 +999,13 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Підводний човен","en":"Submarine"},"emoji":"⚓","blurb":{"uk":"Ілюмінатори, перископ і гвинт, що крутиться","en":"Portholes, a periscope and a propeller that spins"},"level":2,"play":[{"g":"prop","spin":500}]}
 
-0 !BUDUJEMO-JOINTS [{"angle":0,"g":"face","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
+0 !BUDUJEMO-JOINTS [{"angle":20,"g":"prop","host":"axle","hc":"pin","child":"prop","cc":"hub","kind":"turn"}]
 
-0 !BUDUJEMO-STEP {"uk":"Темний кіль, а на ньому синє дно","en":"The dark keel with the blue bottom on it"}
+0 !BUDUJEMO-STEP {"uk":"Темний кіль, синє дно і темна середина","en":"The dark keel, the blue bottom and a dark middle"}
 1 72 40 -24 -100 0 0 -1 0 1 0 1 0 0 3001.dat
 1 1 20 -48 -100 0 0 -1 0 1 0 1 0 0 3001.dat
 1 1 60 -48 -100 0 0 -1 0 1 0 1 0 0 3001.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Причепи чотири скоси знизу до довгої цеглинки, а тоді постав її на дно","en":"Click the four slopes under the long brick, then put it on the bottom"}
-1 1 20 -48 -150 1 0 0 0 1 0 0 0 1 3660a.dat
-1 1 60 -48 -150 1 0 0 0 1 0 0 0 1 3660a.dat
-1 1 30 -48 -50 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 1 50 -48 -50 -1 0 0 0 1 0 0 0 -1 3665a.dat
-1 71 40 -72 -100 0 0 -1 0 1 0 1 0 0 3007.dat
+1 72 40 -72 -100 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Жовті боки з круглими ілюмінаторами","en":"Yellow sides with round portholes"}
 1 14 10 -72 -100 0 0 1 0 1 0 -1 0 0 30414.dat
@@ -1005,19 +1015,27 @@
 1 15 -20 -62 -130 0 2.5 0 0 0 0.4 1 0 0 6141.dat
 1 15 100 -62 -130 0 -2.5 0 0 0 0.4 -1 0 0 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Дві фари спереду","en":"Two lamps at the front"}
+0 !BUDUJEMO-STEP {"uk":"Велика жовта палуба","en":"A big yellow deck"}
+1 14 40 -80 -100 0 0 -1 0 1 0 1 0 0 3035.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Корма — чіпляй знизу. Штир бежевої цеглинки дивиться назад","en":"The stern — from below. The pin of the tan brick points backwards"}
+0 !BUDUJEMO-P {"t":"pin22","c":"tan","x":1,"y":6,"z":1,"r":1,"n":"axle","lines":1}
+1 19 40 -72 -40 0 0 -1 0 1 0 1 0 0 6232.dat
+1 1 30 -48 -50 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 1 50 -48 -50 -1 0 0 0 1 0 0 0 -1 3665a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ніс човна — теж знизу","en":"The bow — from below too"}
+1 71 40 -72 -160 1 0 0 0 1 0 0 0 1 3003.dat
 1 1 10 -72 -150 1 0 0 0 1 0 0 0 1 3005.dat
-1 1 70 -72 -150 1 0 0 0 1 0 0 0 1 3005.dat
 1 72 10 -72 -170 1 0 0 0 1 0 0 0 1 4070.dat
+1 1 70 -72 -150 1 0 0 0 1 0 0 0 1 3005.dat
 1 72 70 -72 -170 1 0 0 0 1 0 0 0 1 4070.dat
+1 1 20 -48 -150 1 0 0 0 1 0 0 0 1 3660a.dat
+1 1 60 -48 -150 1 0 0 0 1 0 0 0 1 3660a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві жовті фари","en":"Two yellow lamps"}
 1 14 10 -62 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 1 14 70 -62 -200 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Палуба і кутик ззаду: його шипи дивляться назад","en":"The deck, and a bracket whose studs point backwards"}
-1 272 40 -80 -120 0 0 -1 0 1 0 1 0 0 3032.dat
-1 272 40 -80 -50 -1 0 0 0 1 0 0 0 -1 3710.dat
-0 !BUDUJEMO-P {"t":"brk","c":"black","x":1,"y":9,"z":1,"r":2,"n":"bracket","lines":1}
-1 0 40 -80 -30 -1 0 0 0 1 0 0 0 -1 44728.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Округлий верх","en":"The rounded top"}
 1 1 40 -80 -160 1 0 0 0 1 0 0 0 1 88930.dat
@@ -1034,11 +1052,9 @@
 1 321 30 -200 -110 1 0 0 0 1 0 0 0 1 87087.dat
 1 47 30 -190 -140 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пластинка з одним шипом і гвинт","en":"A plate with one stud, and the propeller"}
-0 !BUDUJEMO-P {"t":"j22","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"face","n":"jumper","lines":1}
-1 1 40 -60 -4 -1 0 0 0 0 -1 0 -1 0 87580.dat
+0 !BUDUJEMO-STEP {"uk":"Натисни гвинт на штир, доки не клацне. Він крутиться і не злітає!","en":"Press the propeller onto the pin until it clicks. It spins and stays on!"}
 0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
-1 0 40 -60 20 -0.94 0 0.342 -0.342 0 -0.94 0 -1 0 2479.dat
+1 0 40 -62 4 0.94 0 -0.342 0.342 0 0.94 0 -1 0 2479.dat
 0 STEP
 0 FILE boat.ldr
 0 Rescue Boat (LEGO Classic 10696)
@@ -1362,7 +1378,7 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Вітряк","en":"Windmill"},"emoji":"🌬️","blurb":{"uk":"Висока вежа з дверима і великі крила, що крутяться","en":"A tall tower with a door and big turning sails"},"level":3,"play":[{"g":"prop","spin":300}]}
 
-0 !BUDUJEMO-JOINTS [{"angle":0,"g":"face","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":12,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
+0 !BUDUJEMO-JOINTS [{"angle":12,"g":"prop","host":"axle","hc":"pin","child":"prop","cc":"hub","kind":"turn"}]
 
 0 !BUDUJEMO-STEP {"uk":"Галявина з двох пластин. Стіни тримають їх разом; спереду лиши місце для дверей","en":"A meadow of two plates. The walls hold them together; leave a gap at the front for the door"}
 1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
@@ -1395,16 +1411,17 @@
 1 322 40 -104 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
 1 322 40 -104 -90 -1 0 0 0 1 0 0 0 -1 3010.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Білий поверх — цеглинки поклади поперек","en":"A white layer — lay the bricks the other way"}
-1 15 20 -128 -60 0 0 -1 0 1 0 1 0 0 3001.dat
-1 15 60 -128 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-STEP {"uk":"Білий поверх. Спереду — бежева цеглинка зі штирем: штир дивиться вперед","en":"A white layer. At the front goes the tan brick with a pin: the pin points forward"}
+1 15 40 -128 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 10 -128 -80 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -128 -80 0 0 -1 0 1 0 1 0 0 3004.dat
+0 !BUDUJEMO-P {"t":"pin22","c":"tan","x":1,"y":13,"z":3,"r":3,"n":"axle","lines":1}
+1 19 40 -128 -80 0 0 1 0 1 0 -1 0 0 6232.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чорний кутик: його шипи дивляться вперед","en":"A black bracket: its studs point forward"}
-0 !BUDUJEMO-P {"t":"brk","c":"black","x":1,"y":16,"z":4,"r":0,"n":"bracket","lines":1}
-1 0 40 -136 -90 1 0 0 0 1 0 0 0 1 44728.dat
+0 !BUDUJEMO-STEP {"uk":"Пластини під дах","en":"Plates under the roof"}
 1 320 10 -136 -60 0 0 -1 0 1 0 1 0 0 3710.dat
 1 320 70 -136 -60 0 0 -1 0 1 0 1 0 0 3710.dat
-1 14 40 -136 -50 0 0 -1 0 1 0 1 0 0 3021.dat
+1 15 40 -136 -60 0 0 -1 0 1 0 1 0 0 3020.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Теплий помаранчевий дах","en":"The warm orange roof"}
 1 25 30 -160 -40 0 0 1 0 1 0 -1 0 0 3039.dat
@@ -1415,23 +1432,19 @@
 1 484 50 -160 -90 0 0 -1 0 1 0 1 0 0 3040b.dat
 1 25 40 -168 -60 0 0 -1 0 1 0 1 0 0 3020.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пластинка з одним шипом посередині","en":"A plate with one stud in the middle"}
-0 !BUDUJEMO-P {"t":"j22","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"face","n":"jumper","lines":1}
-1 1 40 -116 -116 1 0 0 0 0 -1 0 1 0 87580.dat
-0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пропелер на один шип","en":"The propeller goes on the single stud"}
+0 !BUDUJEMO-STEP {"uk":"Натисни пропелер на штир, доки не клацне. Він крутиться і не злітає!","en":"Press the propeller onto the pin until it clicks. It spins and stays on!"}
 0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
-1 0 40 -116 -140 0.978 0 -0.208 -0.208 0 -0.978 0 1 0 2479.dat
+1 0 40 -118 -124 -0.978 0 0.208 0.208 0 0.978 0 1 0 2479.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Великі крила вітряка","en":"The big sails"}
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":2,"y":3,"z":-2,"r":0,"g":"prop","lines":1}
-1 484 29.604 -164.907 -148 -0.208 0 -0.978 -0.978 0 0.208 0 1 0 3710.dat
+1 484 50.396 -69.093 -132 0.208 0 0.978 0.978 0 -0.208 0 1 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":3,"y":3,"z":2,"r":1,"g":"prop","lines":1}
-1 484 88.907 -126.396 -148 -0.978 0 0.208 0.208 0 0.978 0 1 0 3710.dat
+1 484 -8.907 -107.604 -132 0.978 0 -0.208 -0.208 0 -0.978 0 1 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":2,"y":3,"z":3,"r":0,"g":"prop","lines":1}
-1 484 50.396 -67.093 -148 -0.208 0 -0.978 -0.978 0 0.208 0 1 0 3710.dat
+1 484 29.604 -166.907 -132 0.208 0 0.978 0.978 0 -0.208 0 1 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-2,"y":3,"z":2,"r":1,"g":"prop","lines":1}
-1 484 -8.907 -105.604 -148 -0.978 0 0.208 0.208 0 0.978 0 1 0 3710.dat
+1 484 88.907 -128.396 -132 0.978 0 -0.208 -0.208 0 -0.978 0 1 0 3710.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Доріжка і квіти","en":"A path and flowers"}
 1 14 30 -16 -120 0 0 -1 0 1 0 1 0 0 3069b.dat
@@ -2693,7 +2706,7 @@
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Біплан «Кукурудзник»","en":"Biplane"},"emoji":"🛩️","blurb":{"uk":"Синьо-жовтий, як прапор України. Пропелер крутиться, колеса котяться","en":"Blue and yellow, like the flag of Ukraine. The propeller spins and the wheels roll"},"level":4,"play":[{"g":"prop","spin":900}]}
 
-0 !BUDUJEMO-JOINTS [{"angle":0,"g":"engine","host":"mount","hc":{"side":[0,5]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"jumper","hc":"stud","child":"prop","cc":"hub","kind":"turn"}]
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"engine","host":"mount","hc":{"side":[0,5]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":20,"g":"prop","host":"axle","hc":"pin","child":"prop","cc":"hub","kind":"turn"}]
 
 0 !BUDUJEMO-STEP {"uk":"Сірий живіт: синя цеглинка тримає дві довгі","en":"The grey belly: a blue brick holds two long ones"}
 1 71 20 -32 20 0 0 -1 0 1 0 1 0 0 3007.dat
@@ -2702,9 +2715,9 @@
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Синій ніс","en":"The blue nose"}
 1 1 10 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 30 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
-1 1 50 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
 1 1 70 -56 -80 0 0 -1 0 1 0 1 0 0 3010.dat
+1 272 30 -56 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 272 50 -56 -60 0 0 -1 0 1 0 1 0 0 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Чіпляй знизу. Шипи жовтої цеглинки дивляться вперед: там буде мотор","en":"Click these on from below. The studs of the yellow brick point forward: the engine goes there"}
 1 71 20 -32 -80 1 0 0 0 1 0 0 0 1 3003.dat
@@ -2712,11 +2725,21 @@
 0 !BUDUJEMO-P {"t":"b1x4s","c":"yellow","x":0,"y":1,"z":5,"r":3,"n":"mount","lines":1}
 1 14 40 -32 -110 1 0 0 0 1 0 0 0 1 30414.dat
 0 STEP
+0 !BUDUJEMO-STEP {"uk":"Мотор — бежева цеглинка зі штирем на червоній пластині. Штир дивиться вперед","en":"The engine is a tan brick with a pin on a red plate. The pin points forward"}
+1 4 40 -40 -100 1 0 0 0 1 0 0 0 1 3022.dat
+0 !BUDUJEMO-P {"t":"pin22","c":"tan","x":1,"y":5,"z":4,"r":3,"n":"axle","lines":1}
+1 19 40 -64 -100 0 0 1 0 1 0 -1 0 0 6232.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Жовті смужки по боках","en":"Yellow stripes along the sides"}
+1 4 40 -64 -60 1 0 0 0 1 0 0 0 1 3022.dat
+1 14 10 -64 -80 0 0 -1 0 1 0 1 0 0 3710.dat
+1 14 70 -64 -80 0 0 -1 0 1 0 1 0 0 3710.dat
+0 STEP
 0 !BUDUJEMO-STEP {"uk":"Нижні крила — теж знизу","en":"The lower wings — from below too"}
 1 272 -20 -8 0 -1 0 0 0 1 0 0 0 -1 3032.dat
 1 272 100 -8 0 -1 0 0 0 1 0 0 0 -1 3032.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Великі колеса спереду, малі ззаду","en":"Big wheels at the front, small ones at the back"}
+0 !BUDUJEMO-STEP {"uk":"Великі колеса спереду, малі ззаду — чіпляй знизу","en":"Big wheels at the front, small ones at the back — from below"}
 1 71 40 -8 -70 -1 0 0 0 1 0 0 0 -1 3710.dat
 1 0 40 0 -70 1 0 0 0 1 0 0 0 1 2926.dat
 1 71 40 -8 80 0 0 -1 0 1 0 1 0 0 3020.dat
@@ -2736,9 +2759,9 @@
 1 0 70 -80 20 0 0 -1 0 1 0 1 0 0 60032.dat
 1 0 10 -80 -20 0 0 1 0 1 0 -1 0 0 60032.dat
 1 0 70 -80 -20 0 0 -1 0 1 0 1 0 0 60032.dat
-1 47 20 -80 -50 1 0 0 0 1 0 0 0 1 3039.dat
-1 47 60 -80 -50 1 0 0 0 1 0 0 0 1 3039.dat
-1 1 40 -56 -100 -1 0 0 0 1 0 0 0 -1 88930.dat
+1 47 20 -88 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 47 60 -88 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 1 40 -64 -100 -1 0 0 0 1 0 0 0 -1 88930.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Хвіст звужується","en":"The tail gets thinner"}
 1 1 40 -80 60 -1 0 0 0 1 0 0 0 -1 3001.dat
@@ -2771,19 +2794,13 @@
 1 272 -40 -96 0 -1 0 0 0 1 0 0 0 -1 87079.dat
 1 272 120 -96 0 -1 0 0 0 1 0 0 0 -1 87079.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Мотор: чорна пластина клацає на бічні шипи","en":"The engine: the black plate clicks onto the side studs"}
-0 !BUDUJEMO-P {"t":"p2x4","c":"black","x":0,"y":0,"z":-1,"r":1,"g":"engine","lines":1}
-1 0 40 -32 -128 -1 0 0 0 0 1 0 1 0 3020.dat
-0 !BUDUJEMO-P {"t":"frame","c":"yellow","x":0,"y":1,"z":-2,"r":0,"g":"engine","lines":1}
-1 14 40 -32 -136 1 0 0 0 0 -1 0 1 0 64799.dat
-0 !BUDUJEMO-P {"t":"rgril","c":"black","x":1,"y":1,"z":-1,"r":0,"g":"engine","lines":1}
-1 0 40 -32 -152 1 0 0 0 0 -1 0 1 0 92947.dat
-0 !BUDUJEMO-P {"t":"j22","c":"blue","x":1,"y":4,"z":-1,"r":0,"g":"engine","n":"jumper","lines":1}
-1 1 40 -32 -160 1 0 0 0 0 -1 0 1 0 87580.dat
+0 !BUDUJEMO-STEP {"uk":"Жовте кільце мотора клацає на бічні шипи. Штир лишається посередині","en":"The yellow engine ring clicks onto the side studs. The pin stays in the middle"}
+0 !BUDUJEMO-P {"t":"frame","c":"yellow","x":0,"y":0,"z":-3,"r":0,"g":"engine","lines":1}
+1 14 40 -52 -128 1 0 0 0 0 -1 0 1 0 64799.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Пропелер на один шип — і він крутиться!","en":"The propeller goes on that one stud — and it spins!"}
+0 !BUDUJEMO-STEP {"uk":"Натисни пропелер на штир, доки не клацне. Він крутиться і не злітає!","en":"Press the propeller onto the pin until it clicks. It spins and stays on!"}
 0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"prop","n":"prop","lines":1}
-1 0 40 -32 -184 0.94 0 -0.342 -0.342 0 -0.94 0 1 0 2479.dat
+1 0 40 -54 -144 -0.94 0 0.342 0.342 0 0.94 0 1 0 2479.dat
 0 STEP
 0 FILE firedragon.ldr
 0 Fire Dragon (LEGO Classic 10696)
