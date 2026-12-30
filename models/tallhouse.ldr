@@ -1,0 +1,25 @@
+0 Tall House (LEGO Classic 10696)
+0 Name: tallhouse.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Багатоповерхівка","en":"Tall House"},"emoji":"🏢","blurb":{"uk":"На кожному поверсі хтось живе","en":"Somebody lives on every floor"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Перший поверх","en":"The first floor"}
+1 320 20 -24 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 320 60 -24 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 19 40 -48 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 19 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 0 20 -72 -30 1 0 0 0 1 0 0 0 1 60032.dat
+1 0 60 -72 -30 1 0 0 0 1 0 0 0 1 60032.dat
+1 15 40 -80 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Другий поверх","en":"The second floor"}
+1 19 40 -104 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 19 40 -128 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 0 20 -128 -30 1 0 0 0 1 0 0 0 1 60032.dat
+1 0 60 -128 -30 1 0 0 0 1 0 0 0 1 60032.dat
+1 15 40 -136 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дах","en":"The roof"}
+1 320 40 -160 -10 1 0 0 0 1 0 0 0 1 3037.dat
+0 STEP

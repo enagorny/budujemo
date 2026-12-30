@@ -1,0 +1,39 @@
+0 Teapot (LEGO Classic 10696)
+0 Name: teapot.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Чайник","en":"Teapot"},"emoji":"🫖","blurb":{"uk":"Пихкає парою і кличе всіх до столу","en":"It puffs steam and calls everybody to the table"},"level":1}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"knob","kind":"fixed","host":"lid","hc":"stud","cc":{"cell":[0,0,0]}}]
+
+0 !BUDUJEMO-STEP {"uk":"Синій чайник","en":"A blue teapot"}
+1 1 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 40 -48 -60 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 10 -72 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 30 -72 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 50 -72 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 70 -72 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Блакитна смужка для ручки й носика","en":"A light blue stripe for handle and spout"}
+1 272 40 -80 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 272 40 -80 -70 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 322 60 -80 -30 -1 0 0 0 1 0 0 0 -1 3666.dat
+1 322 20 -80 -50 -1 0 0 0 1 0 0 0 -1 3666.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дно, носик і ручка — чіпляй знизу","en":"The bottom, spout and handle — from below"}
+1 1 30 -24 -40 0 0 1 0 1 0 -1 0 0 3660a.dat
+1 1 50 -24 -40 0 0 -1 0 1 0 1 0 0 3660a.dat
+1 1 90 -72 -30 0 0 -1 0 1 0 1 0 0 3665a.dat
+1 0 -20 -72 -50 1 0 0 0 1 0 0 0 1 60032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Округлий верх і кінчик носика","en":"The round top and the spout tip"}
+1 1 30 -104 -40 0 0 1 0 1 0 -1 0 0 3039.dat
+1 1 50 -104 -40 0 0 -1 0 1 0 1 0 0 3039.dat
+1 1 110 -104 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кришечка","en":"The lid"}
+0 !BUDUJEMO-P {"t":"j22","c":"blue","x":1,"y":13,"z":1,"r":0,"n":"lid","lines":1}
+1 1 40 -112 -40 1 0 0 0 1 0 0 0 1 87580.dat
+0 !BUDUJEMO-P {"t":"rb1","c":"black","x":0,"y":0,"z":0,"r":0,"g":"knob","lines":1}
+1 0 40 -136 -40 1 0 0 0 1 0 0 0 1 3062b.dat
+0 STEP

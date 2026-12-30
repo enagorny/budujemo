@@ -1,6 +1,6 @@
 0 Robot (LEGO Classic 10696)
 0 Name: robot.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Робот","en":"Robot"},"emoji":"🤖","blurb":{"uk":"Голова крутиться, а руки — з клешнями","en":"His head turns and he has claw hands"},"level":2,"play":[{"g":"head","to":50,"ms":600},{"g":"head","to":-50,"ms":1000},{"g":"head","to":0,"ms":600}]}
 

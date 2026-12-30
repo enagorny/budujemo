@@ -1,0 +1,65 @@
+0 Fireplace (LEGO Classic 10696)
+0 Name: fireplace.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Камін","en":"Fireplace"},"emoji":"🧦","blurb":{"uk":"Вогонь горить, а шкарпетки чекають на гостинці","en":"The fire burns and the stockings wait for treats"},"level":2}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"leftsock","host":"left","hc":{"side":[1,2]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":0,"g":"rightsock","host":"right","hc":{"side":[6,2]},"cc":{"cell":[0,0,0]},"kind":"fixed"}]
+
+0 !BUDUJEMO-STEP {"uk":"Сіра основа і перша цегла","en":"The grey base and the first bricks"}
+1 71 80 -24 -40 -1 0 0 0 1 0 0 0 -1 3007.dat
+1 25 20 -48 -30 0 0 -1 0 1 0 1 0 0 3002.dat
+1 25 140 -48 -30 0 0 -1 0 1 0 1 0 0 3002.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Темна задня стінка","en":"The dark back wall"}
+1 308 50 -72 -10 1 0 0 0 1 0 0 0 1 60481a.dat
+1 308 70 -72 -10 1 0 0 0 1 0 0 0 1 60481a.dat
+1 308 90 -72 -10 1 0 0 0 1 0 0 0 1 60481a.dat
+1 308 110 -72 -10 1 0 0 0 1 0 0 0 1 60481a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Вогонь","en":"The fire"}
+1 25 70 -48 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 25 90 -48 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 46 80 -72 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 36 70 -80 -50 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ще ряд помаранчевої цегли","en":"Another row of orange bricks"}
+1 25 10 -72 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 30 -72 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 140 -72 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 140 -72 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 140 -72 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Блакитні кубики триматимуть шкарпетки","en":"The sky-blue bricks will hold the stockings"}
+0 !BUDUJEMO-P {"t":"b1x1s","c":"skyBlue","x":1,"y":9,"z":2,"r":0,"n":"left","lines":1}
+1 321 30 -96 -50 1 0 0 0 1 0 0 0 1 87087.dat
+0 !BUDUJEMO-P {"t":"b1x1s","c":"skyBlue","x":6,"y":9,"z":2,"r":0,"n":"right","lines":1}
+1 321 130 -96 -50 1 0 0 0 1 0 0 0 1 87087.dat
+1 25 10 -96 -50 1 0 0 0 1 0 0 0 1 3005.dat
+1 25 150 -96 -50 1 0 0 0 1 0 0 0 1 3005.dat
+1 71 20 -96 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 71 140 -96 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 70 80 -96 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Довга полиця","en":"The long shelf"}
+1 71 80 -120 -40 -1 0 0 0 1 0 0 0 -1 3007.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві шкарпетки для подарунків","en":"Two stockings for presents"}
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkRed","x":0,"y":0,"z":0,"r":0,"g":"leftsock","lines":1}
+1 320 30 -56 -68 0 0 -1 -1 0 0 0 1 0 3710.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"purple","x":-1,"y":1,"z":3,"r":1,"g":"leftsock","lines":1}
+1 85 20 -26 -76 -1 0 0 0 0 1 0 1 0 3023.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"white","x":0,"y":1,"z":0,"r":0,"g":"leftsock","lines":1}
+1 15 30 -86 -76 1 0 0 0 0 -1 0 1 0 6141.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkRed","x":0,"y":0,"z":0,"r":0,"g":"rightsock","lines":1}
+1 320 130 -56 -68 0 0 -1 -1 0 0 0 1 0 3710.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"purple","x":0,"y":1,"z":3,"r":1,"g":"rightsock","lines":1}
+1 85 140 -26 -76 -1 0 0 0 0 1 0 1 0 3023.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"white","x":0,"y":1,"z":0,"r":0,"g":"rightsock","lines":1}
+1 15 130 -86 -76 1 0 0 0 0 -1 0 1 0 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Димар","en":"The chimney"}
+1 25 70 -144 -40 0 0 1 0 1 0 -1 0 0 3039.dat
+1 25 90 -144 -40 0 0 -1 0 1 0 1 0 0 3039.dat
+1 71 80 -168 -40 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP

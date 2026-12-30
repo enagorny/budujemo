@@ -1,0 +1,35 @@
+0 Unicorn (LEGO Classic 10696)
+0 Name: unicorn.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Єдиноріг","en":"Unicorn"},"emoji":"🦄","blurb":{"uk":"Де він пробіжить, там виростають квіти","en":"Flowers grow wherever it runs"},"level":1}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"horn","kind":"fixed","host":"brow","hc":"stud","cc":{"cell":[0,0,0]}}]
+
+0 !BUDUJEMO-STEP {"uk":"Біле тіло, шия і голова","en":"A white body, the neck and the head"}
+1 15 20 -72 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 15 20 -96 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 20 -96 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 20 -120 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ноги з рожевими копитцями — чіпляй знизу","en":"The legs, with pink hooves — from below"}
+1 15 20 -48 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 45 20 -24 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 20 -48 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 45 20 -24 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чорні очі та морда","en":"Black eyes and the muzzle"}
+1 0 10 -144 -50 1 0 0 0 1 0 0 0 1 3062b.dat
+1 0 30 -144 -50 1 0 0 0 1 0 0 0 1 3062b.dat
+1 15 20 -144 -70 1 0 0 0 1 0 0 0 1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Рожева грива, хвіст і чарівний ріг","en":"A pink mane, the tail and the magic horn"}
+1 5 10 -176 -30 1 0 0 0 1 0 0 0 1 6091.dat
+1 5 30 -176 -30 1 0 0 0 1 0 0 0 1 6091.dat
+0 !BUDUJEMO-P {"t":"j12","c":"orange","x":0,"y":18,"z":3,"r":0,"n":"brow","lines":1}
+1 25 20 -152 -70 1 0 0 0 1 0 0 0 1 15573.dat
+1 31 10 -96 20 -1 0 0 0 1 0 0 0 -1 61678.dat
+1 31 30 -96 20 -1 0 0 0 1 0 0 0 -1 61678.dat
+0 !BUDUJEMO-P {"t":"cone","c":"magenta","x":0,"y":0,"z":0,"r":0,"g":"horn","lines":1}
+1 26 20 -176 -70 1 0 0 0 1 0 0 0 1 4589.dat
+0 STEP

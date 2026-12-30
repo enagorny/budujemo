@@ -1,14 +1,14 @@
 0 Steam Train (LEGO Classic 10696)
 0 Name: train.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Паровозик","en":"Steam Train"},"emoji":"🚂","blurb":{"uk":"Чух-чух! Труба, котел і кабіна машиніста","en":"Choo-choo! A chimney, a boiler and a driver’s cab"},"level":2}
 
-0 !BUDUJEMO-STEP {"uk":"Осі для коліс і довга сіра рама","en":"Wheel holders and the long grey frame"}
+0 !BUDUJEMO-STEP {"uk":"Довга сіра рама, а під нею три осі для коліс","en":"The long grey frame, and three wheel holders under it"}
+1 71 40 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
 1 72 40 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
 1 72 40 -24 -80 1 0 0 0 1 0 0 0 1 30000.dat
 1 72 40 -24 -140 1 0 0 0 1 0 0 0 1 30000.dat
-1 71 40 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Шість великих коліс","en":"Six big wheels"}
 1 71 10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat

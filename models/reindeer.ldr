@@ -1,0 +1,35 @@
+0 Reindeer (LEGO Classic 10696)
+0 Name: reindeer.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Олень","en":"Reindeer"},"emoji":"🦌","blurb":{"uk":"Його червоний ніс видно навіть у заметіль","en":"You can see its red nose even in a snowstorm"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Ноги і тулуб","en":"The legs and the body"}
+1 308 10 -24 -40 0 0 -1 0 1 0 1 0 0 3659.dat
+1 308 30 -24 -40 0 0 -1 0 1 0 1 0 0 3659.dat
+1 70 20 -48 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Шия, голова і хвостик","en":"The neck, the head and a little tail"}
+1 484 20 -72 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 70 20 -72 -90 0 0 -1 0 1 0 1 0 0 3002.dat
+1 15 10 -56 -10 -1 0 0 0 1 0 0 0 -1 49668.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Зелений комірець і червоний ніс","en":"A green collar and the red nose"}
+1 2 20 -80 -50 0 0 -1 0 1 0 1 0 0 3021.dat
+1 4 20 -72 -110 1 0 0 0 1 0 0 0 1 85984.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Сонні очі та вуха","en":"Sleepy eyes and ears"}
+1 72 10 -104 -70 1 0 0 0 1 0 0 0 1 4070.dat
+1 72 30 -104 -70 1 0 0 0 1 0 0 0 1 4070.dat
+1 15 10 -94 -100 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+1 15 30 -94 -100 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+1 484 10 -104 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 484 30 -104 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Великі роги","en":"Big antlers"}
+1 19 20 -128 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 19 -30 -152 -70 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 19 70 -152 -70 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 19 -30 -160 -70 0 0 -1 0 1 0 1 0 0 3623.dat
+1 19 70 -160 -70 0 0 -1 0 1 0 1 0 0 3623.dat
+0 STEP

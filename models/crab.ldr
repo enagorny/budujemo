@@ -1,0 +1,29 @@
+0 Crab (LEGO Classic 10696)
+0 Name: crab.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Краб","en":"Crab"},"emoji":"🦀","blurb":{"uk":"Ходить боком і клацає клешнями","en":"It walks sideways and snaps its claws"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Червоний панцир і сонні очі","en":"A red shell and sleepy eyes"}
+1 4 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 4 40 -56 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 4 40 -64 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 4 30 -80 -10 0 0 1 0 1 0 -1 0 0 6091.dat
+1 4 50 -80 -10 0 0 -1 0 1 0 1 0 0 6091.dat
+1 2 30 -72 -30 1 0 0 0 1 0 0 0 1 4070.dat
+1 15 30 -62 -60 -1 0 0 0 0 0.4 0 2.5 0 98138p0c.dat
+1 2 50 -72 -30 1 0 0 0 1 0 0 0 1 4070.dat
+1 15 50 -62 -60 -1 0 0 0 0 0.4 0 2.5 0 98138p0c.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ноги розходяться в боки — чіпляй знизу","en":"The legs spread out — from below"}
+1 72 10 -24 -10 0 0 1 0 1 0 -1 0 0 3665a.dat
+1 72 70 -24 -10 0 0 -1 0 1 0 1 0 0 3665a.dat
+1 72 10 -24 -30 0 0 1 0 1 0 -1 0 0 3665a.dat
+1 72 70 -24 -30 0 0 -1 0 1 0 1 0 0 3665a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві жовті клешні","en":"Two yellow claws"}
+1 320 -10 -48 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 14 -10 -56 -40 0 0 1 0 1 0 -1 0 0 63868.dat
+1 320 90 -48 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 14 90 -56 -40 0 0 1 0 1 0 -1 0 0 63868.dat
+0 STEP

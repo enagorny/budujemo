@@ -1,0 +1,42 @@
+0 Little Helicopter (LEGO Classic 10696)
+0 Name: copter.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Гелікоптерик","en":"Little Helicopter"},"emoji":"🚁","blurb":{"uk":"Зависає в повітрі, мов бабка","en":"Hangs in the air like a dragonfly"},"level":1}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"mast","host":"bracket","hc":"face","cc":{"at":[0,0,0]},"kind":"fixed"},{"angle":0,"g":"rotor","host":"axle","hc":"pin","child":"prop","cc":"hub","kind":"turn"}]
+
+0 !BUDUJEMO-STEP {"uk":"Зелена кабіна і хвіст","en":"A green cabin and a tail"}
+1 27 20 -48 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 27 20 -56 20 0 0 -1 0 1 0 1 0 0 3795.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чорні лапи — чіпляй знизу","en":"Black legs — from below"}
+1 0 10 -24 -10 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 0 30 -24 -10 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 0 10 -24 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 0 30 -24 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Скло спереду і зелений дах","en":"Glass at the front and a green roof"}
+1 42 20 -72 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 46 20 -72 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 27 10 -96 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 27 30 -96 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві жовті плитки і чорний кутик: його шипи дивляться назад","en":"Two yellow tiles and a black bracket: its studs point backwards"}
+1 14 10 -64 -20 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 14 30 -64 -20 0 0 -1 0 1 0 1 0 0 3069b.dat
+0 !BUDUJEMO-P {"t":"brk","c":"black","x":0,"y":12,"z":2,"r":2,"n":"bracket","lines":1}
+1 0 20 -104 -50 -1 0 0 0 1 0 0 0 -1 44728.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Бежева цеглинка зі штирем клацає на кутик. Штир дивиться вгору","en":"The tan brick with a pin clicks onto the bracket. The pin points up"}
+0 !BUDUJEMO-P {"t":"pin22","c":"tan","x":0,"y":0,"z":0,"r":1,"g":"mast","n":"axle","lines":1}
+1 19 20 -84 -8 0 0 1 -1 0 0 0 -1 0 6232.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кіль на хвості","en":"The fin on the tail"}
+1 27 10 -80 70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 27 30 -80 70 1 0 0 0 1 0 0 0 1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Натисни пропелер на штир, доки не клацне. Він крутиться і не злітає!","en":"Press the propeller onto the pin until it clicks. It spins and stays on!"}
+0 !BUDUJEMO-P {"t":"prop","c":"black","x":0,"y":0,"z":0,"r":0,"g":"rotor","n":"prop","lines":1}
+1 0 20 -128 -18 -1 0 0 0 1 0 0 0 -1 2479.dat
+0 STEP

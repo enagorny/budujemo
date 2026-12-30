@@ -1,6 +1,6 @@
 0 Aeroplane (LEGO Classic 10696)
 0 Name: plane.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Літачок","en":"Aeroplane"},"emoji":"✈️","blurb":{"uk":"Широкі крила і пропелер, який крутиться","en":"Big wings and a propeller that spins"},"level":1,"play":[{"g":"prop","spin":900}]}
 

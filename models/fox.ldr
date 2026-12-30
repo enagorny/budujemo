@@ -1,0 +1,32 @@
+0 Little Fox (LEGO Classic 10696)
+0 Name: fox.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Лисичка-сестричка","en":"Little Fox"},"emoji":"🦊","blurb":{"uk":"Хитра: співає ласкаво, а сама облизується","en":"She is sly: she sings sweetly and licks her lips"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Руде тіло, шия і голова","en":"An orange body, the neck and the head"}
+1 25 20 -48 -30 0 0 -1 0 1 0 1 0 0 3002.dat
+1 25 20 -56 -40 0 0 -1 0 1 0 1 0 0 3020.dat
+1 25 20 -80 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 20 -80 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 20 -104 -90 0 0 -1 0 1 0 1 0 0 3002.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Груди і чорні лапи — чіпляй знизу","en":"The chest and black paws — from below"}
+1 25 20 -48 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 0 10 -24 -10 1 0 0 0 1 0 0 0 1 3665a.dat
+1 0 10 -24 -70 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 0 30 -24 -10 1 0 0 0 1 0 0 0 1 3665a.dat
+1 0 30 -24 -70 -1 0 0 0 1 0 0 0 -1 3665a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Очі, гостра мордочка і вуха","en":"The eyes, a pointed face and the ears"}
+1 272 20 -128 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 10 -128 -90 1 0 0 0 1 0 0 0 1 3040b.dat
+1 25 10 -128 -70 0 0 -1 0 1 0 1 0 0 54200.dat
+1 25 30 -128 -90 1 0 0 0 1 0 0 0 1 3040b.dat
+1 25 30 -128 -70 0 0 1 0 1 0 -1 0 0 54200.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Пухнастий хвіст із білим кінчиком","en":"A fluffy tail with a white tip"}
+1 25 10 -80 10 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 30 -80 10 0 0 -1 0 1 0 1 0 0 3622.dat
+1 15 20 -104 20 0 0 -1 0 1 0 1 0 0 6215.dat
+0 STEP

@@ -1,0 +1,35 @@
+0 Bus (LEGO Classic 10696)
+0 Name: bus.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Автобус","en":"Bus"},"emoji":"🚌","blurb":{"uk":"У ньому вистачить вікон для всіх","en":"It has a window for everybody"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Бірюзовий низ, вікна спереду і ззаду","en":"A turquoise bottom, windows at the front and the back"}
+1 322 10 -48 -60 0 0 -1 0 1 0 1 0 0 3009.dat
+1 322 30 -48 -60 0 0 -1 0 1 0 1 0 0 3009.dat
+1 0 20 -96 -110 1 0 0 0 1 0 0 0 1 60032.dat
+1 0 20 -96 -10 -1 0 0 0 1 0 0 0 -1 60032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Великі колеса — чіпляй знизу","en":"Big wheels — from below"}
+1 72 20 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
+1 72 20 -24 -100 1 0 0 0 1 0 0 0 1 30000.dat
+1 71 -10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 -10 -14 -20 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 50 -14 -20 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 50 -14 -20 0 0 -1 0 1 0 1 0 0 61254.dat
+1 71 -10 -14 -100 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 -10 -14 -100 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 50 -14 -100 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 50 -14 -100 0 0 -1 0 1 0 1 0 0 61254.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Вікна з боків","en":"Windows on both sides"}
+1 0 10 -96 -40 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 30 -96 -40 0 0 -1 0 1 0 1 0 0 60032.dat
+1 0 10 -96 -80 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 30 -96 -80 0 0 -1 0 1 0 1 0 0 60032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дах","en":"The roof"}
+1 322 10 -104 -60 0 0 -1 0 1 0 1 0 0 3666.dat
+1 322 30 -104 -60 0 0 -1 0 1 0 1 0 0 3666.dat
+1 4 20 -112 -110 -1 0 0 0 1 0 0 0 -1 3023.dat
+0 STEP

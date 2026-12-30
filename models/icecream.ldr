@@ -1,0 +1,30 @@
+0 Ice Lolly (LEGO Classic 10696)
+0 Name: icecream.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Морозиво на паличці","en":"Ice Lolly"},"emoji":"🍦","blurb":{"uk":"Їж швидше, бо тане!","en":"Eat quickly, it melts!"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Підставка і паличка","en":"The stand and the stick"}
+1 70 20 -24 -10 0 0 -1 0 1 0 1 0 0 3002.dat
+1 70 60 -24 -10 0 0 -1 0 1 0 1 0 0 3002.dat
+1 484 40 -48 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 484 40 -48 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 484 30 -72 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 50 -72 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кольорові шари","en":"Colourful layers"}
+1 29 40 -96 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 31 40 -120 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 31 40 -120 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 26 40 -144 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 26 40 -144 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Круглий рожевий верх","en":"A round pink top"}
+1 5 40 -168 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 85 10 -152 -20 0 0 -1 0 1 0 1 0 0 3023.dat
+1 85 70 -152 -20 0 0 -1 0 1 0 1 0 0 3023.dat
+1 5 30 -184 -10 0 0 1 0 1 0 -1 0 0 6091.dat
+1 5 50 -184 -10 0 0 -1 0 1 0 1 0 0 6091.dat
+1 5 30 -184 -30 0 0 1 0 1 0 -1 0 0 6091.dat
+1 5 50 -184 -30 0 0 -1 0 1 0 1 0 0 6091.dat
+0 STEP

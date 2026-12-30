@@ -1,0 +1,27 @@
+0 Kolobok (LEGO Classic 10696)
+0 Name: kolobok.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Колобок","en":"Kolobok"},"emoji":"🥯","blurb":{"uk":"Від баби втік, від діда втік, а від лисички?","en":"He ran away from Grandma and Grandpa. And from the fox?"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Золотистий низ","en":"The golden bottom"}
+1 14 40 -24 -40 1 0 0 0 1 0 0 0 1 3003.dat
+1 191 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 191 40 -48 -60 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Очі та рум’яні боки","en":"The eyes and the baked sides"}
+1 14 40 -72 -70 1 0 0 0 1 0 0 0 1 30414.dat
+1 15 30 -62 -100 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+1 15 50 -62 -100 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+1 19 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 19 40 -72 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 19 40 -72 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кругла скоринка","en":"A round crust"}
+1 19 30 -96 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 19 30 -96 -30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 19 50 -96 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 19 50 -96 -30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 19 10 -80 -50 0 0 -1 0 1 0 1 0 0 3623.dat
+1 19 70 -80 -50 0 0 -1 0 1 0 1 0 0 3623.dat
+0 STEP

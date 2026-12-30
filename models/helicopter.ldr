@@ -1,6 +1,6 @@
 0 Helicopter (LEGO Classic 10696)
 0 Name: helicopter.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Гелікоптер","en":"Helicopter"},"emoji":"🚁","blurb":{"uk":"Великий гвинт крутиться — покрути пальцем!","en":"The big rotor spins — give it a twirl!"},"level":2,"play":[{"g":"rotor","spin":900}]}
 

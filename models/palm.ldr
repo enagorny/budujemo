@@ -1,0 +1,34 @@
+0 Palm Tree (LEGO Classic 10696)
+0 Name: palm.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Пальма","en":"Palm Tree"},"emoji":"🌴","blurb":{"uk":"Під нею добре ховатися від сонця","en":"A good place to hide from the sun"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Трава і високий смугастий стовбур","en":"Grass and a tall striped trunk"}
+1 10 20 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 14 20 -32 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 70 20 -56 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 20 -80 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 70 20 -104 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 20 -128 -40 1 0 0 0 1 0 0 0 1 6143.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Дві довгі пластини навхрест","en":"Two long plates, laid crosswise"}
+1 2 20 -136 -40 -1 0 0 0 1 0 0 0 -1 3034.dat
+1 27 20 -144 -40 0 0 -1 0 1 0 1 0 0 3795.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Листя праворуч і ліворуч","en":"The leaves on the right and on the left"}
+1 2 -10 -160 -30 0 0 1 0 1 0 -1 0 0 4286.dat
+1 2 -10 -160 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 50 -160 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 2 50 -160 -50 0 0 -1 0 1 0 1 0 0 4286.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Листя спереду і ззаду","en":"The leaves at the front and at the back"}
+1 27 10 -168 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 2 10 -168 -10 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 27 30 -168 -70 1 0 0 0 1 0 0 0 1 3040b.dat
+1 2 30 -168 -10 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кокоси — чіпляй знизу","en":"Coconuts — from below"}
+1 484 -30 -128 -30 1 0 0 0 1 0 0 0 1 3062b.dat
+1 484 70 -128 -50 1 0 0 0 1 0 0 0 1 3062b.dat
+0 STEP

@@ -1,0 +1,40 @@
+0 Carol Star (LEGO Classic 10696)
+0 Name: carolstar.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Різдвяна зірка","en":"Carol Star"},"emoji":"🌟","blurb":{"uk":"З такою ходять колядувати. Крути її!","en":"Carol singers in Ukraine carry one like this. Spin it!"},"level":1,"play":[{"g":"front","spin":300}]}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"back","kind":"fixed","host":"holder","hc":"face","cc":{"at":[1,0,1]}},{"angle":45,"g":"front","kind":"turn","host":"jumper","hc":"stud","cc":{"at":[2,0,2]}}]
+
+0 !BUDUJEMO-STEP {"uk":"Підставка і висока ручка","en":"The stand and a tall handle"}
+1 272 40 -8 -60 0 0 -1 0 1 0 1 0 0 3032.dat
+1 14 40 -32 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 2 40 -56 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 40 -80 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 85 40 -104 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 40 -128 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 70 40 -152 -40 1 0 0 0 1 0 0 0 1 6143.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чорний тримач для зірки","en":"A black holder for the star"}
+0 !BUDUJEMO-P {"t":"brk","c":"black","x":1,"y":19,"z":2,"r":0,"n":"holder","lines":1}
+1 0 40 -160 -50 1 0 0 0 1 0 0 0 1 44728.dat
+1 85 40 -160 -30 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 71 30 -168 -40 0 0 -1 0 1 0 1 0 0 2412b.dat
+1 71 50 -168 -40 0 0 -1 0 1 0 1 0 0 2412b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Перші чотири промені","en":"The first four rays"}
+0 !BUDUJEMO-P {"t":"p4x4","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"back","lines":1}
+1 1 40 -140 -76 1 0 0 0 0 -1 0 1 0 3031.dat
+0 !BUDUJEMO-P {"t":"j22","c":"blue","x":1,"y":1,"z":1,"r":0,"g":"back","n":"jumper","lines":1}
+1 1 40 -140 -84 1 0 0 0 0 -1 0 1 0 87580.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ще чотири промені. Вони крутяться!","en":"Four more rays. They spin!"}
+0 !BUDUJEMO-P {"t":"p4x4","c":"blue","x":0,"y":0,"z":0,"r":0,"g":"front","lines":1}
+1 1 40 -140 -92 0.707 0 -0.707 -0.707 0 -0.707 0 1 0 3031.dat
+0 !BUDUJEMO-P {"t":"frame","c":"yellow","x":0,"y":1,"z":0,"r":0,"g":"front","lines":1}
+1 14 40 -140 -100 0.707 0 -0.707 -0.707 0 -0.707 0 1 0 64799.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"transGreen","x":1,"y":1,"z":1,"r":1,"g":"front","lines":1}
+1 42 32.929 -147.071 -116 -0.707 0 0.707 0.707 0 0.707 0 1 0 3004.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"transGreen","x":1,"y":1,"z":2,"r":1,"g":"front","lines":1}
+1 42 47.071 -132.929 -116 -0.707 0 0.707 0.707 0 0.707 0 1 0 3004.dat
+0 STEP

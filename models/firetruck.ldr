@@ -1,14 +1,12 @@
 0 Fire Engine (LEGO Classic 10696)
 0 Name: firetruck.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Пожежна машина","en":"Fire Engine"},"emoji":"🚒","blurb":{"uk":"Драбина обертається і піднімається","en":"The ladder turns and lifts up"},"level":3,"play":[{"g":"ladder","to":-50,"ms":1200},{"g":"turn","to":100,"ms":1500},{"g":"turn","to":0,"ms":1500},{"g":"ladder","to":-12,"ms":1200}]}
 
 0 !BUDUJEMO-JOINTS [{"angle":0,"g":"turn","host":"base","hc":"turn","child":"top","cc":"turn","kind":"turn"},{"angle":-12,"g":"ladder","host":"ladderclip","hc":"clip","child":"ladderbar","cc":"bar","min":-55,"max":-8,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Дві осі і пластини рами","en":"Two wheel plates and the plates of the frame"}
-1 0 40 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
-1 0 40 -8 -180 1 0 0 0 1 0 0 0 1 4600.dat
+0 !BUDUJEMO-STEP {"uk":"Пластини рами","en":"The plates of the frame"}
 1 0 40 -16 -40 0 0 -1 0 1 0 1 0 0 3020.dat
 1 0 40 -16 -180 0 0 -1 0 1 0 1 0 0 3020.dat
 1 27 40 -24 -100 0 0 -1 0 1 0 1 0 0 3795.dat
@@ -18,7 +16,9 @@
 1 272 40 -32 -60 0 0 -1 0 1 0 1 0 0 3032.dat
 1 272 40 -32 -180 0 0 -1 0 1 0 1 0 0 3032.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири колеса","en":"Four wheels"}
+0 !BUDUJEMO-STEP {"uk":"Дві осі й чотири колеса — чіпляй знизу","en":"Two axles and four wheels — from below"}
+1 0 40 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
+1 0 40 -8 -180 1 0 0 0 1 0 0 0 1 4600.dat
 1 71 12 -3 -40 0 0 1 0 1 0 -1 0 0 4624.dat
 1 0 12 -3 -40 0 0 1 0 1 0 -1 0 0 87414.dat
 1 71 68 -3 -40 0 0 -1 0 1 0 1 0 0 4624.dat

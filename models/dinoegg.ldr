@@ -1,0 +1,30 @@
+0 Dinosaur Egg (LEGO Classic 10696)
+0 Name: dinoegg.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Яйце динозавра","en":"Dinosaur Egg"},"emoji":"🥚","blurb":{"uk":"Малюк уже вилупився, але ще не прокинувся","en":"The baby has hatched but has not woken up yet"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Біла шкаралупа","en":"A white eggshell"}
+1 15 40 -8 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 15 40 -8 -60 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 15 20 -32 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 15 60 -32 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Шкаралупа тріснула, а всередині хтось є","en":"The shell is cracked, and somebody is inside"}
+1 15 10 -56 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -56 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 40 -56 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 27 40 -56 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 27 40 -56 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Зелена мордочка","en":"A green face"}
+1 27 40 -80 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 326 40 -104 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 2 30 -104 -50 1 0 0 0 1 0 0 0 1 4070.dat
+1 2 50 -104 -50 1 0 0 0 1 0 0 0 1 4070.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Очі ще сплять, а на голові — шматок шкаралупи","en":"The eyes still sleep, and a bit of shell sits on the head"}
+1 15 30 -94 -80 -1 0 0 0 0 0.4 0 2.5 0 98138p0c.dat
+1 15 50 -94 -80 -1 0 0 0 0 0.4 0 2.5 0 98138p0c.dat
+1 15 40 -128 -40 0 0 1 0 1 0 -1 0 0 6215.dat
+0 STEP

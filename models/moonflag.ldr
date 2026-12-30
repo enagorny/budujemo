@@ -1,0 +1,22 @@
+0 Flag on the Moon (LEGO Classic 10696)
+0 Name: moonflag.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Прапор на Місяці","en":"Flag on the Moon"},"emoji":"🚩","blurb":{"uk":"Хтось тут уже побував","en":"Somebody has been here already"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Сірий місячний ґрунт і скеля","en":"Grey moon soil and a rock"}
+1 72 80 -8 -60 -1 0 0 0 1 0 0 0 -1 3036.dat
+1 71 30 -80 -40 0 0 1 0 1 0 -1 0 0 3684c.dat
+1 71 30 -80 -70 1 0 0 0 1 0 0 0 1 4460b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Щогла і синьо-жовтий прапор","en":"The mast and a blue and yellow flag"}
+1 0 50 -32 -50 1 0 0 0 1 0 0 0 1 3005.dat
+1 0 50 -56 -50 1 0 0 0 1 0 0 0 1 3005.dat
+1 0 50 -80 -50 1 0 0 0 1 0 0 0 1 3005.dat
+1 14 60 -104 -50 -1 0 0 0 1 0 0 0 -1 30414.dat
+1 1 60 -128 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кратер і білий камінь","en":"A crater and a white stone"}
+1 15 100 -16 -80 1 0 0 0 1 0 0 0 1 75937.dat
+1 15 140 -32 -10 1 0 0 0 1 0 0 0 1 3039.dat
+0 STEP

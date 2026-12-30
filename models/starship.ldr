@@ -1,0 +1,29 @@
+0 Starship (LEGO Classic 10696)
+0 Name: starship.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Зореліт","en":"Starship"},"emoji":"💫","blurb":{"uk":"Візьми його в руку і лети","en":"Take it in your hand and fly"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Довгий корпус","en":"A long body"}
+1 0 20 -8 20 0 0 -1 0 1 0 1 0 0 3020.dat
+1 0 20 -8 -80 0 0 -1 0 1 0 1 0 0 3020.dat
+1 71 20 -32 -20 0 0 -1 0 1 0 1 0 0 3007.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гладенькі крила","en":"Smooth wings"}
+1 31 -20 -56 10 0 0 1 0 1 0 -1 0 0 61678.dat
+1 31 60 -56 10 0 0 -1 0 1 0 1 0 0 61678.dat
+1 31 -20 -56 -10 0 0 1 0 1 0 -1 0 0 61678.dat
+1 31 60 -56 -10 0 0 -1 0 1 0 1 0 0 61678.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ніс і синя кабіна","en":"The nose and a blue cockpit"}
+1 25 20 -32 -110 1 0 0 0 1 0 0 0 1 3039.dat
+1 1 10 -32 -60 1 0 0 0 1 0 0 0 1 93273.dat
+1 1 30 -32 -60 1 0 0 0 1 0 0 0 1 93273.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвіст і вогонь із двигунів","en":"The tail, and fire from the engines"}
+1 320 20 -40 50 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 4 -10 -40 40 1 0 0 0 1 0 0 0 1 11477.dat
+1 4 50 -40 40 1 0 0 0 1 0 0 0 1 11477.dat
+1 25 10 -40 50 -1 0 0 0 1 0 0 0 -1 54200.dat
+1 25 30 -40 50 -1 0 0 0 1 0 0 0 -1 54200.dat
+0 STEP

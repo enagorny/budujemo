@@ -1,0 +1,48 @@
+0 Lilac Butterfly (LEGO Classic 10696)
+0 Name: flutter.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Бузковий метелик","en":"Lilac Butterfly"},"emoji":"🦋","blurb":{"uk":"Пахне квітами, бо весь день на них сидить","en":"It smells of flowers, because it sits on them all day"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Фіолетове тіло і нижні крила — чіпляй знизу","en":"A purple body and the lower wings — from below"}
+1 85 20 -72 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 26 -20 -48 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 31 -20 -48 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 26 60 -48 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 31 60 -48 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Черевце і сірий краєчок крил — теж знизу","en":"The tummy and the grey edge of the wings — from below too"}
+1 85 20 -24 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 72 -10 -24 -10 0 0 1 0 1 0 -1 0 0 3665a.dat
+1 72 50 -24 -10 0 0 -1 0 1 0 1 0 0 3665a.dat
+1 72 -10 -24 -30 0 0 1 0 1 0 -1 0 0 3665a.dat
+1 72 50 -24 -30 0 0 -1 0 1 0 1 0 0 3665a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чорні кінчики зверху","en":"Black tips on top"}
+1 0 -30 -72 -10 0 0 1 0 1 0 -1 0 0 3665a.dat
+1 0 70 -72 -10 0 0 -1 0 1 0 1 0 0 3665a.dat
+1 0 -30 -72 -30 0 0 1 0 1 0 -1 0 0 3665a.dat
+1 0 70 -72 -30 0 0 -1 0 1 0 1 0 0 3665a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Широкі верхні крила","en":"Wide upper wings"}
+1 85 20 -96 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 30 -40 -96 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 30 80 -96 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Рожеві кінчики крил","en":"Pink tips of the wings"}
+1 5 -60 -120 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 5 100 -120 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 30 -30 -120 -10 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 30 70 -120 -10 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 30 -30 -120 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 30 70 -120 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Голова, очі та вусики","en":"The head, the eyes and the antennae"}
+1 321 20 -120 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 10 -120 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 10 -110 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 321 30 -120 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 30 -110 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 26 10 -144 -10 1 0 0 0 1 0 0 0 1 4589.dat
+1 26 30 -144 -10 1 0 0 0 1 0 0 0 1 4589.dat
+0 STEP

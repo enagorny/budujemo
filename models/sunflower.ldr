@@ -1,0 +1,33 @@
+0 Sunflower (LEGO Classic 10696)
+0 Name: sunflower.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Соняшник","en":"Sunflower"},"emoji":"🌻","blurb":{"uk":"Цілий день дивиться на сонце","en":"It looks at the sun all day long"},"level":1}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"flower","kind":"fixed","host":"holder","hc":"face","cc":{"at":[2,0,2]}}]
+
+0 !BUDUJEMO-STEP {"uk":"Трава, стебло і листя","en":"Grass, the stem and leaves"}
+1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 2 40 -32 -40 1 0 0 0 1 0 0 0 1 3003.dat
+1 27 40 -56 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 2 30 -56 -30 0 0 1 0 1 0 -1 0 0 4286.dat
+1 2 50 -56 -30 0 0 -1 0 1 0 1 0 0 4286.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Високе стебло і чорний тримач","en":"A tall stem and a black holder"}
+1 2 40 -80 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 2 40 -104 -40 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-P {"t":"brk","c":"black","x":1,"y":13,"z":2,"r":0,"n":"holder","lines":1}
+1 0 40 -112 -50 1 0 0 0 1 0 0 0 1 44728.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Жовті пелюстки","en":"Yellow petals"}
+0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":0,"y":0,"z":1,"r":1,"g":"flower","lines":1}
+1 14 20 -122 -76 -1 0 0 0 0 1 0 1 0 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":0,"y":0,"z":2,"r":1,"g":"flower","lines":1}
+1 14 20 -102 -76 -1 0 0 0 0 1 0 1 0 3710.dat
+0 !BUDUJEMO-P {"t":"frame","c":"yellow","x":0,"y":1,"z":0,"r":0,"g":"flower","lines":1}
+1 14 20 -112 -84 1 0 0 0 0 -1 0 1 0 64799.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чорне насіння посередині","en":"Black seeds in the middle"}
+0 !BUDUJEMO-P {"t":"dome","c":"black","x":1,"y":1,"z":1,"r":0,"g":"flower","lines":1}
+1 0 20 -112 -100 1 0 0 0 0 -1 0 1 0 98100.dat
+0 STEP

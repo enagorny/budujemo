@@ -1,0 +1,36 @@
+0 Hot-air Balloon (LEGO Classic 10696)
+0 Name: balloon.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Повітряна куля","en":"Hot-air Balloon"},"emoji":"🎈","blurb":{"uk":"Летить туди, куди віє вітер","en":"It flies wherever the wind blows"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Хмаринка, кошик і вогник","en":"A cloud, the basket and the flame"}
+1 15 40 -8 -40 -1 0 0 0 1 0 0 0 -1 3795.dat
+1 15 -10 -16 -30 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 10 -16 -50 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 70 -16 -30 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 90 -16 -50 1 0 0 0 1 0 0 0 1 6141.dat
+1 70 40 -32 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 46 40 -56 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 45 40 -56 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Низ кулі","en":"The bottom of the balloon"}
+1 30 40 -80 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 29 40 -104 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 29 40 -104 -60 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Смугаста середина","en":"The striped middle"}
+1 30 40 -128 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 26 40 -128 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 26 40 -128 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Круглий верх","en":"A round top"}
+1 85 40 -136 -30 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 85 40 -136 -50 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 85 40 -144 -30 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 85 40 -144 -50 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 5 30 -160 -30 0 0 1 0 1 0 -1 0 0 6091.dat
+1 5 50 -160 -30 0 0 -1 0 1 0 1 0 0 6091.dat
+1 5 30 -160 -50 0 0 1 0 1 0 -1 0 0 6091.dat
+1 5 50 -160 -50 0 0 -1 0 1 0 1 0 0 6091.dat
+0 STEP

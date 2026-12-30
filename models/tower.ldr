@@ -1,6 +1,6 @@
 0 Rescue Tower (LEGO Classic 10696)
 0 Name: tower.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Вежа рятувальників","en":"Rescue Tower"},"emoji":"🗼","blurb":{"uk":"Вікна на всі боки і швидка гірка донизу","en":"Windows all around and a fast slide down"},"level":3,"play":[{"g":"slide","to":15,"ms":1000},{"g":"slide","to":41,"ms":900}]}
 

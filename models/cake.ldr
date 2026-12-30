@@ -1,0 +1,41 @@
+0 Birthday Cake (LEGO Classic 10696)
+0 Name: cake.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Торт","en":"Birthday Cake"},"emoji":"🎂","blurb":{"uk":"Загадай бажання і дмухай!","en":"Make a wish and blow!"},"level":1}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"cake","host":"base","hc":"turn","child":"disc","cc":"turn","kind":"turn"}]
+
+0 !BUDUJEMO-STEP {"uk":"Підставка, що крутиться","en":"A stand that turns"}
+1 1 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
+0 !BUDUJEMO-P {"t":"ttb","c":"red","x":1,"y":1,"z":1,"r":0,"n":"base","lines":1}
+1 4 40 -16 -40 1 0 0 0 1 0 0 0 1 3680.dat
+0 !BUDUJEMO-P {"t":"ttt","c":"lightGrey","x":1,"y":0,"z":1,"r":0,"g":"cake","n":"disc","lines":1}
+1 71 40 -16 -40 1 0 0 0 1 0 0 0 1 3679.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Корж і крем","en":"The sponge and the icing"}
+0 !BUDUJEMO-P {"t":"b2x4","c":"purple","x":0,"y":1,"z":0,"r":1,"g":"cake","lines":1}
+1 85 40 -40 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 !BUDUJEMO-P {"t":"b2x4","c":"purple","x":0,"y":1,"z":2,"r":1,"g":"cake","lines":1}
+1 85 40 -40 -60 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 !BUDUJEMO-P {"t":"b2x4","c":"lilac","x":0,"y":4,"z":0,"r":0,"g":"cake","lines":1}
+1 30 20 -64 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-P {"t":"b2x4","c":"lilac","x":2,"y":4,"z":0,"r":0,"g":"cake","lines":1}
+1 30 60 -64 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"white","x":0,"y":7,"z":0,"r":1,"g":"cake","lines":1}
+1 15 40 -72 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"white","x":0,"y":7,"z":2,"r":1,"g":"cake","lines":1}
+1 15 40 -72 -60 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Полуниця і свічки","en":"A strawberry and candles"}
+0 !BUDUJEMO-P {"t":"rb2","c":"red","x":1,"y":8,"z":1,"r":0,"g":"cake","lines":1}
+1 4 40 -96 -40 1 0 0 0 1 0 0 0 1 6143.dat
+0 !BUDUJEMO-P {"t":"cone","c":"magenta","x":0,"y":8,"z":3,"r":0,"g":"cake","lines":1}
+1 26 10 -96 -70 1 0 0 0 1 0 0 0 1 4589.dat
+0 !BUDUJEMO-P {"t":"cone","c":"magenta","x":3,"y":8,"z":0,"r":0,"g":"cake","lines":1}
+1 26 70 -96 -10 1 0 0 0 1 0 0 0 1 4589.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"yellow","x":0,"y":11,"z":3,"r":0,"g":"cake","lines":1}
+1 14 10 -104 -70 1 0 0 0 1 0 0 0 1 6141.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"yellow","x":3,"y":11,"z":0,"r":0,"g":"cake","lines":1}
+1 14 70 -104 -10 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP

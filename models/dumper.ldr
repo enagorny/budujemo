@@ -1,0 +1,50 @@
+0 Little Dump Truck (LEGO Classic 10696)
+0 Name: dumper.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Маленький самоскид","en":"Little Dump Truck"},"emoji":"🚚","blurb":{"uk":"Насип у кузов дрібних деталей, підніми його — і все висиплеться","en":"Fill the back with small pieces, lift it, and they all fall out"},"level":2}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"bed","host":"bedclip","hc":"clip","child":"bedbar","cc":"bar","min":0,"max":50,"kind":"hinge"}]
+
+0 !BUDUJEMO-STEP {"uk":"Довга рама і шість коліс","en":"A long frame and six wheels"}
+1 71 20 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
+1 72 20 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
+1 71 -10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 -10 -14 -20 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 50 -14 -20 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 50 -14 -20 0 0 -1 0 1 0 1 0 0 61254.dat
+1 72 20 -24 -80 1 0 0 0 1 0 0 0 1 30000.dat
+1 71 -10 -14 -80 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 -10 -14 -80 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 50 -14 -80 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 50 -14 -80 0 0 -1 0 1 0 1 0 0 61254.dat
+1 72 20 -24 -140 1 0 0 0 1 0 0 0 1 30000.dat
+1 71 -10 -14 -140 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 -10 -14 -140 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 50 -14 -140 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 50 -14 -140 0 0 -1 0 1 0 1 0 0 61254.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Помаранчева кабіна і затискач для кузова","en":"An orange cabin and a clip for the back"}
+1 25 20 -72 -130 0 0 -1 0 1 0 1 0 0 3002.dat
+1 25 20 -96 -110 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 20 -96 -130 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 42 20 -96 -150 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 20 -120 -130 0 0 -1 0 1 0 1 0 0 3002.dat
+0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":0,"y":6,"z":0,"r":2,"n":"bedclip","lines":1}
+1 14 10 -56 -20 0 0 -1 0 1 0 1 0 0 63868.dat
+1 272 20 -56 -70 -1 0 0 0 1 0 0 0 -1 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Синій кузов: ручка клацає в затискач","en":"The blue back: its handle clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":0,"y":6,"z":-3,"r":0,"g":"bed","n":"bedbar","lines":1}
+1 15 10 -56 40 0 0 1 0 1 0 -1 0 0 60478.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":0,"y":7,"z":-3,"r":0,"g":"bed","lines":1}
+1 4 10 -64 40 0 0 -1 0 1 0 1 0 0 3023.dat
+0 !BUDUJEMO-P {"t":"p4x6","c":"darkBlue","x":-1,"y":8,"z":-3,"r":0,"g":"bed","lines":1}
+1 272 20 -72 0 0 0 -1 0 1 0 1 0 0 3032.dat
+0 !BUDUJEMO-P {"t":"b1x4","c":"blue","x":-1,"y":9,"z":2,"r":1,"g":"bed","lines":1}
+1 1 20 -96 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 !BUDUJEMO-P {"t":"b1x4","c":"blue","x":-1,"y":9,"z":-2,"r":0,"g":"bed","lines":1}
+1 1 -10 -96 0 0 0 -1 0 1 0 1 0 0 3010.dat
+0 !BUDUJEMO-P {"t":"b1x4","c":"blue","x":2,"y":9,"z":-2,"r":0,"g":"bed","lines":1}
+1 1 50 -96 0 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP

@@ -1,0 +1,37 @@
+0 Burger (LEGO Classic 10696)
+0 Name: burger.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Бургер","en":"Burger"},"emoji":"🍔","blurb":{"uk":"Такий високий, що не знаєш, звідки кусати","en":"So tall that nobody knows where to bite first"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Котлета, сир і помідор","en":"The patty, the cheese and the tomato"}
+1 70 20 -48 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 70 60 -48 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 14 40 -56 -40 1 0 0 0 1 0 0 0 1 64799.dat
+1 320 40 -64 -30 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 484 40 -64 -50 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 4 40 -64 -10 -1 0 0 0 1 0 0 0 -1 2431.dat
+1 4 40 -64 -70 -1 0 0 0 1 0 0 0 -1 2431.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Нижня булочка — чіпляй знизу","en":"The bottom bun — from below"}
+1 19 40 -24 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 19 40 -24 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 19 40 -24 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 19 40 -24 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Салат стирчить з обох боків","en":"The salad sticks out on both sides"}
+1 10 20 -72 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 2 80 -72 -50 0 0 -1 0 1 0 1 0 0 3021.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Верхня булочка","en":"The top bun"}
+1 19 30 -80 -10 -1 0 0 0 1 0 0 0 -1 3623.dat
+1 19 70 -80 -30 0 0 -1 0 1 0 1 0 0 3623.dat
+1 19 50 -80 -70 -1 0 0 0 1 0 0 0 -1 3623.dat
+1 19 10 -80 -50 0 0 -1 0 1 0 1 0 0 3623.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кругла верхівка","en":"The round top"}
+1 19 30 -104 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 19 50 -104 -30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 19 50 -104 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 19 30 -104 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+0 STEP

@@ -1,0 +1,51 @@
+0 Snowman (LEGO Classic 10696)
+0 Name: snowman.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Сніговик","en":"Snowman"},"emoji":"⛄","blurb":{"uk":"Морквина замість носа і теплий червоний шарф","en":"A carrot for a nose and a warm red scarf"},"level":2}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"nose","kind":"fixed","host":"jumper","hc":"stud","cc":{"cell":[0,0,0]}}]
+
+0 !BUDUJEMO-STEP {"uk":"Велика снігова куля","en":"A big ball of snow"}
+1 15 40 -24 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 40 -24 -60 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 40 -48 -40 0 0 1 0 1 0 -1 0 0 6215.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Круглі боки і спина","en":"Round sides and back"}
+1 15 10 -48 -40 0 0 1 0 1 0 -1 0 0 3039.dat
+1 15 70 -48 -40 0 0 -1 0 1 0 1 0 0 3039.dat
+1 15 40 -48 -10 -1 0 0 0 1 0 0 0 -1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Червоний шарф","en":"A red scarf"}
+1 4 40 -56 -50 -1 0 0 0 1 0 0 0 -1 2431.dat
+1 320 20 -56 -30 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 320 60 -56 -30 -1 0 0 0 1 0 0 0 -1 3023.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Голова","en":"The head"}
+1 15 20 -80 -30 1 0 0 0 1 0 0 0 1 3747b.dat
+1 15 60 -80 -30 1 0 0 0 1 0 0 0 1 3747b.dat
+1 15 20 -104 -50 -1 0 0 0 1 0 0 0 -1 3039.dat
+1 15 60 -104 -50 -1 0 0 0 1 0 0 0 -1 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ніс-морквина","en":"A carrot nose"}
+0 !BUDUJEMO-P {"t":"j12","c":"orange","x":1,"y":10,"z":3,"r":0,"n":"jumper","lines":1}
+1 25 40 -88 -70 1 0 0 0 1 0 0 0 1 15573.dat
+0 !BUDUJEMO-P {"t":"ch1","c":"orange","x":0,"y":0,"z":0,"r":0,"g":"nose","lines":1}
+1 25 40 -88 -70 1 0 0 0 1 0 0 0 1 54200.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Очі з вуглинок","en":"Eyes made of coal"}
+1 323 30 -128 -50 1 0 0 0 1 0 0 0 1 87087.dat
+1 323 50 -128 -50 1 0 0 0 1 0 0 0 1 87087.dat
+1 0 30 -118 -80 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 0 50 -118 -80 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 323 10 -128 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 323 70 -128 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чорна шапка з білим помпоном","en":"A black hat with a white pompom"}
+1 15 40 -128 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 0 30 -152 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 0 50 -152 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 0 30 -152 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 0 50 -152 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 15 30 -160 -30 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP

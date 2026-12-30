@@ -1,0 +1,27 @@
+0 Tulip (LEGO Classic 10696)
+0 Name: tulip.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Тюльпан","en":"Tulip"},"emoji":"🌷","blurb":{"uk":"Уранці розкривається, а ввечері засинає","en":"It opens in the morning and falls asleep in the evening"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Трава і стебло","en":"Grass and the stem"}
+1 10 40 -8 -20 1 0 0 0 1 0 0 0 1 3031.dat
+1 2 40 -32 -20 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Два довгі листки","en":"Two long leaves"}
+1 2 30 -56 -10 0 0 1 0 1 0 -1 0 0 4286.dat
+1 2 50 -56 -10 0 0 -1 0 1 0 1 0 0 4286.dat
+1 27 40 -56 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Зелена чашечка","en":"A green cup"}
+1 2 40 -80 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 2 30 -104 -20 0 0 1 0 1 0 -1 0 0 3660a.dat
+1 2 50 -104 -20 0 0 -1 0 1 0 1 0 0 3660a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Рожеві пелюстки","en":"Pink petals"}
+1 29 40 -128 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 29 10 -152 -10 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 29 70 -152 -10 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 29 10 -152 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 29 70 -152 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+0 STEP

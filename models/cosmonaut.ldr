@@ -1,0 +1,33 @@
+0 Astronaut (LEGO Classic 10696)
+0 Name: cosmonaut.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Космонавт","en":"Astronaut"},"emoji":"🧑‍🚀","blurb":{"uk":"Стрибає на Місяці вище, ніж удома","en":"Jumps higher on the Moon than at home"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Білі ноги і сірий пояс","en":"White legs and a grey belt"}
+1 15 30 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 50 -24 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 71 40 -48 -20 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Скафандр, а за спиною — запас повітря","en":"The spacesuit, with a supply of air on the back"}
+1 15 40 -72 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 71 40 -72 20 1 0 0 0 1 0 0 0 1 3003.dat
+1 15 40 -80 0 0 0 -1 0 1 0 1 0 0 3020.dat
+1 4 10 -80 -20 0 0 -1 0 1 0 1 0 0 3023.dat
+1 4 70 -80 -20 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Обличчя","en":"The face"}
+1 14 40 -104 -30 1 0 0 0 1 0 0 0 1 30414.dat
+1 0 30 -94 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 0 50 -94 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 15 20 -104 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 15 60 -104 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білий шолом","en":"A white helmet"}
+1 15 30 -128 -20 0 0 1 0 1 0 -1 0 0 3039.dat
+1 15 50 -128 -20 0 0 -1 0 1 0 1 0 0 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Руки — чіпляй знизу","en":"The hands — from below"}
+1 14 10 -48 -30 1 0 0 0 1 0 0 0 1 61252.dat
+1 14 70 -48 -30 1 0 0 0 1 0 0 0 1 61252.dat
+0 STEP

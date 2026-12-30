@@ -1,14 +1,12 @@
 0 Bin Lorry (LEGO Classic 10696)
 0 Name: garbage.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Сміттєвоз","en":"Bin Lorry"},"emoji":"🚛","blurb":{"uk":"Задні дверцята відкриваються — кидай сміття!","en":"The back door opens — throw the rubbish in!"},"level":2,"play":[{"g":"hatch","to":80,"ms":1200},{"g":"hatch","to":-50,"ms":1000}]}
 
 0 !BUDUJEMO-JOINTS [{"angle":-50,"g":"hatch","host":"hatchclip","hc":"clip","child":"hatchbar","cc":"bar","min":-60,"max":80,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Дві осі і пластини рами","en":"Two wheel plates and the plates of the frame"}
-1 0 40 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
-1 0 40 -8 -180 1 0 0 0 1 0 0 0 1 4600.dat
+0 !BUDUJEMO-STEP {"uk":"Пластини рами","en":"The plates of the frame"}
 1 0 40 -16 -40 0 0 -1 0 1 0 1 0 0 3020.dat
 1 0 40 -16 -180 0 0 -1 0 1 0 1 0 0 3020.dat
 1 27 40 -24 -100 0 0 -1 0 1 0 1 0 0 3795.dat
@@ -18,7 +16,9 @@
 1 272 40 -32 -60 0 0 -1 0 1 0 1 0 0 3032.dat
 1 272 40 -32 -180 0 0 -1 0 1 0 1 0 0 3032.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чотири колеса","en":"Four wheels"}
+0 !BUDUJEMO-STEP {"uk":"Дві осі й чотири колеса — чіпляй знизу","en":"Two axles and four wheels — from below"}
+1 0 40 -8 -40 1 0 0 0 1 0 0 0 1 4600.dat
+1 0 40 -8 -180 1 0 0 0 1 0 0 0 1 4600.dat
 1 71 12 -3 -40 0 0 1 0 1 0 -1 0 0 4624.dat
 1 0 12 -3 -40 0 0 1 0 1 0 -1 0 0 87414.dat
 1 71 68 -3 -40 0 0 -1 0 1 0 1 0 0 4624.dat

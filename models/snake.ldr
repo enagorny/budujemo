@@ -1,0 +1,38 @@
+0 Snake (LEGO Classic 10696)
+0 Name: snake.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Змія","en":"Snake"},"emoji":"🐍","blurb":{"uk":"Повзе хвилями і шипить пісеньку","en":"It moves in waves and hisses a song"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Тулуб іде хвилею","en":"The body goes up in a wave"}
+1 322 100 -48 -10 -1 0 0 0 1 0 0 0 -1 3009.dat
+1 322 100 -48 -30 -1 0 0 0 1 0 0 0 -1 3009.dat
+1 14 50 -56 -20 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 14 150 -56 -20 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 1 100 -48 -10 0 0 -1 0 1 0 1 0 0 93273.dat
+1 1 100 -48 -30 0 0 -1 0 1 0 1 0 0 93273.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Низ хвилі — чіпляй знизу","en":"The bottom of the wave — from below"}
+1 322 40 -24 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 322 160 -24 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 322 40 -24 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 322 160 -24 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвіст і шия","en":"The tail and the neck"}
+1 1 30 -48 -10 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 1 30 -48 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 322 170 -56 -10 0 0 -1 0 1 0 1 0 0 6091.dat
+1 322 170 -56 -30 0 0 -1 0 1 0 1 0 0 6091.dat
+1 322 190 -80 -10 0 0 1 0 1 0 -1 0 0 6091.dat
+1 322 190 -80 -30 0 0 1 0 1 0 -1 0 0 6091.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Голова","en":"The head"}
+1 15 220 -80 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 27 190 -104 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 272 210 -104 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 27 230 -104 -10 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 27 230 -104 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Червоний язик — чіпляй знизу","en":"A red tongue — from below"}
+1 4 260 -72 -30 -1 0 0 0 1 0 0 0 -1 3023.dat
+0 STEP

@@ -1,0 +1,86 @@
+0 Tractor and Trailer (LEGO Classic 10696)
+0 Name: tractor.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Трактор з причепом","en":"Tractor and Trailer"},"emoji":"🚜","blurb":{"uk":"Везе сіно для корови й коня","en":"It brings hay for the cow and the horse"},"level":2}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"trailer","host":"socket","hc":"sock","child":"ball","cc":"ball","kind":"ball"}]
+
+0 !BUDUJEMO-STEP {"uk":"Довга зелена рама і капот","en":"A long green frame and the bonnet"}
+1 2 40 -32 -80 0 0 -1 0 1 0 1 0 0 3034.dat
+1 2 40 -56 -120 0 0 -1 0 1 0 1 0 0 3001.dat
+1 2 40 -80 -120 0 0 -1 0 1 0 1 0 0 3001.dat
+1 71 40 -56 -60 1 0 0 0 1 0 0 0 1 3003.dat
+1 4 40 -40 -20 1 0 0 0 1 0 0 0 1 3022.dat
+1 4 40 -48 -20 1 0 0 0 1 0 0 0 1 3022.dat
+1 71 40 -56 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Салатові крила над колесами","en":"Lime mudguards over the wheels"}
+1 27 10 -80 -20 0 0 -1 0 1 0 1 0 0 3010.dat
+1 27 70 -80 -20 0 0 -1 0 1 0 1 0 0 3010.dat
+1 71 40 -80 -20 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Зчіпка для причепа і осі — чіпляй знизу","en":"The coupling for the trailer and the axles — from below"}
+0 !BUDUJEMO-P {"t":"sock","c":"lightGrey","x":0,"y":6,"z":-1,"r":2,"n":"socket","lines":1}
+1 71 40 -56 10 -1 0 0 0 1 0 0 0 -1 3183c.dat
+1 72 40 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
+1 0 40 -24 -120 0 0 -1 0 1 0 1 0 0 3020.dat
+1 0 40 -16 -120 0 0 -1 0 1 0 1 0 0 3020.dat
+1 0 40 -8 -120 1 0 0 0 1 0 0 0 1 4600.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Великі колеса ззаду, малі спереду","en":"Big wheels at the back, small ones at the front"}
+1 71 10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 10 -14 -20 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 70 -14 -20 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 70 -14 -20 0 0 -1 0 1 0 1 0 0 61254.dat
+1 71 12 -3 -120 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 12 -3 -120 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 68 -3 -120 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 68 -3 -120 0 0 -1 0 1 0 1 0 0 87414.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кабіна, труба і решітка","en":"The cab, the exhaust pipe and the grille"}
+1 0 30 -128 -20 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 50 -128 -20 0 0 -1 0 1 0 1 0 0 60032.dat
+1 25 40 -136 -20 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 72 30 -104 -90 1 0 0 0 1 0 0 0 1 4589.dat
+1 71 30 -88 -140 0 0 -1 0 1 0 1 0 0 2412b.dat
+1 71 50 -88 -140 0 0 -1 0 1 0 1 0 0 2412b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Причіп: кулька клацає у зчіпку","en":"The trailer: its ball clicks into the coupling"}
+0 !BUDUJEMO-P {"t":"b2x4","c":"darkGrey","x":1,"y":3,"z":2,"r":0,"g":"trailer","lines":1}
+1 72 40 -48 82 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-P {"t":"ball","c":"black","x":0,"y":6,"z":5,"r":0,"g":"trailer","n":"ball","lines":1}
+1 0 40 -56 52 1 0 0 0 1 0 0 0 1 3184.dat
+0 !BUDUJEMO-P {"t":"p4x6","c":"darkBlue","x":0,"y":6,"z":-1,"r":0,"g":"trailer","lines":1}
+1 272 40 -56 122 0 0 -1 0 1 0 1 0 0 3032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Колеса причепа — чіпляй знизу","en":"The wheels of the trailer — from below"}
+0 !BUDUJEMO-P {"t":"b2x4","c":"darkGrey","x":1,"y":3,"z":-2,"r":0,"g":"trailer","lines":1}
+1 72 40 -48 162 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-P {"t":"wh","c":"multi","x":1,"y":0,"z":0,"r":0,"g":"trailer","lines":1}
+1 72 40 -24 142 1 0 0 0 1 0 0 0 1 30000.dat
+0 !BUDUJEMO-P {"t":"wheel","c":"black","x":1,"y":0,"z":0,"side":"l","g":"trailer","lines":2}
+1 71 10 -14 142 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 10 -14 142 0 0 -1 0 1 0 1 0 0 61254.dat
+0 !BUDUJEMO-P {"t":"wheel","c":"black","x":1,"y":0,"z":0,"side":"r","g":"trailer","lines":2}
+1 71 70 -14 142 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 70 -14 142 0 0 1 0 1 0 -1 0 0 61254.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Повний причіп сіна","en":"A trailer full of hay"}
+0 !BUDUJEMO-P {"t":"b1x6","c":"yellow","x":0,"y":7,"z":0,"r":0,"g":"trailer","lines":1}
+1 14 10 -80 102 0 0 -1 0 1 0 1 0 0 3009.dat
+0 !BUDUJEMO-P {"t":"b1x6","c":"yellow","x":3,"y":7,"z":0,"r":0,"g":"trailer","lines":1}
+1 14 70 -80 102 0 0 -1 0 1 0 1 0 0 3009.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"lemon","x":0,"y":7,"z":-1,"r":1,"g":"trailer","lines":1}
+1 226 20 -80 172 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"lemon","x":2,"y":7,"z":-1,"r":1,"g":"trailer","lines":1}
+1 226 60 -80 172 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-P {"t":"b2x2","c":"yellow","x":1,"y":7,"z":0,"r":0,"g":"trailer","lines":1}
+1 14 40 -80 142 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-P {"t":"b2x2","c":"yellow","x":1,"y":7,"z":2,"r":0,"g":"trailer","lines":1}
+1 14 40 -80 102 1 0 0 0 1 0 0 0 1 3003.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"lemon","x":1,"y":10,"z":1,"r":1,"g":"trailer","lines":1}
+1 226 40 -104 132 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"lemon","x":1,"y":10,"z":2,"r":1,"g":"trailer","lines":1}
+1 226 40 -104 112 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP

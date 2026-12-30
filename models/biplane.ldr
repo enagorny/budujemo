@@ -1,6 +1,6 @@
 0 Biplane (LEGO Classic 10696)
 0 Name: biplane.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Біплан «Кукурудзник»","en":"Biplane"},"emoji":"🛩️","blurb":{"uk":"Синьо-жовтий, як прапор України. Пропелер крутиться, колеса котяться","en":"Blue and yellow, like the flag of Ukraine. The propeller spins and the wheels roll"},"level":4,"play":[{"g":"prop","spin":900}]}
 

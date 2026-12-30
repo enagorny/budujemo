@@ -1,0 +1,29 @@
+0 Chips (LEGO Classic 10696)
+0 Name: chips.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Картопля фрі","en":"Chips"},"emoji":"🍟","blurb":{"uk":"Остання паличка — завжди найсмачніша","en":"The last one is always the tastiest"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Червона коробка","en":"A red box"}
+1 320 20 -24 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 320 60 -24 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 320 40 -48 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 320 10 -48 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 320 70 -48 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 320 10 -56 -20 0 0 -1 0 1 0 1 0 0 3023.dat
+1 320 70 -56 -20 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Картопля","en":"The chips"}
+1 191 30 -72 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 226 50 -72 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 226 10 -80 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 191 70 -80 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Довга картопля","en":"Long chips"}
+1 226 30 -96 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 226 70 -104 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 14 10 -88 -20 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 14 30 -104 -20 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 14 50 -80 -20 0 0 -1 0 1 0 1 0 0 3069b.dat
+1 14 70 -112 -20 0 0 -1 0 1 0 1 0 0 3069b.dat
+0 STEP

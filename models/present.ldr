@@ -1,0 +1,32 @@
+0 Present (LEGO Classic 10696)
+0 Name: present.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Подарунок","en":"Present"},"emoji":"🎁","blurb":{"uk":"Кришка знімається — сховай усередині маленький сюрприз","en":"The lid comes off — hide a small surprise inside"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Дно і перший ряд стінок","en":"The bottom and the first row of walls"}
+1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 322 10 -32 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 70 -32 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 226 40 -32 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 226 40 -32 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Другий ряд. Поклади всередину сюрприз!","en":"The second row. Put a surprise inside!"}
+1 322 10 -56 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 70 -56 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 226 40 -56 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 226 40 -56 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кришка з жовтою стрічкою","en":"The lid with a yellow ribbon"}
+1 10 40 -64 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 322 10 -72 -40 0 0 -1 0 1 0 1 0 0 2431.dat
+1 322 70 -72 -40 0 0 -1 0 1 0 1 0 0 2431.dat
+1 14 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3069b.dat
+1 14 40 -72 -70 -1 0 0 0 1 0 0 0 -1 3069b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Рожевий бант","en":"A pink bow"}
+1 5 10 -96 -30 0 0 -1 0 1 0 1 0 0 6091.dat
+1 5 70 -96 -30 0 0 1 0 1 0 -1 0 0 6091.dat
+1 5 10 -96 -50 0 0 -1 0 1 0 1 0 0 6091.dat
+1 5 70 -96 -50 0 0 1 0 1 0 -1 0 0 6091.dat
+0 STEP

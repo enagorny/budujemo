@@ -1,6 +1,6 @@
 0 Elephant (LEGO Classic 10696)
 0 Name: elephant.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Слоник","en":"Elephant"},"emoji":"🐘","blurb":{"uk":"Великі вуха, бивні і хобот догори","en":"Big ears, tusks and a curled-up trunk"},"level":2}
 
@@ -71,7 +71,7 @@
 1 322 40 -160 -130 -1 0 0 0 1 0 0 0 -1 2431.dat
 1 322 40 -160 -150 -1 0 0 0 1 0 0 0 -1 2431.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Білі бивні","en":"White tusks"}
+0 !BUDUJEMO-STEP {"uk":"Білі бивні — чіпляй знизу","en":"White tusks — from below"}
 1 15 10 -96 -150 1 0 0 0 1 0 0 0 1 49668.dat
 1 15 70 -96 -150 1 0 0 0 1 0 0 0 1 49668.dat
 0 STEP

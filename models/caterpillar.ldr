@@ -1,0 +1,38 @@
+0 Caterpillar (LEGO Classic 10696)
+0 Name: caterpillar.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Гусеничка","en":"Caterpillar"},"emoji":"🐛","blurb":{"uk":"Снідає листочком, обідає листочком і мріє про крила","en":"A leaf for breakfast, a leaf for lunch and a dream of wings"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Круглий горбатий тулуб","en":"A round, bumpy body"}
+1 2 80 -16 -20 -1 0 0 0 1 0 0 0 -1 3034.dat
+1 14 20 -40 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 2 60 -40 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 14 60 -64 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 14 100 -40 -20 1 0 0 0 1 0 0 0 1 6143.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Світла шия","en":"A light neck"}
+1 326 130 -40 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 326 150 -40 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 27 140 -64 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Голова і жовті очі","en":"The head and yellow eyes"}
+1 27 140 -64 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 2 110 -64 -30 1 0 0 0 1 0 0 0 1 4070.dat
+1 27 130 -88 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 170 -64 -30 1 0 0 0 1 0 0 0 1 4070.dat
+1 27 150 -88 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 14 110 -54 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 14 170 -54 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Потилиця і ріжки","en":"The back of the head, and the feelers"}
+1 2 130 -88 -10 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 150 -88 -10 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 484 130 -112 -30 1 0 0 0 1 0 0 0 1 3062b.dat
+1 484 150 -112 -30 1 0 0 0 1 0 0 0 1 3062b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Маленькі ніжки — чіпляй знизу","en":"Little feet — from below"}
+1 85 30 -8 -20 0 0 -1 0 1 0 1 0 0 3023.dat
+1 85 90 -8 -20 0 0 -1 0 1 0 1 0 0 3023.dat
+1 85 150 -8 -20 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP

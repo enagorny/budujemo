@@ -1,6 +1,6 @@
 0 Mega Mech (LEGO Classic 10696)
 0 Name: mech.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Мегаробот","en":"Mega Mech"},"emoji":"🦾","blurb":{"uk":"Скляна кабіна, гармата і клешня. Талія крутиться, руки піднімаються","en":"A glass cockpit, a cannon and a claw. The waist turns and the arms lift"},"level":4,"play":[{"g":"torso","to":35,"ms":900},{"g":"gunarm","to":-20,"ms":700},{"g":"torso","to":-35,"ms":1300},{"g":"clawarm","to":-20,"ms":700}]}
 

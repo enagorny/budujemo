@@ -1,0 +1,40 @@
+0 Volcano (LEGO Classic 10696)
+0 Name: volcano.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Вулкан","en":"Volcano"},"emoji":"🌋","blurb":{"uk":"Гуркоче, а з жерла тече гаряча лава","en":"It rumbles, and hot lava runs out of it"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Сіра земля і червона лава всередині","en":"Grey ground, and red lava inside"}
+1 72 60 -8 -60 -1 0 0 0 1 0 0 0 -1 3036.dat
+1 4 60 -32 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 4 60 -56 -60 1 0 0 0 1 0 0 0 1 6143.dat
+1 4 60 -80 -60 1 0 0 0 1 0 0 0 1 6143.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Круті схили","en":"Steep sides"}
+1 71 30 -80 -60 0 0 1 0 1 0 -1 0 0 3684c.dat
+1 71 90 -80 -60 0 0 -1 0 1 0 1 0 0 3684c.dat
+1 71 50 -80 -30 -1 0 0 0 1 0 0 0 -1 4460b.dat
+1 71 70 -80 -30 -1 0 0 0 1 0 0 0 -1 4460b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чорне каміння довкола","en":"Black rocks all around"}
+1 0 30 -32 -10 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 0 90 -32 -10 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 0 30 -32 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 0 90 -32 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 0 30 -32 -90 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 0 90 -32 -90 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 0 30 -32 -110 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 0 90 -32 -110 0 0 -1 0 1 0 1 0 0 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Лава тече вниз","en":"Lava runs down"}
+1 25 60 -32 -90 1 0 0 0 1 0 0 0 1 3039.dat
+1 191 60 -56 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Виверження!","en":"It erupts!"}
+1 46 60 -104 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 46 60 -104 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 50 -104 -50 0 0 1 0 1 0 -1 0 0 54200.dat
+1 25 70 -104 -70 0 0 -1 0 1 0 1 0 0 54200.dat
+1 36 70 -112 -50 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 50 -112 -70 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP

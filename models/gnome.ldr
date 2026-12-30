@@ -1,0 +1,37 @@
+0 Gnome (LEGO Classic 10696)
+0 Name: gnome.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Гномик","en":"Gnome"},"emoji":"🧙","blurb":{"uk":"Шапка сповзла на очі — видно тільки ніс і бороду","en":"The hat has slipped over the eyes — you see only a nose and a beard"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Темно-сірі штанці","en":"Dark grey trousers"}
+1 72 40 -24 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 72 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чобітки — чіпляй знизу","en":"Boots — from below"}
+1 484 10 -24 -30 1 0 0 0 1 0 0 0 1 3040b.dat
+1 484 70 -24 -30 1 0 0 0 1 0 0 0 1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Довга сіра борода","en":"A long grey beard"}
+1 71 30 -48 -70 1 0 0 0 1 0 0 0 1 50950.dat
+1 71 50 -48 -70 1 0 0 0 1 0 0 0 1 50950.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Синя куртка","en":"A blue jacket"}
+1 1 40 -72 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 40 -72 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Великий ніс — він висить під краєм шапки","en":"A big nose — it hangs from the rim of the hat"}
+1 191 40 -72 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 40 -80 -40 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Синя шапка","en":"A blue hat"}
+1 1 40 -104 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 40 -104 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 30 -128 -40 0 0 1 0 1 0 -1 0 0 3039.dat
+1 1 50 -128 -40 0 0 -1 0 1 0 1 0 0 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кінчик із жовтим помпоном","en":"The tip with a yellow pompom"}
+1 321 30 -152 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 321 50 -152 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 14 30 -160 -30 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP

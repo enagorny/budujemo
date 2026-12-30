@@ -1,0 +1,50 @@
+0 Wizard (LEGO Classic 10696)
+0 Name: wizard.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Чарівник","en":"Wizard"},"emoji":"🧙","blurb":{"uk":"Його посох світиться в темряві","en":"His staff glows in the dark"},"level":1}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"star","kind":"fixed","host":"tip","hc":"stud","cc":{"cell":[0,0,0]}},{"angle":0,"g":"staff","host":"hand","hc":{"side":[4,1]},"cc":{"cell":[0,0,4]},"kind":"fixed"}]
+
+0 !BUDUJEMO-STEP {"uk":"Синя мантія","en":"A blue robe"}
+1 1 40 -32 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 40 -56 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 40 -80 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 1 40 -80 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Сірий комір і фіолетові плечі","en":"A grey collar and purple shoulders"}
+1 71 40 -88 -40 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 85 0 -88 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 85 40 -88 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 85 80 -88 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Борода аж до землі, руки та долоня для посоха — чіпляй знизу","en":"A beard down to the ground, the arms and a hand for the staff — from below"}
+1 71 30 -80 -50 1 0 0 0 1 0 0 0 1 4460b.dat
+1 71 50 -80 -50 1 0 0 0 1 0 0 0 1 4460b.dat
+1 1 -10 -80 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 1 90 -80 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+0 !BUDUJEMO-P {"t":"b1x1s","c":"skyBlue","x":4,"y":4,"z":1,"r":0,"n":"hand","lines":1}
+1 321 90 -56 -30 1 0 0 0 1 0 0 0 1 87087.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Обличчя із сонними очима","en":"The face, with sleepy eyes"}
+1 191 10 -112 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 191 70 -112 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 226 40 -112 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 321 30 -112 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 30 -102 -60 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+1 321 50 -112 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 50 -102 -60 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гостроверхий капелюх і чарівний посох","en":"A pointed hat and a magic staff"}
+1 1 40 -120 -20 1 0 0 0 1 0 0 0 1 3031.dat
+1 85 40 -144 -20 1 0 0 0 1 0 0 0 1 6143.dat
+1 85 40 -168 -20 1 0 0 0 1 0 0 0 1 6143.dat
+0 !BUDUJEMO-P {"t":"j22","c":"blue","x":1,"y":21,"z":0,"r":0,"n":"tip","lines":1}
+1 1 40 -176 -20 1 0 0 0 1 0 0 0 1 87580.dat
+0 !BUDUJEMO-P {"t":"cone","c":"magenta","x":0,"y":0,"z":0,"r":0,"g":"star","lines":1}
+1 26 40 -200 -20 1 0 0 0 1 0 0 0 1 4589.dat
+0 !BUDUJEMO-P {"t":"p1x6","c":"turquoise","x":0,"y":0,"z":0,"r":0,"g":"staff","lines":1}
+1 322 90 -76 -48 0 0 -1 -1 0 0 0 1 0 3666.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"transRed","x":0,"y":1,"z":0,"r":0,"g":"staff","lines":1}
+1 36 90 -126 -56 1 0 0 0 0 -1 0 1 0 6141.dat
+0 STEP

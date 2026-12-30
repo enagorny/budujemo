@@ -1,0 +1,65 @@
+0 Christmas Tree (LEGO Classic 10696)
+0 Name: christmastree.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Ялинка","en":"Christmas Tree"},"emoji":"🎄","blurb":{"uk":"З гірляндами, білою зіркою і подарунками під гілками","en":"With garlands, a white star and presents under its branches"},"level":2}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"tip","kind":"fixed","host":"jumper","hc":"stud","cc":{"cell":[0,0,0]}},{"angle":0,"g":"star","host":"peak","hc":{"side":[0,0]},"cc":{"cell":[1,0,1]},"kind":"fixed"}]
+
+0 !BUDUJEMO-STEP {"uk":"Найдовші гілки і червона пластина","en":"The longest branches and a red plate"}
+1 2 80 -32 -40 -1 0 0 0 1 0 0 0 -1 3034.dat
+1 2 80 -56 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 2 30 -56 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 130 -56 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 2 30 -56 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 2 130 -56 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 4 80 -64 -60 1 0 0 0 1 0 0 0 1 3022.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Стовбур, передня гілка і два подарунки — чіпляй знизу","en":"The trunk, the front branch and two presents — from below"}
+1 70 80 -24 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 5 40 -24 -60 1 0 0 0 1 0 0 0 1 3003.dat
+1 14 120 -24 -60 1 0 0 0 1 0 0 0 1 3003.dat
+1 2 70 -56 -70 1 0 0 0 1 0 0 0 1 4286.dat
+1 2 90 -56 -70 1 0 0 0 1 0 0 0 1 4286.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Стрічки на подарунки, гірлянда і білі кульки","en":"Ribbons for the presents, a garland and white baubles"}
+1 4 40 -32 -70 -1 0 0 0 1 0 0 0 -1 2412b.dat
+1 4 120 -32 -70 -1 0 0 0 1 0 0 0 -1 2412b.dat
+1 272 80 -64 -30 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 15 70 -72 -70 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 90 -72 -70 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Другий ряд гілок","en":"The second row of branches"}
+1 27 80 -72 -40 -1 0 0 0 1 0 0 0 -1 3795.dat
+1 27 50 -96 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 27 110 -96 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 288 50 -96 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 288 110 -96 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 2 80 -96 -40 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ще гірлянда і трошки снігу","en":"Another garland and a little snow"}
+1 4 80 -104 -60 1 0 0 0 1 0 0 0 1 3022.dat
+1 272 80 -104 -30 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 323 80 -104 -70 1 0 0 0 1 0 0 0 1 85984.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Третій ряд гілок","en":"The third row of branches"}
+1 14 80 -112 -30 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 14 80 -112 -50 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 288 50 -112 -30 0 0 1 0 1 0 -1 0 0 54200.dat
+1 288 110 -112 -30 0 0 -1 0 1 0 1 0 0 54200.dat
+1 288 50 -112 -50 0 0 1 0 1 0 -1 0 0 54200.dat
+1 288 110 -112 -50 0 0 -1 0 1 0 1 0 0 54200.dat
+1 2 80 -136 -40 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Верхівка і зірка","en":"The tip and the star"}
+0 !BUDUJEMO-P {"t":"j22","c":"lime","x":3,"y":17,"z":1,"r":0,"n":"jumper","lines":1}
+1 27 80 -144 -40 1 0 0 0 1 0 0 0 1 87580.dat
+0 !BUDUJEMO-P {"t":"hl","c":"green","x":0,"y":0,"z":0,"r":0,"g":"tip","lines":1}
+1 2 80 -168 -40 1 0 0 0 1 0 0 0 1 4070.dat
+0 !BUDUJEMO-P {"t":"hl","c":"green","x":0,"y":3,"z":0,"r":0,"g":"tip","n":"peak","lines":1}
+1 2 80 -192 -40 1 0 0 0 1 0 0 0 1 4070.dat
+0 !BUDUJEMO-P {"t":"cross3","c":"white","x":0,"y":0,"z":0,"r":0,"g":"star","lines":1}
+1 15 80 -182 -58 1 0 0 0 0 -1 0 1 0 15397.dat
+0 !BUDUJEMO-P {"t":"rp1","c":"yellow","x":1,"y":1,"z":1,"r":0,"g":"star","lines":1}
+1 14 80 -182 -66 1 0 0 0 0 -1 0 1 0 6141.dat
+0 STEP

@@ -1,6 +1,6 @@
 0 Dump Truck (LEGO Classic 10696)
 0 Name: truck.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Самоскид","en":"Dump Truck"},"emoji":"🚚","blurb":{"uk":"Велика вантажівка на шести колесах — кузов перекидається!","en":"A big truck on six wheels — the bed tips up!"},"level":3,"play":[{"g":"bed","to":50,"ms":1400},{"g":"bed","to":0,"ms":1200}]}
 

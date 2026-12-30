@@ -1,6 +1,6 @@
 0 Fairy-tale Castle (LEGO Classic 10696)
 0 Name: castle.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Казковий замок","en":"Fairy-tale Castle"},"emoji":"🏰","blurb":{"uk":"Міст піднімається, у рові лежить крокодил, а у вікні живе привид","en":"The bridge lifts, a crocodile lies in the moat and a ghost lives at the window"},"level":4,"play":[{"g":"bridge","to":-88,"ms":1300}]}
 
@@ -145,16 +145,16 @@
 0 !BUDUJEMO-STEP {"uk":"Міст: біла ручка клацає в чорний затискач","en":"The bridge: the white handle clicks into the black clip"}
 0 !BUDUJEMO-P {"t":"barp","c":"white","x":0,"y":0,"z":0,"r":2,"g":"bridge","n":"bridgebar","lines":1}
 1 15 150 -29.902 -120.066 0 0 -1 -0.07 0.998 0 0.998 0.07 0 60478.dat
-0 !BUDUJEMO-P {"t":"p1x2","c":"darkRed","x":0,"y":0,"z":2,"r":0,"g":"bridge","lines":1}
-1 320 150 -27.112 -159.969 0 0 -1 -0.07 0.998 0 0.998 0.07 0 3023.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkRed","x":1,"y":0,"z":0,"r":0,"g":"bridge","lines":1}
 1 320 170 -28.507 -140.018 0 0 -1 -0.07 0.998 0 0.998 0.07 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-1,"y":1,"z":0,"r":1,"g":"bridge","lines":1}
 1 484 160 -38.581 -110.649 -1 0 0 0 0.998 0.07 0 0.07 -0.998 3710.dat
-0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-1,"y":1,"z":1,"r":1,"g":"bridge","lines":1}
-1 484 160 -37.185 -130.6 -1 0 0 0 0.998 0.07 0 0.07 -0.998 3710.dat
+0 !BUDUJEMO-P {"t":"p1x2","c":"darkRed","x":0,"y":0,"z":2,"r":0,"g":"bridge","lines":1}
+1 320 150 -27.112 -159.969 0 0 -1 -0.07 0.998 0 0.998 0.07 0 3023.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-1,"y":1,"z":2,"r":1,"g":"bridge","lines":1}
 1 484 160 -35.79 -150.551 -1 0 0 0 0.998 0.07 0 0.07 -0.998 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-1,"y":1,"z":1,"r":1,"g":"bridge","lines":1}
+1 484 160 -37.185 -130.6 -1 0 0 0 0.998 0.07 0 0.07 -0.998 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":-1,"y":1,"z":3,"r":1,"g":"bridge","lines":1}
 1 484 160 -34.395 -170.503 -1 0 0 0 0.998 0.07 0 0.07 -0.998 3710.dat
 0 STEP

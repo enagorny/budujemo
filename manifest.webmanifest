@@ -1,7 +1,7 @@
 {
-  "name": "Будуємо! — LEGO Classic 10696",
+  "name": "Будуємо!",
   "short_name": "Будуємо!",
-  "description": "Покрокові 3D-інструкції для LEGO Classic 10696",
+  "description": "Покрокові 3D-інструкції для набору LEGO® Classic 10696",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -10,8 +10,8 @@
   "theme_color": "#ffcf00",
   "lang": "uk",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icons/box-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/box-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/box-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

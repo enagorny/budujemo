@@ -1,6 +1,6 @@
 0 Excavator (LEGO Classic 10696)
 0 Name: excavator.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Екскаватор","en":"Excavator"},"emoji":"🚜","blurb":{"uk":"Кабіна обертається, стріла і ківш рухаються","en":"The cab turns, the boom and bucket move"},"level":3,"play":[{"g":"boom","to":-10,"ms":900},{"g":"stick","to":160,"ms":700},{"g":"bucket","to":55,"ms":600},{"g":"boom","to":-55,"ms":900},{"g":"cab","to":40,"ms":1400},{"g":"bucket","to":-25,"ms":600},{"g":"cab","to":-40,"ms":1400},{"g":"stick","to":135,"ms":700},{"g":"boom","to":-35,"ms":700},{"g":"bucket","to":30,"ms":500}]}
 
@@ -84,10 +84,10 @@
 0 !BUDUJEMO-STEP {"uk":"Рукоять: цеглинка з ручкою в затискач на кінці стріли","en":"The stick: a brick with a handle into the clip at the boom’s end"}
 0 !BUDUJEMO-P {"t":"barb","c":"black","x":0,"y":0,"z":0,"r":0,"g":"stick","n":"stickbar","lines":1}
 1 0 -76.21 -159.811 -257.886 -0.766 0.633 0.112 0 -0.174 0.985 0.643 0.754 0.133 30236.dat
-0 !BUDUJEMO-P {"t":"p2x3","c":"yellow","x":0,"y":3,"z":-5,"r":0,"g":"stick","lines":1}
-1 14 -72.345 -79.637 -253.279 0.112 0.633 0.766 0.985 -0.174 0 0.133 0.754 -0.643 3021.dat
 0 !BUDUJEMO-P {"t":"p2x3","c":"yellow","x":0,"y":3,"z":-2,"r":0,"g":"stick","lines":1}
 1 14 -79.042 -138.726 -261.261 0.112 0.633 0.766 0.985 -0.174 0 0.133 0.754 -0.643 3021.dat
+0 !BUDUJEMO-P {"t":"p2x3","c":"yellow","x":0,"y":3,"z":-5,"r":0,"g":"stick","lines":1}
+1 14 -72.345 -79.637 -253.279 0.112 0.633 0.766 0.985 -0.174 0 0.133 0.754 -0.643 3021.dat
 0 !BUDUJEMO-P {"t":"p1x3","c":"tan","x":0,"y":4,"z":-4,"r":0,"g":"stick","lines":1}
 1 19 -71.981 -97.944 -268.403 0.112 0.633 0.766 0.985 -0.174 0 0.133 0.754 -0.643 3623.dat
 0 !BUDUJEMO-P {"t":"p1x3","c":"tan","x":1,"y":4,"z":-4,"r":0,"g":"stick","lines":1}

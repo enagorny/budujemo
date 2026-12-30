@@ -1,0 +1,45 @@
+0 Ship’s Cat (LEGO Classic 10696)
+0 Name: shipcat.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Корабельний кіт","en":"Ship’s Cat"},"emoji":"🐈","blurb":{"uk":"Справжній моряк, тільки води боїться","en":"A real sailor, but afraid of water"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Помаранчеві лапи і смугаста сорочка","en":"Orange paws and a striped shirt"}
+1 25 10 -24 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 70 -24 -30 0 0 -1 0 1 0 1 0 0 3622.dat
+1 321 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 60 -56 -20 -1 0 0 0 1 0 0 0 -1 3795.dat
+1 321 40 -80 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвіст стоїть, як щогла","en":"The tail stands up like a mast"}
+1 25 110 -80 -20 0 0 1 0 1 0 -1 0 0 3039.dat
+1 25 110 -104 -10 1 0 0 0 1 0 0 0 1 3005.dat
+1 25 110 -128 -10 1 0 0 0 1 0 0 0 1 3005.dat
+1 25 110 -152 -10 1 0 0 0 1 0 0 0 1 3005.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білий комір і червона хустка","en":"A white collar and a red scarf"}
+1 15 40 -88 0 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 15 40 -88 -40 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 4 20 -96 -50 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 4 60 -96 -50 -1 0 0 0 1 0 0 0 -1 3023.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Голова й довгі вуса","en":"The head and long whiskers"}
+1 25 20 -112 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 60 -112 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 20 -112 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 60 -112 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 0 40 -120 -30 1 0 0 0 1 0 0 0 1 2926.dat
+1 25 40 -136 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Одне око сонне, на другому пов’язка","en":"One sleepy eye, a patch on the other"}
+1 323 30 -144 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 323 50 -144 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 30 -134 -60 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+1 0 50 -134 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 25 10 -144 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 25 70 -144 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Гострі вушка","en":"Pointed ears"}
+1 25 10 -168 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 25 70 -168 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+0 STEP

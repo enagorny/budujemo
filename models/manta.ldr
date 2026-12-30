@@ -1,0 +1,31 @@
+0 Manta Ray (LEGO Classic 10696)
+0 Name: manta.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Скат","en":"Manta Ray"},"emoji":"🪁","blurb":{"uk":"Махає плавцями, мов крилами","en":"It flaps its fins like wings"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Плаский тулуб","en":"A flat body"}
+1 272 0 -8 -20 -1 0 0 0 1 0 0 0 -1 3032.dat
+1 31 10 -32 -20 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Довгі плавці посередині","en":"Long fins in the middle"}
+1 31 -40 -32 -10 0 0 1 0 1 0 -1 0 0 61678.dat
+1 31 60 -32 -10 0 0 -1 0 1 0 1 0 0 61678.dat
+1 31 -40 -32 -30 0 0 1 0 1 0 -1 0 0 61678.dat
+1 31 60 -32 -30 0 0 -1 0 1 0 1 0 0 61678.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Коротші плавці спереду і ззаду","en":"Shorter fins at the front and at the back"}
+1 71 -30 -32 10 0 0 1 0 1 0 -1 0 0 50950.dat
+1 71 50 -32 10 0 0 -1 0 1 0 1 0 0 50950.dat
+1 71 -30 -32 -50 0 0 1 0 1 0 -1 0 0 50950.dat
+1 71 50 -32 -50 0 0 -1 0 1 0 1 0 0 50950.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Довгий тонкий хвіст","en":"A long thin tail"}
+1 322 10 -40 20 0 0 -1 0 1 0 1 0 0 3666.dat
+1 322 10 -48 100 0 0 -1 0 1 0 1 0 0 3666.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білі очі","en":"White eyes"}
+1 19 10 -40 -50 -1 0 0 0 1 0 0 0 -1 3623.dat
+1 15 -10 -48 -50 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 30 -48 -50 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP

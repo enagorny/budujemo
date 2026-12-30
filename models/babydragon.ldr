@@ -1,0 +1,29 @@
+0 Baby Dragon (LEGO Classic 10696)
+0 Name: babydragon.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Дракончик","en":"Baby Dragon"},"emoji":"🐉","blurb":{"uk":"Ще не вміє дихати вогнем, тільки чхає","en":"Cannot breathe fire yet, only sneeze"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Зелене тіло, голова і хвіст","en":"A green body, the head and the tail"}
+1 27 20 -32 0 0 0 -1 0 1 0 1 0 0 3795.dat
+1 27 20 -56 -20 0 0 -1 0 1 0 1 0 0 3001.dat
+1 27 20 -80 -60 0 0 -1 0 1 0 1 0 0 3001.dat
+1 27 10 -56 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 27 30 -56 30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Лапи — чіпляй знизу","en":"The feet — from below"}
+1 288 10 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 288 30 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 288 20 -24 10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Великі очі, крильця та червоні гребінці","en":"Big eyes, little wings and red spikes"}
+1 323 10 -104 -50 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 10 -94 -80 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+1 323 30 -104 -50 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 30 -94 -80 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+1 27 20 -104 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 4 20 -104 -30 -1 0 0 0 1 0 0 0 -1 85984.dat
+1 4 0 -56 -10 0 0 1 0 1 0 -1 0 0 11477.dat
+1 4 40 -56 -10 0 0 -1 0 1 0 1 0 0 11477.dat
+1 4 20 -56 10 -1 0 0 0 1 0 0 0 -1 85984.dat
+0 STEP

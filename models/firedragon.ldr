@@ -1,6 +1,6 @@
 0 Fire Dragon (LEGO Classic 10696)
 0 Name: firedragon.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Вогняний дракон","en":"Fire Dragon"},"emoji":"🐲","blurb":{"uk":"Махає крилами, а в горлі вже світиться вогонь","en":"It flaps its wings, and fire already glows in its throat"},"level":4,"play":[[{"g":"leftwing","to":-55,"ms":450},{"g":"rightwing","to":-55,"ms":450}],[{"g":"leftwing","to":0,"ms":450},{"g":"rightwing","to":0,"ms":450}],[{"g":"leftwing","to":-55,"ms":450},{"g":"rightwing","to":-55,"ms":450}],[{"g":"leftwing","to":0,"ms":450},{"g":"rightwing","to":0,"ms":450}]]}
 
@@ -34,7 +34,7 @@
 1 27 10 -48 -40 0 0 -1 0 1 0 1 0 0 3004.dat
 1 27 70 -48 -40 0 0 -1 0 1 0 1 0 0 3004.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Чорні пазурі","en":"Black claws"}
+0 !BUDUJEMO-STEP {"uk":"Чорні пазурі — теж знизу","en":"Black claws — from below too"}
 1 0 -10 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
 1 0 10 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
 1 0 70 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
@@ -42,7 +42,7 @@
 1 0 10 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
 1 0 70 -24 -50 1 0 0 0 1 0 0 0 1 3040b.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Довгий хвіст спускається до землі","en":"The long tail goes down to the ground"}
+0 !BUDUJEMO-STEP {"uk":"Довгий хвіст до самої землі — теж знизу","en":"The long tail, down to the ground — from below too"}
 1 27 30 -48 100 0 0 -1 0 1 0 1 0 0 3010.dat
 1 27 50 -48 100 0 0 -1 0 1 0 1 0 0 3010.dat
 1 27 40 -24 140 0 0 -1 0 1 0 1 0 0 3001.dat
@@ -80,10 +80,10 @@
 0 !BUDUJEMO-STEP {"uk":"Кінець крила і його кістки","en":"The wing tip and its bones"}
 0 !BUDUJEMO-P {"t":"p2x3","c":"yellow","x":4,"y":2,"z":-1,"r":0,"g":"leftwing","lines":1}
 1 14 -120 -120 -30 0 0 1 0 1 0 -1 0 0 3021.dat
-0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":1,"y":3,"z":0,"r":0,"g":"leftwing","lines":1}
-1 484 -50 -128 0 0 0 1 0 1 0 -1 0 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":2,"y":3,"z":-1,"r":1,"g":"leftwing","lines":1}
 1 484 -100 -128 -50 1 0 0 0 1 0 0 0 1 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":1,"y":3,"z":0,"r":0,"g":"leftwing","lines":1}
+1 484 -50 -128 0 0 0 1 0 1 0 -1 0 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":4,"y":3,"z":0,"r":1,"g":"leftwing","lines":1}
 1 14 -140 -128 -30 1 0 0 0 1 0 0 0 1 3710.dat
 0 STEP
@@ -100,10 +100,10 @@
 0 !BUDUJEMO-STEP {"uk":"Кінець другого крила","en":"The tip of the second wing"}
 0 !BUDUJEMO-P {"t":"p2x3","c":"yellow","x":4,"y":3,"z":0,"r":0,"g":"rightwing","lines":1}
 1 14 200 -120 -20 0 0 -1 0 1 0 1 0 0 3021.dat
-0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":1,"y":4,"z":-2,"r":0,"g":"rightwing","lines":1}
-1 484 130 -128 10 0 0 -1 0 1 0 1 0 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":2,"y":4,"z":2,"r":1,"g":"rightwing","lines":1}
 1 484 180 -128 -40 -1 0 0 0 1 0 0 0 -1 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"darkOrange","x":1,"y":4,"z":-2,"r":0,"g":"rightwing","lines":1}
+1 484 130 -128 10 0 0 -1 0 1 0 1 0 0 3710.dat
 0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":4,"y":4,"z":1,"r":1,"g":"rightwing","lines":1}
 1 14 220 -128 -20 -1 0 0 0 1 0 0 0 -1 3710.dat
 0 STEP

@@ -1,0 +1,149 @@
+0 Christmas Train (LEGO Classic 10696)
+0 Name: christmastrain.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Різдвяний потяг","en":"Christmas Train"},"emoji":"🚂","blurb":{"uk":"Пихкає білою парою і везе цілий вагон подарунків","en":"It puffs white steam and pulls a wagon full of presents"},"level":3}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"headlight","host":"front","hc":{"side":[1,8]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":0,"g":"wagon","host":"socket","hc":"sock","child":"ball","cc":"ball","kind":"ball"}]
+
+0 !BUDUJEMO-STEP {"uk":"Червона рама паровоза і жовта підлога","en":"The red frame of the engine and a yellow floor"}
+1 4 40 -48 -80 0 0 -1 0 1 0 1 0 0 3007.dat
+1 14 40 -56 -100 0 0 -1 0 1 0 1 0 0 3035.dat
+1 71 40 -56 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Осі та снігоочисник — чіпляй знизу","en":"The axles and the snowplough — from below"}
+1 72 40 -24 -20 1 0 0 0 1 0 0 0 1 30000.dat
+1 72 40 -24 -80 1 0 0 0 1 0 0 0 1 30000.dat
+1 14 40 -24 -130 0 0 -1 0 1 0 1 0 0 3021.dat
+1 14 40 -16 -130 0 0 -1 0 1 0 1 0 0 3021.dat
+1 0 40 -8 -140 1 0 0 0 1 0 0 0 1 4600.dat
+1 320 40 -48 -170 1 0 0 0 1 0 0 0 1 3037.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Великі колеса ззаду, малі спереду","en":"Big wheels at the back, small ones at the front"}
+1 71 10 -14 -20 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 10 -14 -20 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 70 -14 -20 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 70 -14 -20 0 0 -1 0 1 0 1 0 0 61254.dat
+1 71 10 -14 -80 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 10 -14 -80 0 0 1 0 1 0 -1 0 0 61254.dat
+1 71 70 -14 -80 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 70 -14 -80 0 0 -1 0 1 0 1 0 0 61254.dat
+1 71 12 -3 -140 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 12 -3 -140 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 68 -3 -140 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 68 -3 -140 0 0 -1 0 1 0 1 0 0 87414.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Темно-зелений перед і темно-червона кабіна","en":"A dark green front and a dark red cab"}
+1 288 20 -80 -140 0 0 -1 0 1 0 1 0 0 3001.dat
+1 288 60 -80 -140 0 0 -1 0 1 0 1 0 0 3001.dat
+1 320 10 -80 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 320 70 -80 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 320 40 -80 -40 1 0 0 0 1 0 0 0 1 3003.dat
+1 320 20 -80 -80 1 0 0 0 1 0 0 0 1 3003.dat
+1 320 60 -80 -80 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Зчіпка для вагона","en":"The coupling for the wagon"}
+0 !BUDUJEMO-P {"t":"sock","c":"lightGrey","x":0,"y":6,"z":-1,"r":2,"n":"socket","lines":1}
+1 71 40 -56 10 -1 0 0 0 1 0 0 0 -1 3183c.dat
+1 320 10 -80 0 0 0 -1 0 1 0 1 0 0 3004.dat
+1 320 70 -80 0 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Зелений котел, ліхтарики і жовта фара","en":"The green boiler, small lamps and a yellow headlight"}
+1 2 40 -104 -120 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-P {"t":"b1x1s","c":"skyBlue","x":1,"y":10,"z":8,"r":0,"n":"front","lines":1}
+1 321 30 -104 -170 1 0 0 0 1 0 0 0 1 87087.dat
+1 321 50 -104 -170 1 0 0 0 1 0 0 0 1 87087.dat
+1 47 10 -88 -170 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 10 -88 -150 1 0 0 0 1 0 0 0 1 6141.dat
+1 47 70 -88 -170 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 70 -88 -150 1 0 0 0 1 0 0 0 1 6141.dat
+0 !BUDUJEMO-P {"t":"rp2","c":"yellow","x":0,"y":0,"z":0,"r":0,"g":"headlight","lines":1}
+1 14 40 -84 -188 1 0 0 0 0 -1 0 1 0 4032a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Вікна кабіни","en":"The windows of the cab"}
+1 0 10 -128 -20 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 70 -128 -20 0 0 -1 0 1 0 1 0 0 60032.dat
+1 0 10 -128 -60 0 0 1 0 1 0 -1 0 0 60032.dat
+1 0 70 -128 -60 0 0 -1 0 1 0 1 0 0 60032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Синій дах","en":"The blue roof"}
+1 272 40 -136 -20 -1 0 0 0 1 0 0 0 -1 87079.dat
+1 272 40 -136 -60 -1 0 0 0 1 0 0 0 -1 87079.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Труба, а з неї біла пара","en":"The chimney, and white steam out of it"}
+1 4 40 -128 -160 1 0 0 0 1 0 0 0 1 6143.dat
+1 0 40 -152 -160 1 0 0 0 1 0 0 0 1 92947.dat
+1 15 30 -200 -170 1 0 0 0 1 0 0 0 1 88292.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Вагон: кулька клацає у зчіпку","en":"The wagon: its ball clicks into the coupling"}
+0 !BUDUJEMO-P {"t":"b2x4","c":"blue","x":1,"y":3,"z":4,"r":0,"g":"wagon","lines":1}
+1 1 40 -48 82 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-P {"t":"ball","c":"black","x":0,"y":6,"z":7,"r":0,"g":"wagon","n":"ball","lines":1}
+1 0 40 -56 52 1 0 0 0 1 0 0 0 1 3184.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Підлога вагона","en":"The floor of the wagon"}
+0 !BUDUJEMO-P {"t":"b2x4","c":"blue","x":1,"y":3,"z":0,"r":0,"g":"wagon","lines":1}
+1 1 40 -48 162 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"lightGrey","x":0,"y":6,"z":3,"r":1,"g":"wagon","lines":1}
+1 71 40 -56 122 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"lightGrey","x":0,"y":6,"z":5,"r":1,"g":"wagon","lines":1}
+1 71 40 -56 82 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"black","x":0,"y":6,"z":1,"r":1,"g":"wagon","lines":1}
+1 0 40 -56 162 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Колеса вагона — теж знизу","en":"The wheels of the wagon — from below too"}
+0 !BUDUJEMO-P {"t":"wh","c":"multi","x":1,"y":0,"z":1,"r":0,"g":"wagon","lines":1}
+1 72 40 -24 162 1 0 0 0 1 0 0 0 1 30000.dat
+0 !BUDUJEMO-P {"t":"wh","c":"multi","x":1,"y":0,"z":5,"r":0,"g":"wagon","lines":1}
+1 72 40 -24 82 1 0 0 0 1 0 0 0 1 30000.dat
+0 !BUDUJEMO-P {"t":"wheel","c":"black","x":1,"y":0,"z":1,"side":"l","g":"wagon","lines":2}
+1 71 10 -14 162 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 10 -14 162 0 0 -1 0 1 0 1 0 0 61254.dat
+0 !BUDUJEMO-P {"t":"wheel","c":"black","x":1,"y":0,"z":1,"side":"r","g":"wagon","lines":2}
+1 71 70 -14 162 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 70 -14 162 0 0 1 0 1 0 -1 0 0 61254.dat
+0 !BUDUJEMO-P {"t":"wheel","c":"black","x":1,"y":0,"z":5,"side":"l","g":"wagon","lines":2}
+1 71 10 -14 82 0 0 -1 0 1 0 1 0 0 13971.dat
+1 0 10 -14 82 0 0 -1 0 1 0 1 0 0 61254.dat
+0 !BUDUJEMO-P {"t":"wheel","c":"black","x":1,"y":0,"z":5,"side":"r","g":"wagon","lines":2}
+1 71 70 -14 82 0 0 1 0 1 0 -1 0 0 13971.dat
+1 0 70 -14 82 0 0 1 0 1 0 -1 0 0 61254.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Стінки і перші подарунки між ними","en":"The walls, and the first presents between them"}
+0 !BUDUJEMO-P {"t":"b1x6","c":"yellow","x":0,"y":7,"z":2,"r":0,"g":"wagon","lines":1}
+1 14 10 -80 102 0 0 -1 0 1 0 1 0 0 3009.dat
+0 !BUDUJEMO-P {"t":"b1x6","c":"yellow","x":3,"y":7,"z":2,"r":0,"g":"wagon","lines":1}
+1 14 70 -80 102 0 0 -1 0 1 0 1 0 0 3009.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"orange","x":0,"y":7,"z":1,"r":1,"g":"wagon","lines":1}
+1 25 20 -80 172 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"orange","x":2,"y":7,"z":1,"r":1,"g":"wagon","lines":1}
+1 25 60 -80 172 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-P {"t":"b2x4","c":"lightPink","x":1,"y":7,"z":2,"r":0,"g":"wagon","lines":1}
+1 29 40 -80 122 0 0 -1 0 1 0 1 0 0 3001.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"lime","x":1,"y":7,"z":6,"r":1,"g":"wagon","lines":1}
+1 27 40 -80 72 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-P {"t":"b1x2","c":"lime","x":1,"y":7,"z":7,"r":1,"g":"wagon","lines":1}
+1 27 40 -80 52 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Блакитний подарунок зі стрічкою і малиновий","en":"A sky-blue present with a ribbon, and a magenta one"}
+0 !BUDUJEMO-P {"t":"b2x4","c":"skyBlue","x":0,"y":10,"z":1,"r":1,"g":"wagon","lines":1}
+1 321 40 -104 162 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 !BUDUJEMO-P {"t":"t1x2","c":"yellow","x":1,"y":13,"z":1,"r":1,"g":"wagon","lines":1}
+1 14 40 -112 172 -1 0 0 0 1 0 0 0 -1 3069b.dat
+0 !BUDUJEMO-P {"t":"t1x2","c":"yellow","x":1,"y":13,"z":2,"r":1,"g":"wagon","lines":1}
+1 14 40 -112 152 -1 0 0 0 1 0 0 0 -1 3069b.dat
+0 !BUDUJEMO-P {"t":"b1x4","c":"magenta","x":2,"y":10,"z":3,"r":0,"g":"wagon","lines":1}
+1 26 50 -104 102 0 0 -1 0 1 0 1 0 0 3010.dat
+0 !BUDUJEMO-P {"t":"b1x4","c":"magenta","x":3,"y":10,"z":3,"r":0,"g":"wagon","lines":1}
+1 26 70 -104 102 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Коричневий подарунок з бантом","en":"A brown present with a bow"}
+0 !BUDUJEMO-P {"t":"b2x3","c":"brown","x":0,"y":10,"z":3,"r":0,"g":"wagon","lines":1}
+1 70 20 -104 112 0 0 -1 0 1 0 1 0 0 3002.dat
+0 !BUDUJEMO-P {"t":"rtop","c":"turquoise","x":-1,"y":13,"z":4,"r":3,"g":"wagon","lines":1}
+1 322 -10 -136 112 0 0 -1 0 1 0 1 0 0 6091.dat
+0 !BUDUJEMO-P {"t":"rtop","c":"turquoise","x":1,"y":13,"z":4,"r":1,"g":"wagon","lines":1}
+1 322 50 -136 112 0 0 1 0 1 0 -1 0 0 6091.dat
+0 !BUDUJEMO-P {"t":"t1x4","c":"lime","x":0,"y":13,"z":6,"r":1,"g":"wagon","lines":1}
+1 27 40 -112 72 -1 0 0 0 1 0 0 0 -1 2431.dat
+0 STEP

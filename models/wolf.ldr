@@ -1,0 +1,30 @@
+0 Little Wolf (LEGO Classic 10696)
+0 Name: wolf.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Вовчик-братик","en":"Little Wolf"},"emoji":"🐺","blurb":{"uk":"Клацає зубами, та зовсім не злий","en":"He snaps his teeth, but he is not bad at all"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Сірий тулуб і довга морда","en":"A grey body and a long face"}
+1 72 20 -48 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 72 20 -72 -80 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Лапи та білі зуби — чіпляй знизу","en":"The paws and white teeth — from below"}
+1 72 10 -24 -10 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 10 -24 -70 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 15 10 -48 -110 1 0 0 0 1 0 0 0 1 6141.dat
+1 72 30 -24 -10 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 30 -24 -70 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 15 30 -48 -110 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Жовті очі та гострі вуха","en":"Yellow eyes and pointed ears"}
+1 72 10 -96 -70 1 0 0 0 1 0 0 0 1 4070.dat
+1 14 10 -86 -100 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 72 10 -120 -70 1 0 0 0 1 0 0 0 1 4589.dat
+1 72 30 -96 -70 1 0 0 0 1 0 0 0 1 4070.dat
+1 14 30 -86 -100 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 72 30 -120 -70 1 0 0 0 1 0 0 0 1 4589.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Пухнастий хвіст","en":"A fluffy tail"}
+1 71 10 -72 10 -1 0 0 0 1 0 0 0 -1 50950.dat
+1 71 30 -72 10 -1 0 0 0 1 0 0 0 -1 50950.dat
+0 STEP

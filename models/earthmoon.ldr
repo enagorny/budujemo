@@ -1,0 +1,47 @@
+0 Earth and Moon (LEGO Classic 10696)
+0 Name: earthmoon.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Земля і Місяць","en":"Earth and Moon"},"emoji":"🌍","blurb":{"uk":"Земля дрімає, а Місяць кружляє навколо неї","en":"The Earth dozes while the Moon travels round it"},"level":1}
+
+0 !BUDUJEMO-JOINTS [{"angle":-30,"g":"moon","kind":"turn","host":"pole","hc":"stud","cc":{"cell":[0,0,0]}}]
+
+0 !BUDUJEMO-STEP {"uk":"Підставка і нижня половина Землі","en":"The stand and the lower half of the Earth"}
+1 0 40 -24 -40 1 0 0 0 1 0 0 0 1 92947.dat
+1 1 30 -48 -20 0 0 1 0 1 0 -1 0 0 3660a.dat
+1 2 30 -48 -60 0 0 1 0 1 0 -1 0 0 3660a.dat
+1 1 50 -48 -60 0 0 -1 0 1 0 1 0 0 3660a.dat
+1 2 50 -48 -20 0 0 -1 0 1 0 1 0 0 3660a.dat
+1 1 40 -72 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 40 -72 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Сонне обличчя","en":"A sleepy face"}
+1 1 10 -72 -70 1 0 0 0 1 0 0 0 1 3005.dat
+1 1 70 -72 -70 1 0 0 0 1 0 0 0 1 3005.dat
+1 323 30 -72 -70 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 30 -62 -100 -1 0 0 0 0 0.4 0 2.5 0 98138p0c.dat
+1 323 50 -72 -70 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 50 -62 -100 -1 0 0 0 0 0.4 0 2.5 0 98138p0c.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Синє море і зелені материки","en":"Blue sea and green continents"}
+1 1 40 -96 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 2 20 -96 -40 1 0 0 0 1 0 0 0 1 3003.dat
+1 2 60 -96 -40 1 0 0 0 1 0 0 0 1 3003.dat
+1 1 40 -96 -70 -1 0 0 0 1 0 0 0 -1 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Верхня половина","en":"The upper half"}
+1 1 20 -120 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 1 60 -120 -30 -1 0 0 0 1 0 0 0 -1 3039.dat
+1 2 10 -120 -30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 2 30 -120 -30 -1 0 0 0 1 0 0 0 -1 3040b.dat
+1 2 50 -120 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+1 2 70 -120 -50 1 0 0 0 1 0 0 0 1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Жовтий Місяць. Покрути його навколо Землі","en":"A yellow Moon. Turn it round the Earth"}
+0 !BUDUJEMO-P {"t":"j22","c":"blue","x":1,"y":15,"z":1,"r":0,"n":"pole","lines":1}
+1 1 40 -128 -40 1 0 0 0 1 0 0 0 1 87580.dat
+0 !BUDUJEMO-P {"t":"p1x6","c":"turquoise","x":0,"y":0,"z":0,"r":1,"g":"moon","lines":1}
+1 322 83.301 -136 -65 -0.866 0 -0.5 0 1 0 0.5 0 -0.866 3666.dat
+0 !BUDUJEMO-P {"t":"rb2","c":"yellow","x":4,"y":1,"z":0,"r":0,"g":"moon","lines":1}
+1 14 112.942 -160 -93.66 0.866 0 0.5 0 1 0 -0.5 0 0.866 6143.dat
+0 STEP

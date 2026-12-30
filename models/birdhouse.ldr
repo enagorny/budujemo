@@ -1,0 +1,33 @@
+0 Birdhouse (LEGO Classic 10696)
+0 Name: birdhouse.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Шпаківня","en":"Birdhouse"},"emoji":"🏡","blurb":{"uk":"Тут завжди чекають на гостей із півдня","en":"Guests from the south are always welcome here"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Трава, стовпчик і підлога","en":"Grass, a post and the floor"}
+1 10 40 -8 -40 1 0 0 0 1 0 0 0 1 3031.dat
+1 70 40 -32 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 70 40 -56 -40 1 0 0 0 1 0 0 0 1 6143.dat
+1 272 40 -64 -40 0 0 -1 0 1 0 1 0 0 3032.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Круглі дверцята і вікно ззаду","en":"A round door, and a window at the back"}
+1 19 40 -128 -70 1 0 0 0 1 0 0 0 1 30044.dat
+1 0 40 -112 -10 1 0 0 0 1 0 0 0 1 60032.dat
+1 321 40 -136 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Високі стіни","en":"Tall walls"}
+1 322 10 -88 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 10 -112 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 10 -136 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 70 -88 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 70 -112 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 322 70 -136 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білий дах із червоним верхом","en":"A white roof with a red top"}
+1 15 30 -160 -20 0 0 1 0 1 0 -1 0 0 3039.dat
+1 15 50 -160 -20 0 0 -1 0 1 0 1 0 0 3039.dat
+1 15 30 -160 -60 0 0 1 0 1 0 -1 0 0 3039.dat
+1 15 50 -160 -60 0 0 -1 0 1 0 1 0 0 3039.dat
+1 4 30 -168 -40 0 0 -1 0 1 0 1 0 0 2431.dat
+1 4 50 -168 -40 0 0 -1 0 1 0 1 0 0 2431.dat
+0 STEP

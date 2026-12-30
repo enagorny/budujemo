@@ -1,0 +1,43 @@
+0 King (LEGO Classic 10696)
+0 Name: king.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Король","en":"King"},"emoji":"🤴","blurb":{"uk":"Щоранку вітається з кожним у королівстві","en":"Says good morning to everybody in the kingdom"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Червона мантія із золотим поясом","en":"A red robe with a golden belt"}
+1 4 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 14 40 -56 -30 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 14 40 -56 -10 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 4 40 -80 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білий комір і темно-червоні плечі","en":"A white collar and dark red shoulders"}
+1 15 40 -88 -40 -1 0 0 0 1 0 0 0 -1 3020.dat
+1 320 0 -88 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 320 80 -88 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+1 320 40 -88 -10 -1 0 0 0 1 0 0 0 -1 3023.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Біла борода і червоні руки — чіпляй знизу","en":"A white beard and red arms — from below"}
+1 15 40 -80 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 4 -10 -80 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 4 90 -80 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Темно-червоний поділ — теж знизу","en":"The dark red hem — from below too"}
+1 320 40 -24 -30 1 0 0 0 1 0 0 0 1 3037.dat
+1 320 20 -24 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 320 60 -24 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Обличчя з чорними очима","en":"The face, with black eyes"}
+1 14 40 -112 -30 1 0 0 0 1 0 0 0 1 30414.dat
+1 0 30 -102 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 0 50 -102 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 226 20 -112 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 226 60 -112 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Золота корона з рубінами","en":"A golden crown with rubies"}
+1 14 20 -136 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 14 60 -136 -20 1 0 0 0 1 0 0 0 1 3003.dat
+1 14 10 -144 -30 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 30 -144 -30 1 0 0 0 1 0 0 0 1 6141.dat
+1 36 50 -144 -30 1 0 0 0 1 0 0 0 1 6141.dat
+1 14 70 -144 -30 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP

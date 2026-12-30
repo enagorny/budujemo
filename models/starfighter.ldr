@@ -1,19 +1,19 @@
 0 Star Fighter (LEGO Classic 10696)
 0 Name: starfighter.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Зоряний винищувач","en":"Star Fighter"},"emoji":"👽","blurb":{"uk":"Кабіна відкривається, а в ній сидить зелений прибулець","en":"The cockpit opens, and a green alien sits inside"},"level":4,"play":[{"g":"canopy","to":-60,"ms":1000}]}
 
 0 !BUDUJEMO-JOINTS [{"angle":0,"g":"canopy","host":"hatchclip","hc":"clip","child":"hatchbar","cc":"bar","min":-60,"max":0,"kind":"hinge"},{"angle":0,"g":"engines","host":"stern","hc":{"side":[3,-5]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":0,"g":"leftlaser","host":"leftgun","hc":{"side":[-6,-3]},"cc":{"cell":[0,0,0]},"kind":"fixed"},{"angle":0,"g":"rightlaser","host":"rightgun","hc":{"side":[9,-3]},"cc":{"cell":[0,0,0]},"kind":"fixed"}]
 
-0 !BUDUJEMO-STEP {"uk":"Довга сіра цеглинка і велика пластина на ній","en":"A long grey brick with a big plate on it"}
+0 !BUDUJEMO-STEP {"uk":"Довга сіра цеглинка, а на ній дві пластини","en":"A long grey brick with two plates on it"}
 1 71 40 -48 20 0 0 -1 0 1 0 1 0 0 3007.dat
 1 72 40 -56 40 -1 0 0 0 1 0 0 0 -1 3036.dat
+1 15 40 -56 -100 0 0 -1 0 1 0 1 0 0 3795.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Білий ніс: довга пластина тримає його згори","en":"The white nose: a long plate holds it from above"}
+0 !BUDUJEMO-STEP {"uk":"Білий ніс — чіпляй знизу до довгої пластини","en":"The white nose — from below, under the long plate"}
 1 15 40 -48 -100 0 0 -1 0 1 0 1 0 0 3001.dat
 1 15 40 -48 -150 1 0 0 0 1 0 0 0 1 3747b.dat
-1 15 40 -56 -100 0 0 -1 0 1 0 1 0 0 3795.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Гладенький червоний ніс","en":"A smooth red nose"}
 1 4 30 -48 -180 1 0 0 0 1 0 0 0 1 11477.dat

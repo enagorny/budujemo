@@ -1,0 +1,34 @@
+0 Three-eyed Alien (LEGO Classic 10696)
+0 Name: threeeyes.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Триокий прибулець","en":"Three-eyed Alien"},"emoji":"👾","blurb":{"uk":"Два ока дрімають, а третє пильнує","en":"Two eyes doze, and the third one keeps watch"},"level":1}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"stalk","kind":"fixed","host":"centre","hc":"stud","cc":{"cell":[0,0,0]}}]
+
+0 !BUDUJEMO-STEP {"uk":"Салатовий тулуб","en":"A lime body"}
+1 27 40 -48 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 27 40 -72 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Ніжки — чіпляй знизу","en":"The feet — from below"}
+1 27 10 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+1 27 70 -24 -10 1 0 0 0 1 0 0 0 1 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Два сонні ока","en":"Two sleepy eyes"}
+1 321 10 -96 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 10 -86 -60 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+1 321 70 -96 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 15 70 -86 -60 -1 0 0 0 0 0.4 0 2.5 0 98138p0k.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Третє око на високому стеблі. Його ставимо рівно посередині","en":"The third eye on a tall stalk, exactly in the middle"}
+0 !BUDUJEMO-P {"t":"j22","c":"lime","x":1,"y":9,"z":0,"r":0,"n":"centre","lines":1}
+1 27 40 -80 -20 1 0 0 0 1 0 0 0 1 87580.dat
+0 !BUDUJEMO-P {"t":"rb1","c":"black","x":0,"y":0,"z":0,"r":0,"g":"stalk","lines":1}
+1 0 40 -104 -20 1 0 0 0 1 0 0 0 1 3062b.dat
+0 !BUDUJEMO-P {"t":"rb1","c":"black","x":0,"y":3,"z":0,"r":0,"g":"stalk","lines":1}
+1 0 40 -128 -20 1 0 0 0 1 0 0 0 1 3062b.dat
+0 !BUDUJEMO-P {"t":"b1x1s","c":"skyBlue","x":0,"y":6,"z":0,"r":0,"g":"stalk","lines":1}
+1 321 40 -152 -20 1 0 0 0 1 0 0 0 1 87087.dat
+0 !BUDUJEMO-P {"t":"eye","c":"white","x":0,"y":6,"z":0,"side":"f","g":"stalk","lines":1}
+1 15 40 -142 -50 -1 0 0 0 0 0.4 0 2.5 0 98138p07.dat
+0 STEP

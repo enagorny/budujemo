@@ -1,0 +1,20 @@
+0 Candy (LEGO Classic 10696)
+0 Name: candy.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Цукерка","en":"Candy"},"emoji":"🍬","blurb":{"uk":"У блискучій прозорій обгортці","en":"In a shiny clear wrapper"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Три кольорові шари","en":"Three colourful layers"}
+1 30 60 -24 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 322 60 -48 -10 -1 0 0 0 1 0 0 0 -1 3009.dat
+1 322 60 -48 -30 -1 0 0 0 1 0 0 0 -1 3009.dat
+1 29 60 -72 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Прозора обгортка — чіпляй знизу","en":"The clear wrapper — from below"}
+1 47 10 -24 -20 0 0 1 0 1 0 -1 0 0 3039.dat
+1 47 110 -24 -20 0 0 -1 0 1 0 1 0 0 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"І згори, вузьким до цукерки","en":"And on top, with the thin side towards the candy"}
+1 47 -10 -72 -20 0 0 -1 0 1 0 1 0 0 3039.dat
+1 47 130 -72 -20 0 0 1 0 1 0 -1 0 0 3039.dat
+0 STEP

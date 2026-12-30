@@ -1,0 +1,45 @@
+0 Ankylosaurus (LEGO Classic 10696)
+0 Name: ankylo.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Анкілозавр","en":"Ankylosaurus"},"emoji":"🦔","blurb":{"uk":"Має панцир, як у танка, а на хвості — булаву","en":"It has armour like a tank and a club on its tail"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Коричневий тулуб","en":"A brown body"}
+1 70 20 -48 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 70 60 -48 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 70 40 -72 -10 0 0 -1 0 1 0 1 0 0 3002.dat
+1 70 40 -72 -70 0 0 -1 0 1 0 1 0 0 3002.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвіст і морда — чіпляй знизу","en":"The tail and the snout — from below"}
+1 19 30 -48 40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 19 50 -48 40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 323 30 -48 -90 1 0 0 0 1 0 0 0 1 87087.dat
+1 323 50 -48 -90 1 0 0 0 1 0 0 0 1 87087.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Короткі ноги — теж знизу","en":"Short legs — from below too"}
+1 72 10 -24 -10 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 10 -24 -70 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 72 70 -24 -10 1 0 0 0 1 0 0 0 1 3665a.dat
+1 72 70 -24 -70 -1 0 0 0 1 0 0 0 -1 3665a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Круглі очі та булава на хвості","en":"Round eyes, and the club on the tail"}
+1 0 30 -38 -120 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 0 50 -38 -120 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 0 40 -72 60 1 0 0 0 1 0 0 0 1 92947.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кремовий панцир","en":"A cream shell"}
+1 19 10 -72 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 19 70 -72 -40 0 0 -1 0 1 0 1 0 0 3010.dat
+1 19 30 -96 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 19 50 -96 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 19 30 -96 -50 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 19 50 -96 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Білі шипи","en":"White spikes"}
+1 15 10 -80 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 10 -80 -70 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 70 -80 -10 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 70 -80 -70 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 30 -80 -90 1 0 0 0 1 0 0 0 1 6141.dat
+1 15 50 -80 -90 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP

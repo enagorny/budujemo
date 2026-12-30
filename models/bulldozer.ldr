@@ -1,6 +1,6 @@
 0 Bulldozer (LEGO Classic 10696)
 0 Name: bulldozer.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Бульдозер","en":"Bulldozer"},"emoji":"🚧","blurb":{"uk":"Гусениці і великий відвал, що піднімається","en":"Tracks and a big blade that lifts up"},"level":3,"play":[{"g":"blade","to":-30,"ms":1000},{"g":"blade","to":0,"ms":800}]}
 
@@ -58,6 +58,10 @@
 1 46 60 -136 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Низ відвала: ручка клацає в затискач","en":"The bottom of the blade: its handle clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":2,"y":5,"z":10,"r":2,"g":"blade","n":"bladebar","lines":1}
+1 15 50 -48 -200 0 0 -1 0 1 0 1 0 0 60478.dat
+0 !BUDUJEMO-P {"t":"p2x6","c":"white","x":0,"y":4,"z":10,"r":1,"g":"blade","lines":1}
+1 15 60 -40 -200 -1 0 0 0 1 0 0 0 -1 3795.dat
 0 !BUDUJEMO-P {"t":"s22","c":"orange","x":0,"y":1,"z":10,"r":0,"g":"blade","lines":1}
 1 25 20 -32 -190 1 0 0 0 1 0 0 0 1 3039.dat
 0 !BUDUJEMO-P {"t":"s22","c":"orange","x":4,"y":1,"z":10,"r":0,"g":"blade","lines":1}
@@ -66,10 +70,6 @@
 1 25 50 -32 -190 1 0 0 0 1 0 0 0 1 3040b.dat
 0 !BUDUJEMO-P {"t":"s21","c":"orange","x":3,"y":1,"z":10,"r":0,"g":"blade","lines":1}
 1 25 70 -32 -190 1 0 0 0 1 0 0 0 1 3040b.dat
-0 !BUDUJEMO-P {"t":"p2x6","c":"white","x":0,"y":4,"z":10,"r":1,"g":"blade","lines":1}
-1 15 60 -40 -200 -1 0 0 0 1 0 0 0 -1 3795.dat
-0 !BUDUJEMO-P {"t":"barp","c":"white","x":2,"y":5,"z":10,"r":2,"g":"blade","n":"bladebar","lines":1}
-1 15 50 -48 -200 0 0 -1 0 1 0 1 0 0 60478.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Верх відвала","en":"The top of the blade"}
 0 !BUDUJEMO-P {"t":"p2x2","c":"red","x":0,"y":5,"z":10,"r":0,"g":"blade","lines":1}

@@ -1,15 +1,15 @@
 0 Supercar (LEGO Classic 10696)
 0 Name: supercar.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Суперкар","en":"Supercar"},"emoji":"🚘","blurb":{"uk":"Низький кузов, крила над колесами, антикрило і дві вихлопні труби","en":"A low body, curved wings over the wheels, a spoiler and two exhaust pipes"},"level":4}
 
-0 !BUDUJEMO-STEP {"uk":"Рама: чотири сірі цеглинки тримає велика пластина","en":"The frame: a big plate holds four grey bricks"}
+0 !BUDUJEMO-STEP {"uk":"Рама: велика пластина, а під нею чотири сірі цеглинки","en":"The frame: a big plate, and four grey bricks under it"}
+1 72 60 -56 0 0 0 -1 0 1 0 1 0 0 3036.dat
 1 71 40 -48 -60 0 0 -1 0 1 0 1 0 0 3007.dat
 1 71 80 -48 -60 0 0 -1 0 1 0 1 0 0 3007.dat
 1 72 40 -48 100 0 0 -1 0 1 0 1 0 0 3001.dat
 1 72 80 -48 100 0 0 -1 0 1 0 1 0 0 3001.dat
-1 72 60 -56 0 0 0 -1 0 1 0 1 0 0 3036.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Темно-сині пластини спереду і ззаду","en":"Dark blue plates at the front and at the back"}
 1 272 60 -56 -120 -1 0 0 0 1 0 0 0 -1 3032.dat
@@ -25,7 +25,7 @@
 1 322 10 -24 0 0 0 -1 0 1 0 1 0 0 3009.dat
 1 322 110 -24 0 0 0 -1 0 1 0 1 0 0 3009.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Гострий ніс і бірюзова губа","en":"A sharp nose and a turquoise lip"}
+0 !BUDUJEMO-STEP {"uk":"Гострий ніс і бірюзова губа — чіпляй знизу","en":"A sharp nose and a turquoise lip — from below"}
 1 1 40 -48 -150 1 0 0 0 1 0 0 0 1 3039.dat
 1 1 80 -48 -150 1 0 0 0 1 0 0 0 1 3039.dat
 1 72 10 -48 -150 1 0 0 0 1 0 0 0 1 4070.dat
@@ -33,7 +33,7 @@
 1 322 60 -24 -150 -1 0 0 0 1 0 0 0 -1 3666.dat
 1 322 60 -24 -170 -1 0 0 0 1 0 0 0 -1 3666.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Зад: бічні шипи дивляться назад","en":"The back: the side studs point backwards"}
+0 !BUDUJEMO-STEP {"uk":"Зад — теж знизу. Бічні шипи дивляться назад","en":"The back — from below too. The side studs point backwards"}
 1 321 10 -48 150 -1 0 0 0 1 0 0 0 -1 87087.dat
 1 321 50 -48 150 -1 0 0 0 1 0 0 0 -1 87087.dat
 1 321 70 -48 150 -1 0 0 0 1 0 0 0 -1 87087.dat
@@ -45,7 +45,7 @@
 1 72 70 -24 130 -1 0 0 0 1 0 0 0 -1 3665a.dat
 1 72 90 -24 130 -1 0 0 0 1 0 0 0 -1 3665a.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Дві осі і чотири широкі колеса","en":"Two axles and four wide wheels"}
+0 !BUDUJEMO-STEP {"uk":"Дві осі і чотири широкі колеса — теж знизу","en":"Two axles and four wide wheels — from below too"}
 1 0 60 -24 -110 1 0 0 0 1 0 0 0 1 2926.dat
 1 71 0 -19 -110 0 0 -1 0 1 0 1 0 0 6014b.dat
 1 0 0 -19 -110 0 0 -1 0 1 0 1 0 0 87697.dat

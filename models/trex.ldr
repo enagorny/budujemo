@@ -1,37 +1,37 @@
 0 Tyrannosaurus Rex (LEGO Classic 10696)
 0 Name: trex.ldr
-0 Author: Budujemo! LEGO 10696 instructions app
+0 Author: Budujemo! app
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 !BUDUJEMO {"name":{"uk":"Тиранозавр Рекс","en":"Tyrannosaurus Rex"},"emoji":"🦖","blurb":{"uk":"Могутні лапи, довгий хвіст і паща, що відкривається","en":"Mighty legs, a long tail and a mouth that opens"},"level":4,"play":[{"g":"jaw","to":35,"ms":700},{"g":"jaw","to":8,"ms":250},{"g":"jaw","to":35,"ms":700}]}
 
 0 !BUDUJEMO-JOINTS [{"angle":22,"g":"jaw","host":"jawclip","hc":"clip","child":"jawbar","cc":"bar","min":5,"max":35,"kind":"hinge"}]
 
-0 !BUDUJEMO-STEP {"uk":"Живіт: темна цеглинка тримає п’ять менших","en":"The belly: a dark brick holds five smaller ones"}
+0 !BUDUJEMO-STEP {"uk":"Живіт: темна цеглинка, а під нею п’ять менших","en":"The belly: a dark brick, and five smaller ones under it"}
+1 72 40 -128 0 0 0 -1 0 1 0 1 0 0 3001.dat
 1 19 40 -104 10 -1 0 0 0 1 0 0 0 -1 3010.dat
 1 19 40 -104 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
 1 19 40 -104 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
 1 25 30 -104 40 0 0 -1 0 1 0 1 0 0 3004.dat
 1 25 50 -104 40 0 0 -1 0 1 0 1 0 0 3004.dat
-1 72 40 -128 0 0 0 -1 0 1 0 1 0 0 3001.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Помаранчеві боки","en":"The orange sides"}
 1 19 40 -104 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
-1 25 10 -128 10 0 0 -1 0 1 0 1 0 0 3622.dat
 1 25 10 -128 -40 0 0 -1 0 1 0 1 0 0 3004.dat
-1 25 70 -128 10 0 0 -1 0 1 0 1 0 0 3622.dat
+1 25 10 -128 10 0 0 -1 0 1 0 1 0 0 3622.dat
 1 25 70 -128 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 25 70 -128 10 0 0 -1 0 1 0 1 0 0 3622.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Груди: шість коричневих цеглинок згори тримають усе разом","en":"The chest: six brown bricks on top hold it together"}
 1 320 40 -128 -60 1 0 0 0 1 0 0 0 1 3003.dat
 1 25 10 -128 -80 0 0 -1 0 1 0 1 0 0 3004.dat
-1 25 70 -128 -80 0 0 -1 0 1 0 1 0 0 3004.dat
-1 484 40 -128 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
 1 484 10 -152 -60 0 0 -1 0 1 0 1 0 0 3004.dat
-1 484 30 -152 -60 0 0 -1 0 1 0 1 0 0 3004.dat
-1 484 50 -152 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 25 70 -128 -80 0 0 -1 0 1 0 1 0 0 3004.dat
 1 484 70 -152 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 40 -128 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
 1 484 20 -152 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
 1 484 60 -152 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 484 30 -152 -60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 50 -152 -60 0 0 -1 0 1 0 1 0 0 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Горб на спині","en":"The hump on the back"}
 1 320 20 -152 -30 -1 0 0 0 1 0 0 0 -1 3004.dat
@@ -74,11 +74,11 @@
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Кінчик хвоста: темні пластини тримають його згори","en":"The end of the tail: dark plates hold it from above"}
 1 25 40 -128 170 0 0 -1 0 1 0 1 0 0 3002.dat
-1 25 30 -128 210 -1 0 0 0 1 0 0 0 -1 3040b.dat
-1 25 50 -128 210 -1 0 0 0 1 0 0 0 -1 3040b.dat
 1 320 30 -136 140 0 0 -1 0 1 0 1 0 0 3710.dat
 1 320 50 -136 140 0 0 -1 0 1 0 1 0 0 3710.dat
+1 25 30 -128 210 -1 0 0 0 1 0 0 0 -1 3040b.dat
 1 320 30 -136 200 0 0 -1 0 1 0 1 0 0 3023.dat
+1 25 50 -128 210 -1 0 0 0 1 0 0 0 -1 3040b.dat
 1 320 50 -136 200 0 0 -1 0 1 0 1 0 0 3023.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Верхня щелепа: спершу дві довгі цеглинки на шию","en":"The upper jaw: first two long bricks on the neck"}
@@ -88,12 +88,14 @@
 1 25 20 -200 -130 1 0 0 0 1 0 0 0 1 3039.dat
 1 25 60 -200 -130 1 0 0 0 1 0 0 0 1 3039.dat
 0 STEP
-0 !BUDUJEMO-STEP {"uk":"Ніс","en":"The snout"}
-1 191 20 -176 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
-1 191 60 -176 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 !BUDUJEMO-STEP {"uk":"Ніс і чорні ніздрі","en":"The snout and black nostrils"}
 1 25 40 -184 -180 -1 0 0 0 1 0 0 0 -1 3020.dat
 1 0 30 -192 -190 1 0 0 0 1 0 0 0 1 6141.dat
 1 0 50 -192 -190 1 0 0 0 1 0 0 0 1 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Під носом дві світлі цеглинки — чіпляй знизу","en":"Two light bricks under the snout — from below"}
+1 191 20 -176 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 191 60 -176 -190 -1 0 0 0 1 0 0 0 -1 3004.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Грізні очі","en":"Fierce eyes"}
 1 320 40 -200 -90 -1 0 0 0 1 0 0 0 -1 3037.dat
@@ -116,6 +118,12 @@
 1 14 30 -144 -120 0 0 1 0 1 0 -1 0 0 63868.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Нижня щелепа: біла ручка клацає в затискач","en":"The lower jaw: the white handle clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":17,"z":8,"r":2,"g":"jaw","n":"jawbar","lines":1}
+1 15 30 -132.616 -178.565 0 0 -1 -0.375 0.927 0 0.927 0.375 0 60478.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":0,"y":16,"z":8,"r":1,"g":"jaw","lines":1}
+1 14 40 -128.945 -166.296 -1 0 0 0 0.927 0.375 0 0.375 -0.927 3710.dat
+0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":0,"y":16,"z":9,"r":1,"g":"jaw","lines":1}
+1 14 40 -121.453 -184.84 -1 0 0 0 0.927 0.375 0 0.375 -0.927 3710.dat
 0 !BUDUJEMO-P {"t":"p1x3","c":"tan","x":0,"y":15,"z":7,"r":0,"g":"jaw","lines":1}
 1 19 10 -121.527 -163.299 0 0 -1 -0.375 0.927 0 0.927 0.375 0 3623.dat
 0 !BUDUJEMO-P {"t":"p1x3","c":"tan","x":1,"y":15,"z":7,"r":0,"g":"jaw","lines":1}
@@ -124,12 +132,6 @@
 1 19 50 -121.527 -163.299 0 0 -1 -0.375 0.927 0 0.927 0.375 0 3623.dat
 0 !BUDUJEMO-P {"t":"p1x3","c":"tan","x":3,"y":15,"z":7,"r":0,"g":"jaw","lines":1}
 1 19 70 -121.527 -163.299 0 0 -1 -0.375 0.927 0 0.927 0.375 0 3623.dat
-0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":0,"y":16,"z":8,"r":1,"g":"jaw","lines":1}
-1 14 40 -128.945 -166.296 -1 0 0 0 0.927 0.375 0 0.375 -0.927 3710.dat
-0 !BUDUJEMO-P {"t":"p1x4","c":"yellow","x":0,"y":16,"z":9,"r":1,"g":"jaw","lines":1}
-1 14 40 -121.453 -184.84 -1 0 0 0 0.927 0.375 0 0.375 -0.927 3710.dat
-0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":17,"z":8,"r":2,"g":"jaw","n":"jawbar","lines":1}
-1 15 30 -132.616 -178.565 0 0 -1 -0.375 0.927 0 0.927 0.375 0 60478.dat
 0 STEP
 0 !BUDUJEMO-STEP {"uk":"Червоний язик і нижні зуби","en":"The red tongue and the bottom teeth"}
 0 !BUDUJEMO-P {"t":"p1x2","c":"red","x":2,"y":17,"z":8,"r":0,"g":"jaw","lines":1}

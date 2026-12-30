@@ -1,0 +1,30 @@
+0 Underwater Arch (LEGO Classic 10696)
+0 Name: reef.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Підводна арка","en":"Underwater Arch"},"emoji":"🐚","blurb":{"uk":"Крізь неї можна пропливати","en":"You can swim through it"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Морське дно і дві скелі","en":"The seabed and two rocks"}
+1 72 80 -8 -60 -1 0 0 0 1 0 0 0 -1 3036.dat
+1 71 30 -80 -40 0 0 1 0 1 0 -1 0 0 3684c.dat
+1 71 130 -80 -40 0 0 -1 0 1 0 1 0 0 3684c.dat
+1 71 80 -104 -40 -1 0 0 0 1 0 0 0 -1 3007.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Корали на арці","en":"Corals on the arch"}
+1 25 50 -128 -30 -1 0 0 0 1 0 0 0 -1 3622.dat
+1 25 30 -152 -30 1 0 0 0 1 0 0 0 1 3005.dat
+1 25 70 -152 -30 1 0 0 0 1 0 0 0 1 3005.dat
+1 25 30 -152 -30 0 0 1 0 1 0 -1 0 0 54200.dat
+1 25 70 -152 -30 0 0 -1 0 1 0 1 0 0 54200.dat
+1 4 130 -136 -50 -1 0 0 0 1 0 0 0 -1 6091.dat
+1 4 110 -136 -30 1 0 0 0 1 0 0 0 1 6091.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвилясті водорості","en":"Wavy seaweed"}
+1 326 20 -32 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 326 40 -56 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 326 20 -80 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 326 40 -104 -90 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 323 140 -32 -110 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 323 120 -56 -110 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 323 140 -80 -110 -1 0 0 0 1 0 0 0 -1 3004.dat
+0 STEP

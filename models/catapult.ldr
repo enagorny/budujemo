@@ -1,0 +1,50 @@
+0 Catapult (LEGO Classic 10696)
+0 Name: catapult.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Катапульта","en":"Catapult"},"emoji":"🎯","blurb":{"uk":"Підкинь ложку пальцем — і камінь полетить","en":"Flick the spoon up, and the stone flies"},"level":2}
+
+0 !BUDUJEMO-JOINTS [{"angle":0,"g":"arm","host":"armclip","hc":"clip","child":"armbar","cc":"bar","min":-80,"max":0,"kind":"hinge"}]
+
+0 !BUDUJEMO-STEP {"uk":"Перша цеглинка візка і помаранчева пластина","en":"The first brick of the cart and an orange plate"}
+1 70 20 -32 0 0 0 -1 0 1 0 1 0 0 3001.dat
+1 25 40 -40 -40 -1 0 0 0 1 0 0 0 -1 3020.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Решта довгого візка — чіпляй знизу","en":"The rest of the long cart — from below"}
+1 70 60 -32 0 0 0 -1 0 1 0 1 0 0 3001.dat
+1 70 20 -32 -70 0 0 -1 0 1 0 1 0 0 3002.dat
+1 70 60 -32 -70 0 0 -1 0 1 0 1 0 0 3002.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Чотири колеса — теж знизу","en":"Four wheels — from below too"}
+1 0 40 -8 10 1 0 0 0 1 0 0 0 1 2926.dat
+1 0 40 -8 -70 1 0 0 0 1 0 0 0 1 2926.dat
+1 71 -8 -3 10 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 -8 -3 10 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 88 -3 10 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 88 -3 10 0 0 -1 0 1 0 1 0 0 87414.dat
+1 71 -8 -3 -70 0 0 1 0 1 0 -1 0 0 4624.dat
+1 0 -8 -3 -70 0 0 1 0 1 0 -1 0 0 87414.dat
+1 71 88 -3 -70 0 0 -1 0 1 0 1 0 0 4624.dat
+1 0 88 -3 -70 0 0 -1 0 1 0 1 0 0 87414.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Затискач для важеля і висока рама","en":"A clip for the lever, and a tall frame"}
+0 !BUDUJEMO-P {"t":"clip2","c":"yellow","x":1,"y":5,"z":1,"r":2,"n":"armclip","lines":1}
+1 14 30 -48 -40 0 0 -1 0 1 0 1 0 0 63868.dat
+1 4 50 -48 -40 0 0 -1 0 1 0 1 0 0 3023.dat
+1 484 10 -64 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 10 -88 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 70 -64 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 70 -88 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 40 -96 -30 -1 0 0 0 1 0 0 0 -1 3710.dat
+1 484 40 -96 -50 -1 0 0 0 1 0 0 0 -1 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Важіль із ложкою і чорним каменем клацає в затискач","en":"The lever with a spoon and a black stone clicks into the clip"}
+0 !BUDUJEMO-P {"t":"barp","c":"white","x":1,"y":5,"z":-2,"r":0,"g":"arm","n":"armbar","lines":1}
+1 15 30 -48 20 0 0 1 0 1 0 -1 0 0 60478.dat
+0 !BUDUJEMO-P {"t":"p2x4","c":"black","x":1,"y":6,"z":-4,"r":0,"g":"arm","lines":1}
+1 0 40 -56 40 0 0 -1 0 1 0 1 0 0 3020.dat
+0 !BUDUJEMO-P {"t":"rp2","c":"yellow","x":1,"y":7,"z":-5,"r":0,"g":"arm","lines":1}
+1 14 40 -64 80 1 0 0 0 1 0 0 0 1 4032a.dat
+0 !BUDUJEMO-P {"t":"dome","c":"black","x":1,"y":8,"z":-5,"r":0,"g":"arm","lines":1}
+1 0 40 -88 80 1 0 0 0 1 0 0 0 1 98100.dat
+0 STEP

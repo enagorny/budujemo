@@ -1,0 +1,42 @@
+0 Sailing Boat (LEGO Classic 10696)
+0 Name: sailboat.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Вітрильник","en":"Sailing Boat"},"emoji":"⛵","blurb":{"uk":"Де вітер, туди й пливе","en":"It sails where the wind goes"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Корпус: дві сині цеглинки, а на них палуба","en":"The hull: two blue bricks with a deck on them"}
+1 1 60 -24 0 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 60 -24 -40 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 1 40 -32 -20 1 0 0 0 1 0 0 0 1 3031.dat
+1 1 120 -32 -20 1 0 0 0 1 0 0 0 1 3031.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Корма й гострий ніс — чіпляй знизу","en":"The stern and the sharp bow — from below"}
+1 1 10 -24 -20 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 110 -24 -20 0 0 -1 0 1 0 1 0 0 3010.dat
+1 1 130 -24 0 0 0 -1 0 1 0 1 0 0 3660a.dat
+1 1 130 -24 -40 0 0 -1 0 1 0 1 0 0 3660a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Висока щогла","en":"A tall mast"}
+1 484 90 -56 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 90 -80 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 90 -104 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 484 90 -128 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Велике біле вітрило росте сходинками","en":"The big white sail grows in steps"}
+1 15 40 -56 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 15 30 -80 -20 0 0 1 0 1 0 -1 0 0 3039.dat
+1 15 50 -80 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -80 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 50 -104 -20 0 0 1 0 1 0 -1 0 0 3039.dat
+1 15 70 -104 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -128 -20 0 0 1 0 1 0 -1 0 0 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Мале вітрило попереду","en":"A small sail at the front"}
+1 15 110 -56 -20 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 130 -56 -20 0 0 -1 0 1 0 1 0 0 3039.dat
+1 15 110 -80 -20 0 0 -1 0 1 0 1 0 0 3039.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Червоний кінчик тримає щоглу й вітрило разом","en":"The red tip holds the mast and the sail together"}
+1 4 90 -152 -10 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 4 90 -152 -30 0 0 1 0 1 0 -1 0 0 3040b.dat
+0 STEP

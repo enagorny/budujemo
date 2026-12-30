@@ -1,0 +1,38 @@
+0 Hedgehog (LEGO Classic 10696)
+0 Name: hedgehog.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Їжачок","en":"Hedgehog"},"emoji":"🦔","blurb":{"uk":"Колючий зовні, а всередині дуже ніжний","en":"Prickly on the outside and very gentle on the inside"},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Дві коричневі цеглинки сходинкою","en":"Two brown bricks like a stair"}
+1 70 20 -32 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 70 40 -56 -40 0 0 -1 0 1 0 1 0 0 3001.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Мордочка й лапки — чіпляй знизу","en":"The snout and the feet — from below"}
+1 19 80 -32 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 19 80 -32 -50 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 484 60 -32 -10 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 484 60 -32 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 484 70 -8 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+1 484 10 -8 -40 0 0 -1 0 1 0 1 0 0 3710.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Лобик, очі й ніс","en":"The forehead, the eyes and the nose"}
+1 484 70 -56 -40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 0 90 -56 -30 1 0 0 0 1 0 0 0 1 3062b.dat
+1 0 90 -56 -50 1 0 0 0 1 0 0 0 1 3062b.dat
+1 320 110 -40 -40 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Найдовші голки на спині","en":"The longest spines on the back"}
+1 484 70 -80 -30 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 484 70 -80 -50 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 308 30 -104 -30 0 0 -1 0 1 0 1 0 0 60481a.dat
+1 308 30 -104 -50 0 0 -1 0 1 0 1 0 0 60481a.dat
+1 308 -10 -80 -30 0 0 -1 0 1 0 1 0 0 60481a.dat
+1 308 -10 -80 -50 0 0 -1 0 1 0 1 0 0 60481a.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Коротші голки з боків","en":"Shorter spines at the sides"}
+1 484 30 -80 -10 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 0 -10 -56 -10 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 484 30 -80 -70 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 0 -10 -56 -70 0 0 -1 0 1 0 1 0 0 3040b.dat
+0 STEP

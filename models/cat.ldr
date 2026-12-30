@@ -1,0 +1,27 @@
+0 Cat (LEGO Classic 10696)
+0 Name: cat.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Котик","en":"Cat"},"emoji":"🐈","blurb":{"uk":"Стереже молоко від мишей","en":"It keeps the mice away from the milk"},"level":1}
+
+0 !BUDUJEMO-STEP {"uk":"Котик сидить: тулуб і лапки","en":"The cat sits: the body and the paws"}
+1 25 20 -24 -30 0 0 -1 0 1 0 1 0 0 3002.dat
+1 323 20 -24 -70 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 25 20 -48 -50 0 0 -1 0 1 0 1 0 0 3002.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Зелені очі","en":"Green eyes"}
+1 25 20 -72 -50 -1 0 0 0 1 0 0 0 -1 3004.dat
+1 2 10 -72 -70 1 0 0 0 1 0 0 0 1 4070.dat
+1 14 10 -62 -100 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 2 30 -72 -70 1 0 0 0 1 0 0 0 1 4070.dat
+1 14 30 -62 -100 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Лоб і гострі вушка","en":"The forehead and pointed ears"}
+1 25 20 -96 -50 1 0 0 0 1 0 0 0 1 3039.dat
+1 25 10 -96 -50 0 0 -1 0 1 0 1 0 0 54200.dat
+1 25 30 -96 -50 0 0 1 0 1 0 -1 0 0 54200.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Хвіст трубою","en":"The tail stands up"}
+1 484 10 -48 -10 1 0 0 0 1 0 0 0 1 3062b.dat
+1 484 10 -72 -10 1 0 0 0 1 0 0 0 1 3062b.dat
+0 STEP

@@ -1,0 +1,34 @@
+0 Parrot (LEGO Classic 10696)
+0 Name: parrot.ldr
+0 Author: Budujemo! app
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+0 !BUDUJEMO {"name":{"uk":"Папуга","en":"Parrot"},"emoji":"🦜","blurb":{"uk":"Повторює все, що почує, навіть «апчхи»","en":"It repeats everything it hears, even \"achoo\""},"level":2}
+
+0 !BUDUJEMO-STEP {"uk":"Червоний тулуб","en":"A red body"}
+1 4 40 -32 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 4 40 -56 -20 -1 0 0 0 1 0 0 0 -1 3001.dat
+1 322 40 -64 -10 -1 0 0 0 1 0 0 0 -1 3666.dat
+1 322 40 -64 -30 -1 0 0 0 1 0 0 0 -1 3666.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Крила і лапки — чіпляй знизу","en":"Wings and claws — from below"}
+1 1 -10 -56 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 1 90 -56 -30 -1 0 0 0 1 0 0 0 -1 3665a.dat
+1 14 10 -8 -20 0 0 1 0 1 0 -1 0 0 63868.dat
+1 14 70 -8 -20 0 0 1 0 1 0 -1 0 0 63868.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Очі та великий дзьоб","en":"The eyes and a big beak"}
+1 1 40 -88 -10 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 321 10 -88 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 0 10 -78 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 321 70 -88 -30 1 0 0 0 1 0 0 0 1 87087.dat
+1 0 70 -78 -60 -1 0 0 0 0 0.4 0 2.5 0 6141.dat
+1 15 40 -88 -30 1 0 0 0 1 0 0 0 1 3039.dat
+1 4 40 -96 -20 1 0 0 0 1 0 0 0 1 3022.dat
+1 4 40 -104 -20 1 0 0 0 1 0 0 0 1 3022.dat
+0 STEP
+0 !BUDUJEMO-STEP {"uk":"Кругла голова","en":"A round head"}
+1 4 30 -120 -10 0 0 1 0 1 0 -1 0 0 6091.dat
+1 4 50 -120 -10 0 0 -1 0 1 0 1 0 0 6091.dat
+1 4 30 -120 -30 0 0 1 0 1 0 -1 0 0 6091.dat
+1 4 50 -120 -30 0 0 -1 0 1 0 1 0 0 6091.dat
+0 STEP
